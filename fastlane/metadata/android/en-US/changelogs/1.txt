@@ -1,0 +1,1 @@
+First release: a map of the network as the home screen, the main path step by step, puzzles with help one tap at a time, content warnings, playthroughs, and optional Steam sync and AI.

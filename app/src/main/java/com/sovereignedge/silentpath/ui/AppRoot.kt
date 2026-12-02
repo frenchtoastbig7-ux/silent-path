@@ -33,9 +33,11 @@ import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.snapshots.SnapshotStateList
 import androidx.compose.runtime.toMutableStateList
 import androidx.compose.runtime.setValue
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.sovereignedge.silentpath.GuideApp
 import com.sovereignedge.silentpath.R
@@ -153,7 +155,8 @@ fun AppRoot(app: GuideApp) {
                                             selected = tabIndex == index,
                                             onClick = { tabIndex = index },
                                             icon = { Icon(painterResource(tab.icon), contentDescription = null) },
-                                            label = { Text(tab.label) },
+                                            // One line on every phone: a long label ("Walkthrough") shrinks a little on narrow screens instead of wrapping.
+                                            label = { Text(tab.label, maxLines = 1, softWrap = false, autoSize = TextAutoSize.StepBased(minFontSize = 9.sp, maxFontSize = 12.sp)) },
                                         )
                                     }
                                 }

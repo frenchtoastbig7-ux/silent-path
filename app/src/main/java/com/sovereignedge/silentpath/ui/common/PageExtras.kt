@@ -7,9 +7,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -28,9 +26,17 @@ import com.sovereignedge.silentpath.data.PuzzleHelp
 @Composable
 fun AddressBox(address: String, modifier: Modifier = Modifier) {
     val clipboard = LocalClipboardManager.current
-    Surface(shape = MaterialTheme.shapes.small, color = MaterialTheme.colorScheme.surfaceVariant, modifier = modifier.fillMaxWidth().clickable { clipboard.setText(AnnotatedString(address)) }) {
+    // Drawn like a browser's address bar: the buttons are decoration, the address is what gets copied.
+    Surface(
+        shape = MaterialTheme.shapes.small, color = MaterialTheme.colorScheme.surfaceContainerHigh,
+        border = androidx.compose.foundation.BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+        modifier = modifier.fillMaxWidth().clickable { clipboard.setText(AnnotatedString(address)) },
+    ) {
         Column(Modifier.padding(horizontal = 12.dp, vertical = 8.dp)) {
-            Text(address, style = MaterialTheme.typography.bodyLarge.copy(fontFamily = FontFamily.Monospace))
+            androidx.compose.foundation.layout.Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text("\u2190 \u2192 \u27F3", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.6f))
+                Text(address, style = MaterialTheme.typography.bodyMedium.copy(fontFamily = FontFamily.Monospace), color = MaterialTheme.colorScheme.primary)
+            }
             Text("Tap to copy", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
     }

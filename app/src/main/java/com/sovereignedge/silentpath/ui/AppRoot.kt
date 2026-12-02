@@ -12,7 +12,13 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarDefaults
 import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
+import androidx.compose.ui.unit.dp
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
@@ -149,13 +155,19 @@ fun AppRoot(app: GuideApp) {
                         null -> Scaffold(
                             snackbarHost = { SnackbarHost(snackbar) },
                             bottomBar = {
-                                NavigationBar {
+                                val dark = MaterialTheme.colorScheme.background.luminance() < 0.5f
+                                // The taskbar: black, with the open section lit.
+                                NavigationBar(containerColor = if (dark) Desktop.Taskbar else NavigationBarDefaults.containerColor, tonalElevation = 0.dp) {
                                     Tab.entries.forEachIndexed { index, tab ->
                                         NavigationBarItem(
                                             selected = tabIndex == index,
                                             onClick = { tabIndex = index },
                                             icon = { Icon(painterResource(tab.icon), contentDescription = null) },
                                             // One line on every phone: a long label ("Walkthrough") shrinks a little on narrow screens instead of wrapping.
+                                            colors = if (dark) NavigationBarItemDefaults.colors(
+                                                selectedIconColor = Color.White, selectedTextColor = Color.White, indicatorColor = Color.White.copy(alpha = 0.14f),
+                                                unselectedIconColor = Color(0xFF8E9BAE), unselectedTextColor = Color(0xFF8E9BAE),
+                                            ) else NavigationBarItemDefaults.colors(),
                                             label = { Text(tab.label, maxLines = 1, softWrap = false, autoSize = TextAutoSize.StepBased(minFontSize = 9.sp, maxFontSize = 12.sp)) },
                                         )
                                     }

@@ -21,13 +21,13 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.selection.SelectionContainer
-import androidx.compose.material3.Button
+import com.sovereignedge.silentpath.ui.common.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExtendedFloatingActionButton
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
-import androidx.compose.material3.OutlinedButton
+import com.sovereignedge.silentpath.ui.common.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -46,6 +46,14 @@ import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.compositeOver
+import com.sovereignedge.silentpath.ui.Wallpaper
+import com.sovereignedge.silentpath.ui.Desktop
+import com.sovereignedge.silentpath.ui.common.AddressBox
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalClipboardManager
@@ -141,6 +149,8 @@ fun HomeScreen(
     }
 
     Box(modifier.fillMaxSize()) {
+        // The desktop: the network sits on the wallpaper, everything else in the app is a window over it.
+        Wallpaper(Modifier.fillMaxSize())
         if (graph.nodes.isEmpty()) {
             Column(Modifier.align(Alignment.Center).padding(32.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                 Text("No map yet", style = MaterialTheme.typography.titleMedium)
@@ -155,41 +165,47 @@ fun HomeScreen(
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Surface(
                     shape = MaterialTheme.shapes.medium,
-                    color = MaterialTheme.colorScheme.surface.copy(alpha = 0.92f),
-                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                    color = Desktop.Window.copy(alpha = 0.94f),
+                    contentColor = Color(0xFFE4EAF2),
+                    border = BorderStroke(1.dp, Desktop.WindowEdge),
                     modifier = Modifier.weight(1f, fill = false),
                 ) {
                     val next = standing.next
-                    Column(Modifier.clickable { if (active == null) onNewPlaythrough() else onOpenNow() }.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                    Column(Modifier.clickable { if (active == null) onNewPlaythrough() else onOpenNow() }.padding(horizontal = 14.dp, vertical = 8.dp)) {
                         Text(
                             active?.name ?: "Silent Path",
                             style = MaterialTheme.typography.titleLarge.copy(fontSize = 20.sp),
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
                         )
+                        // A terminal prompt: yellow for who is asking, white for the answer.
                         Text(
-                            when {
-                                active == null -> "> tap to start a playthrough"
-                                next != null -> "> next: ${next.title}"
-                                else -> "> main path complete"
+                            buildAnnotatedString {
+                                withStyle(SpanStyle(color = Desktop.Prompt)) { append("you@silentpath: ") }
+                                append(
+                                    when {
+                                        active == null -> "tap to start"
+                                        next != null -> "next \u2192 ${next.title}"
+                                        else -> "main path complete"
+                                    },
+                                )
                             },
-                            style = MaterialTheme.typography.bodySmall.copy(fontFamily = FontFamily.Monospace),
-                            color = MaterialTheme.colorScheme.primary,
+                            style = MaterialTheme.typography.bodySmall.copy(fontFamily = FontFamily.Monospace, fontWeight = FontWeight.Bold),
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
                         )
                     }
                 }
                 Spacer(Modifier.width(8.dp))
-                Surface(shape = MaterialTheme.shapes.medium, color = MaterialTheme.colorScheme.surface.copy(alpha = 0.92f), border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)) {
+                Surface(shape = MaterialTheme.shapes.medium, color = Desktop.Window.copy(alpha = 0.94f), contentColor = Color(0xFFE4EAF2), border = BorderStroke(1.dp, Desktop.WindowEdge)) {
                     AppIconButton(R.drawable.ic_settings, "Settings", onClick = onOpenSettings)
                 }
             }
             Spacer(Modifier.height(8.dp))
             Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                FilterChip(selected = layer.isEmpty(), onClick = { picked = "" }, label = { Text("Everything") })
+                LayerChip("Everything", layer.isEmpty()) { picked = "" }
                 Layers.ALL.filter { l -> fullGraph.nodes.any { it.layer == l } }.forEach { l ->
-                    FilterChip(selected = layer == l, onClick = { picked = if (layer == l) "" else l }, label = { Text(l) })
+                    LayerChip(l, layer == l) { picked = if (layer == l) "" else l }
                 }
             }
         }
@@ -252,12 +268,7 @@ private fun NodeSheet(
         Text(node.title, style = MaterialTheme.typography.titleLarge)
         if (node.address.isNotEmpty()) {
             Spacer(Modifier.height(6.dp))
-            Surface(shape = MaterialTheme.shapes.small, color = MaterialTheme.colorScheme.surfaceVariant, modifier = Modifier.clickable { clipboard.setText(AnnotatedString(node.address)) }) {
-                SelectionContainer {
-                    Text(node.address, style = MaterialTheme.typography.bodyMedium.copy(fontFamily = FontFamily.Monospace), modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp))
-                }
-            }
-            Text("Tap to copy. Type it into ETTDI exactly.", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            AddressBox(node.address)
         }
         if (node.warning.isNotEmpty()) {
             Spacer(Modifier.height(8.dp))
@@ -352,7 +363,9 @@ private fun NetworkCanvas(
             pan = if (startRect == null) Offset.Zero else Offset(size.width / 2f - startRect.center.x, header - startRect.top)
             first = false
         }
-        val dim = colors.onSurfaceVariant.copy(alpha = 0.35f)
+        // Drawn on the wallpaper, so lines and labels use the desktop's own colours rather than the theme's.
+        val ink = Color(0xFFE4EAF2)
+        val dim = Color.White.copy(alpha = 0.32f)
         // Edges first, so boxes sit on top of them.
         graph.edges.forEach { e ->
             val a = rectOf(e.from, size) ?: return@forEach
@@ -362,7 +375,7 @@ private fun NetworkCanvas(
             val color = when {
                 lit && main -> colors.primary
                 lit -> colors.primary.copy(alpha = 0.6f)
-                main -> colors.onSurfaceVariant.copy(alpha = 0.55f)
+                main -> Color.White.copy(alpha = 0.6f)
                 else -> dim
             }
             val stroke = Stroke(
@@ -393,32 +406,50 @@ private fun NetworkCanvas(
                 drawCircle(dim, radius = 5f * density.density * zoom, center = r.center)
                 return@forEach
             }
-            // Opaque, so links passing behind a box never show through it.
-            val fill = if (isFound) colors.primary.copy(alpha = 0.18f).compositeOver(colors.surface) else colors.surface
-            val border = when {
-                isNext -> colors.tertiary
-                isFound -> colors.primary
-                n.dead -> dim
-                n.main -> colors.onSurface.copy(alpha = 0.7f)
-                else -> colors.outline
-            }
-            val radius = CornerRadius(6f * density.density * zoom)
-            drawRoundRect(fill, r.topLeft, r.size, radius)
-            drawRoundRect(border, r.topLeft, r.size, radius, style = Stroke(width = (if (isNext) 2.5f else 1.2f) * density.density))
-            if (n.warning.isNotEmpty()) drawCircle(colors.error, radius = 3.5f * density.density * zoom, center = Offset(r.right - 8f * zoom * density.density, r.top + 8f * zoom * density.density))
+            // Each place is a small window: an opaque dark body with a thin edge, and a coloured line along one side
+            // the way the desktop's programs mark themselves. Green along the bottom for found, yellow for the next
+            // step, red along the top for a content warning.
+            val line = 2.5f * density.density * zoom.coerceAtLeast(0.6f)
+            drawRect(Desktop.Window, r.topLeft, r.size)
+            drawRect(
+                when {
+                    isNext -> Desktop.Prompt
+                    n.dead -> dim.copy(alpha = 0.18f)
+                    n.main -> Color.White.copy(alpha = 0.45f)
+                    else -> Desktop.WindowEdge
+                },
+                r.topLeft, r.size, style = Stroke(width = (if (isNext) 2f else 1f) * density.density),
+            )
+            if (isFound || isNext) drawRect(if (isNext && !isFound) Desktop.Prompt else colors.primary, Offset(r.left, r.bottom - line), Size(r.width, line))
+            if (n.warning.isNotEmpty()) drawRect(colors.error, r.topLeft, Size(r.width, line))
             if (zoom > 0.3f) {
                 val label = measurer.measure(
                     AnnotatedString(n.title),
                     style = TextStyle(
-                        fontSize = (11 * zoom).coerceAtLeast(7f).sp, fontFamily = FontFamily.Monospace,
-                        color = if (n.dead) dim else colors.onSurface,
+                        fontSize = (11.5f * zoom).coerceAtLeast(7f).sp,
+                        color = if (n.dead) dim else if (isFound) Color(0xFF9DF5B4) else ink,
                     ),
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis,
-                    constraints = Constraints(maxWidth = (r.width - 12 * density.density * zoom).toInt().coerceAtLeast(1)),
+                    constraints = Constraints(maxWidth = (r.width - 16 * density.density * zoom).toInt().coerceAtLeast(1)),
                 )
-                drawText(label, topLeft = Offset(r.left + 6 * density.density * zoom, r.center.y - label.size.height / 2f))
+                drawText(label, topLeft = Offset(r.left + 8 * density.density * zoom, r.center.y - label.size.height / 2f))
             }
         }
+    }
+}
+
+
+/** A level button on the desktop: a flat dark rectangle, lit with a green line when chosen. */
+@Composable
+private fun LayerChip(label: String, selected: Boolean, onClick: () -> Unit) {
+    Surface(
+        onClick = onClick,
+        shape = MaterialTheme.shapes.small,
+        color = if (selected) Color(0xFF12233A) else Desktop.Window.copy(alpha = 0.9f),
+        contentColor = if (selected) Color.White else Color(0xFFB5C2D4),
+        border = BorderStroke(1.dp, if (selected) MaterialTheme.colorScheme.primary.copy(alpha = 0.8f) else Desktop.WindowEdge),
+    ) {
+        Text(label, style = MaterialTheme.typography.labelLarge.copy(letterSpacing = 0.2.sp), modifier = Modifier.padding(horizontal = 14.dp, vertical = 8.dp))
     }
 }

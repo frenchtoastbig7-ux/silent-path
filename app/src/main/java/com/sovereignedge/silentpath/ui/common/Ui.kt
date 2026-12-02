@@ -5,6 +5,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -128,24 +129,21 @@ fun BigTitleBar(
     navigationIcon: @Composable () -> Unit = {},
     actions: @Composable androidx.compose.foundation.layout.RowScope.() -> Unit = {},
 ) {
+    // A maximised window's title bar: a thin light title on a navy strip.
     androidx.compose.material3.LargeTopAppBar(
         title = {
             Column {
-                Text(
-                    title.uppercase(),
-                    style = androidx.compose.material3.LocalTextStyle.current.copy(brush = com.sovereignedge.silentpath.ui.sunsetBrush()),
-                    maxLines = 1,
-                    overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
-                )
+                Text(title, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
                 if (subtitle != null) Text(subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1)
             }
         },
         navigationIcon = navigationIcon,
         actions = actions,
         scrollBehavior = scrollBehavior,
-        colors = androidx.compose.material3.TopAppBarDefaults.largeTopAppBarColors(
-            scrolledContainerColor = MaterialTheme.colorScheme.surfaceContainer,
-        ),
+        colors = if (MaterialTheme.colorScheme.background.luminance() < 0.5f) androidx.compose.material3.TopAppBarDefaults.largeTopAppBarColors(
+            containerColor = com.sovereignedge.silentpath.ui.Desktop.TitleBar,
+            scrolledContainerColor = com.sovereignedge.silentpath.ui.Desktop.TitleBar,
+        ) else androidx.compose.material3.TopAppBarDefaults.largeTopAppBarColors(),
     )
 }
 
@@ -156,7 +154,7 @@ fun Tile(
     tone: androidx.compose.ui.graphics.Color = MaterialTheme.colorScheme.surfaceContainerLow,
     content: @Composable androidx.compose.foundation.layout.ColumnScope.() -> Unit,
 ) {
-    // Framed like the game's panels: a thin bronze line around a dark field.
+    // A window on the desktop: a dark field with a thin frame.
     androidx.compose.material3.Surface(
         modifier = modifier,
         shape = MaterialTheme.shapes.large,
@@ -209,3 +207,30 @@ fun GroupLabel(text: String, modifier: Modifier = Modifier) {
         modifier = modifier.padding(start = 24.dp, end = 24.dp, top = 24.dp, bottom = 8.dp),
     )
 }
+
+// ---------- Desktop buttons ----------
+// Material's buttons are pills; a desktop's are flat rectangles. Screens import these two in place of Material's.
+
+/** The main action: a flat green rectangle. */
+@Composable
+fun Button(
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true,
+    colors: androidx.compose.material3.ButtonColors = androidx.compose.material3.ButtonDefaults.buttonColors(),
+    contentPadding: androidx.compose.foundation.layout.PaddingValues = androidx.compose.material3.ButtonDefaults.ContentPadding,
+    content: @Composable androidx.compose.foundation.layout.RowScope.() -> Unit,
+) = androidx.compose.material3.Button(onClick, modifier, enabled, MaterialTheme.shapes.medium, colors, contentPadding = contentPadding, content = content)
+
+/** A second action: a dark rectangle with a thin edge. */
+@Composable
+fun OutlinedButton(
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true,
+    colors: androidx.compose.material3.ButtonColors = androidx.compose.material3.ButtonDefaults.outlinedButtonColors(
+        containerColor = MaterialTheme.colorScheme.surfaceContainerHigh, contentColor = MaterialTheme.colorScheme.onSurface,
+    ),
+    contentPadding: androidx.compose.foundation.layout.PaddingValues = androidx.compose.material3.ButtonDefaults.ContentPadding,
+    content: @Composable androidx.compose.foundation.layout.RowScope.() -> Unit,
+) = androidx.compose.material3.OutlinedButton(onClick, modifier, enabled, MaterialTheme.shapes.medium, colors, contentPadding = contentPadding, content = content)

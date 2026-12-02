@@ -1,0 +1,83 @@
+[
+ {
+  "kind": "REFERENCE",
+  "layer": "Endings",
+  "category": "Endings",
+  "title": "Ending: All passions die",
+  "address": "",
+  "summary": "The ending you get by walking away before the final choice.",
+  "body": "**How to get it:** after running eee.rdx, the angels first offer you a way out by switching the PC off. Do it: open the start menu in the bottom-left corner and shut the system down before they ask you to choose.\n\n**Result:** you leave, and Somnambula does not make it. Unlocks All passions die.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/stats/975620/achievements"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "Endings",
+  "category": "Endings",
+  "title": "Ending: Commitment",
+  "address": "",
+  "summary": "The ending most players reach by answering the angels with anything at all.",
+  "body": "**How to get it:** wait until the angels ask you to choose, then type anything that is not the Emptiness word (see that page).\n\n**Note:** one guide says that once you hold every true-ending achievement, this input gives The End instead, so Commitment is easiest on a run where you are not chasing the true ending. Steam spells the achievement with a Cyrillic first letter, Сommitment.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/stats/975620/achievements"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "Endings",
+  "category": "Endings",
+  "title": "Ending: Emptiness",
+  "address": "",
+  "summary": "A special word at the final prompt gives the empty ending.",
+  "body": "**How to get it:** when the angels ask you to choose, type one specific word.\n\n**Which word is disputed.** The Russian 100% guide says the word for Death. The English walkthrough says end. Neither is confirmed on the English build in our notes; try **Death** first, then **end**, and tell us which one worked.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/stats/975620/achievements"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "Endings",
+  "category": "Endings",
+  "title": "Ending: The End",
+  "address": "",
+  "summary": "The true ending, where both you and Somnambula get out.",
+  "body": "**How to get it:** finish with the full set of true-ending achievements (see the checklist) and answer the angels the way you would for Commitment.\n\n**Disputed:** sources agree that achievements are the key but not on the details. A Steam player who already owned every achievement still could not get it until he earned the required ones again in that same save, so the check looks at the current game, not your Steam profile. How exactly the final input is judged is not settled.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/app/975620/discussions/0/570418436974358696/",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/stats/975620/achievements"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "Endings",
+  "category": "Endings",
+  "title": "True ending checklist",
+  "address": "",
+  "summary": "The eleven achievements to earn in one save before running eee.rdx.",
+  "body": "Earn all of these in the **same playthrough** before you answer the angels:\n1. Killer of Gods: Society of Opened Eyes password (Level D).\n2. Self-reflection: she.txt server, open all 15 files.\n3. Shhh...: the Silent House (Level B).\n4. IRL > Internet: the emoticon wall, answer Yes.\n5. Insider: the NightCat FTP.\n6. Time Killer: wear out the True Quotes Generator.\n7. Oh god, captcha!: click through 100chan's captchas.\n8. AAAAAAAAA: the AAAA page on VOID.\n9. You're monster: Random People Killer_2000.\n10. Great Mystery of the Universe: please.txt on The Guide, after paying the contract.\n11. Quack Quack: close the Schumann Resonances tab.\n\nThis list comes from one guide and is not confirmed elsewhere; Every dog... is not on it. To start a clean save, one player turned Steam Cloud off for the game and deleted the save files.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/app/975620/discussions/0/570418436974358696/",
+   "https://steamcommunity.com/stats/975620/achievements"
+  ]
+ }
+]

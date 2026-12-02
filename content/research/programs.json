@@ -1,0 +1,245 @@
+[
+  {
+    "kind": "PROGRAM",
+    "layer": "",
+    "category": "Story path",
+    "title": "ReduxOS desktop",
+    "address": "",
+    "summary": "The fake operating system the whole game runs inside, and what changes about it as you go deeper.",
+    "body": "**What it is:** Project DeepWeb never leaves one screen: a pretend PC running **ReduxOS**. Everything you do happens through its programs: the ETTDI browser, Downloads, Notepad, Terminal, Decryptor and the tools you pick up on the way.\n\n**How to use it**\n1. Double-click a desktop icon to open a program. In Levels D, C and B the icons light up under the mouse (added in the 2025 update).\n2. New programs you install from `.rdx` files appear as extra icons (Scavenger is the first one).\n3. The round button in the bottom-left corner is the Start menu (Shutdown, and the puzzle Skip).\n4. Keyboard shortcuts from the ReduxOS 2.0 update: **Ctrl+Q** closes a program, **Ctrl+M** minimises it, **Ctrl+Tab** cycles windows, **Ctrl+D** minimises everything.\n\n**How it changes**\n- **Start of Level B:** the PC \"crashes\" and reboots; a worm in the Level C program has broken Rafflesia's window (see Rafflesia).\n- **Level A:** the machine comes back in **safe mode** with a 256-colour look. Almost every program is gone: you get the browser and a Terminal showing a code, and little else. fsearcher stays locked until a story step later in Level A.\n- **Ending:** the last program takes over the screen; all browser tabs close.\n\n**Where players get stuck:** expecting a program that Level A has switched off. Work through the browser there.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Websites.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816",
+      "https://store.steampowered.com/news/app/975620"
+    ]
+  },
+  {
+    "kind": "PROGRAM",
+    "layer": "",
+    "category": "Story path",
+    "title": "ETTDI browser",
+    "address": "",
+    "summary": "The in-game browser for .ettdi sites and FTP servers, with tabs and a built-in file viewer.",
+    "body": "**What it is:** the only way onto the game's internet. It opens `https://….ettdi` sites and `ftp://` servers.\n\n**How to use it**\n1. Click the address bar, paste an address, press Enter. Right-clicking a link in a downloaded text file also offers to open it here.\n2. **Tabs:** Ctrl+T opens one, Ctrl+W closes one, Ctrl+Shift+T brings the last one back, and a middle click on a tab closes it. A tab only shows its close **X** when at least two tabs are open, which matters for one Level B puzzle.\n3. **FTP viewer:** an `ftp://` address opens a file list with folders. Protected servers ask for a username and password (get them with Rafflesia or from story files). Click a file to download it to Downloads; text and images can be previewed first.\n4. **Hidden files:** a site that shows nothing useful may still hold a file. Run fsearcher on the address, then add the path it finds to the end of the address and press Enter: the file downloads.\n\n**Gotchas**\n- Copy addresses exactly. Mixed-case and all-lowercase versions of the same address both loaded in our playthrough, but a single wrong character gives \"cannot be reached\".\n- Many listed sites are dead on purpose (\"cannot be reached\"). That is scenery, not a bug.\n- While the Executor of Desires scan runs (Level B), the 2025 build stops you closing or minimising the browser.\n- One developer server hides all its files the moment you download any of them: read everything in the preview first.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Websites.md",
+      "vault:FTP Servers.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816",
+      "https://store.steampowered.com/news/app/975620"
+    ]
+  },
+  {
+    "kind": "PROGRAM",
+    "layer": "",
+    "category": "Story path",
+    "title": "Downloads",
+    "address": "",
+    "summary": "Where every file you fetch from a site or server ends up, and where you read it.",
+    "body": "**What it is:** the file manager for everything you download: text files, images, audio, video and `.rdx` installers.\n\n**How to use it**\n1. Your very first lead is already here when the game starts: a text file with the first site's address.\n2. Click a file to open it. Text files with addresses can be copied from, and their links opened in the browser.\n3. Since ReduxOS 2.0 you can search by file name, mark favourites and filter to them. The 2025 update lets images open full screen.\n4. `.rdx` files are installers: run them from Downloads (or the desktop) to install the program.\n\n**When it first matters:** minute one, and on every level after.\n\n**Gotchas**\n- Some story steps drop a file here on their own (for example a chat log after an s_talk conversation).\n- Files from the developers' FTP vanish the instant you download one; see ETTDI browser.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Files.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816",
+      "https://store.steampowered.com/news/app/975620"
+    ]
+  },
+  {
+    "kind": "PROGRAM",
+    "layer": "",
+    "category": "Story path",
+    "title": "Notepad (Notes)",
+    "address": "",
+    "summary": "The built-in notepad, where you should keep every code fragment, address and login you find.",
+    "body": "**What it is:** a simple text editor. Since ReduxOS 2.0 it is dark and you can split text into several separate notes.\n\n**How to use it**\n1. Open it from the desktop and paste anything you will need again: the two halves of the Level D code, the five Level C fragments, the hitman site address and the wallet file name for Level A.\n2. Ctrl+Z undoes a change; reopening Notepad restored deleted text in the early patches.\n\n**When it first matters:** Level D, where you collect a long number in two halves on different sites.\n\n**Gotchas**\n- Players report Notepad losing what they typed (Steam threads \"My notes gets deleted\" and \"Autosave for Notes Doesn't Work\"). Keep a second copy outside the game, for example in this app.\n- The Level D number is very long; double-click it to select all of it before copying.",
+    "warning": "",
+    "confidence": "medium",
+    "sources": [
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://store.steampowered.com/news/app/975620",
+      "https://steamcommunity.com/app/975620/discussions/"
+    ]
+  },
+  {
+    "kind": "PROGRAM",
+    "layer": "",
+    "category": "Story path",
+    "title": "Terminal",
+    "address": "",
+    "summary": "The command prompt that launches fsearcher, s_talk and, after Level B starts, Rafflesia.",
+    "body": "**What it is:** ReduxOS's console. Several tools have no desktop icon and only run from here.\n\n**How to use it**\n1. Open Terminal from the desktop. In the early levels it opens with s_talk already running.\n2. Type `exit` to leave s_talk, then type the name of the tool you want, such as `fsearcher`.\n3. Text in the Terminal can be selected and copied (a fix from the first week of patches).\n\n**When it first matters:** Level D, the first time a site has a hidden file.\n\n**Gotchas**\n- After the Level C program's worm breaks Rafflesia's window, the cracker still works when started from Terminal.\n- At the start of Level A the Terminal shows a confirmation code that you paste into the browser page.\n- ReduxOS 2.0 also added a file-system view and a global chat to the Terminal (see their own pages).",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Websites.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816",
+      "https://store.steampowered.com/news/app/975620"
+    ]
+  },
+  {
+    "kind": "PROGRAM",
+    "layer": "",
+    "category": "Story path",
+    "title": "s_talk",
+    "address": "",
+    "summary": "A Terminal chat client that connects you to another user by IP address.",
+    "body": "**What it is:** one-to-one chat inside the Terminal. It is running whenever you open the Terminal in the early levels.\n\n**How to use it**\n1. Open the Terminal. If you only want another tool, type `exit` first.\n2. To reach someone, type `connect` followed by their chat IP, e.g. `connect 194.32.183.5`.\n3. Type replies normally. The conversations are scripted, so wording does not matter.\n\n**When it first matters:** Level C. A small thread linked from `11111111.txt` gives you Flowerkow's chat IP `194.32.183.5`. Talking to him hands you his FTP server and login, which you need.\n\n**Gotchas**\n- If you keep typing after he has given you the login, he swears at you and leaves; a chat backup file then shows up in Downloads. Harmless.\n- Disconnect when you are done before trying to run another tool.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Websites.md",
+      "vault:FTP Servers.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://store.steampowered.com/news/app/975620"
+    ]
+  },
+  {
+    "kind": "PROGRAM",
+    "layer": "",
+    "category": "Story path",
+    "title": "fsearcher",
+    "address": "",
+    "summary": "The Terminal tool that finds hidden files and folders on a site, the most-used tool in the game.",
+    "body": "**What it is:** a scanner for hidden paths. Most dead-end-looking pages on the main path hide a file you can only reach this way.\n\n**How to use it**\n1. Open Terminal, type `exit` if s_talk is running, then type `fsearcher`.\n2. Paste the site's address (without a path after it) and run it.\n3. It reports either \"no hidden files\" or a path such as `/links.txt` or `/Going_Deeper/read_me.txt`.\n4. In the browser, add that path to the end of the site address and press Enter. The file downloads.\n\n**When it first matters:** Level D, on the spiral-staircase site linked from `requests_57.txt`. Each new level then opens on a page whose only way on is a hidden file.\n\n**Gotchas**\n- Paste the address of the page you are actually on; a hidden file belongs to one specific site.\n- In Level A, fsearcher reports itself unavailable until you have completed the contract step; after that it works again (and finds a secret file on the next site).\n- An early patch (1.0.4) fixed fsearcher in Level A, so very old builds behaved differently.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Websites.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816",
+      "https://store.steampowered.com/news/app/975620"
+    ]
+  },
+  {
+    "kind": "PROGRAM",
+    "layer": "",
+    "category": "Optional",
+    "title": "Global chat",
+    "address": "",
+    "summary": "A public Terminal chat room added in the ReduxOS 2.0 update; flavour, not part of the main path.",
+    "body": "**What it is:** the developers' June 2020 update notes describe a global chat in the Terminal that every ReduxOS user can join.\n\n**How to use it:** our sources do not record the command or what is said there. It is not needed for any level, ending or achievement we know of.\n\n**Open question:** if you find it, note the command so this page can be completed.",
+    "warning": "",
+    "confidence": "medium",
+    "sources": [
+      "https://store.steampowered.com/news/app/975620"
+    ]
+  },
+  {
+    "kind": "PROGRAM",
+    "layer": "",
+    "category": "Optional",
+    "title": "File system viewer",
+    "address": "",
+    "summary": "A Terminal view of your own files, added in the ReduxOS 2.0 update; not needed to progress.",
+    "body": "**What it is:** the ReduxOS 2.0 notes say the Terminal can now list your files directly from the prompt.\n\n**How to use it:** the exact command is not in our sources. Downloads does the same job with a proper window, so you never need this view.\n\n**Open question:** the command name, and whether it shows anything Downloads hides.",
+    "warning": "",
+    "confidence": "medium",
+    "sources": [
+      "https://store.steampowered.com/news/app/975620"
+    ]
+  },
+  {
+    "kind": "PROGRAM",
+    "layer": "",
+    "category": "Story path",
+    "title": "Decryptor",
+    "address": "",
+    "summary": "The desktop app that turns scrambled strings into readable text, addresses or hints.",
+    "body": "**What it is:** paste in an encoded string, press decrypt, read the result.\n\n**How to use it**\n1. Copy the strange string (a hash, a long number, a jumble of letters).\n2. Open Decryptor, paste, decrypt.\n3. If the result is an address, open it in the browser; if it is a sentence, it is a hint.\n\n**Where it matters**\n- **Level D:** the code you get from the \"I'm not a robot\" check on the Lower site decodes to the Korean site's address.\n- **Level D:** both number halves pasted together (first then second, no space) decode to the password for the Level C installer.\n- **Level B:** the string on the \"press me\" page decodes to a hint for the puzzle chain that follows.\n\n**Gotchas**\n- Most odd strings in the game decode to nothing. \"No return\" is normal; it is not a wrong copy.\n- The Level C fragments (A to E) are **not** decrypted; they are typed straight into the installer.\n- Patch 1.0.4 fixed Decryptor problems in the launch build.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Ideas.md",
+      "vault:Websites.md",
+      "vault:Files.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  },
+  {
+    "kind": "PROGRAM",
+    "layer": "",
+    "category": "Story path",
+    "title": "Rafflesia",
+    "address": "",
+    "summary": "The FTP password cracker: give it a server's IP and it returns a login, if one can be found.",
+    "body": "**What it is:** a desktop tool that recovers the username and password of a protected FTP server.\n\n**How to use it**\n1. Copy the server's IP only, e.g. `120.24.1.175`, not the whole `ftp://` address.\n2. Open Rafflesia, paste the IP, run it.\n3. Copy the username and password into the FTP login box in the browser.\n\n**When it first matters:** Level D, for BaqooGun's server listed in `brief.txt`. Level C uses it again on the server named in `read_me.txt`.\n\n**After Level C:** the Level C program carries a worm. When Level B begins you are told it has killed Rafflesia, and the desktop app no longer works. **It still runs from the Terminal**, which is how you open the optional protected servers in Level B (one of them leads to an achievement).\n\n**Gotchas**\n- Before the 2025 Final Update a trailing `/` after the IP made it fail; the current build accepts it, but pasting the bare IP is still safest.\n- Some servers return nothing (\"N/A\"): they are either open already or not meant to be cracked.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:FTP Servers.md",
+      "vault:Websites.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816",
+      "https://store.steampowered.com/news/app/975620"
+    ]
+  },
+  {
+    "kind": "PROGRAM",
+    "layer": "",
+    "category": "Story path",
+    "title": "Scavenger (radio.rdx)",
+    "address": "",
+    "summary": "A radio decoder installed from radio.rdx that turns a numbers-station page into readable words.",
+    "body": "**What it is:** the program inside `radio.rdx`, found on Flowerkow's FTP in Level C. Installing it adds **Scavenger** to the desktop.\n\n**How to use it**\n1. Download `radio.rdx` from the Flowerkow server and run it.\n2. Open Scavenger.\n3. Paste the address of the Number Station site (the page with a broken-looking audio player, linked from `netscr.txt`).\n4. It spells out a spoken message word by word; read the words as a sentence.\n\n**When it first matters:** Level C. The message gives you one of the five code fragments and the address of the next FTP server.\n\n**Gotchas**\n- Paste the address **without a trailing slash**, or it will not decode.\n- You find the Number Station page before you own Scavenger. Keep the address in Notepad or leave the tab open.\n- Grab `money.txt` from the same server while you are there; it is needed at the very end.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Websites.md",
+      "vault:FTP Servers.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816"
+    ]
+  },
+  {
+    "kind": "PROGRAM",
+    "layer": "",
+    "category": "Story path",
+    "title": "Level installers (.rdx)",
+    "address": "",
+    "summary": "The four .rdx programs that move you from one level of the internet to the next.",
+    "body": "**What they are:** every level ends with a program you download and run. Most ask for a password built from clues on that level.\n\n1. **Level D → C:** `level_c.rdx` on the FTP linked from The Passes (installs as `c.rdx`). Asks for a password: decrypt the two number halves.\n2. **Level C → B:** `level_b.rdx` on the site linked from `level_b.txt`. Asks for the five fragments A to E in alphabetical order, joined together, no decrypting.\n3. **Level B → A:** `searcher.rdx` on the FTP at the bottom of the \"How to get to Level A\" note. No password; a cut-scene plays and the PC restarts in safe mode.\n4. **Ending:** `eee.rdx` in the Program folder of the last FTP. Running it starts the final conversation; what you type decides the ending.\n\n**Gotchas**\n- Run the installer from Downloads or the desktop after it downloads; it does nothing while still on the server.\n- The Level C program is what infects Rafflesia. There is no way to avoid this.\n- Speedrunners skip the tutorial with `/disconnect` and type the known addresses directly.\n\n**Passwords (spoiler):** Level C installer `Hedera`; Level B installer `65653822142389927743`.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Files.md",
+      "vault:Ideas.md",
+      "vault:FTP Servers.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3769189707"
+    ]
+  },
+  {
+    "kind": "PROGRAM",
+    "layer": "",
+    "category": "Story path",
+    "title": "Start menu (Shutdown, Skip)",
+    "address": "",
+    "summary": "The round button at the bottom left: shuts the PC down and holds a Skip button for one hard puzzle.",
+    "body": "**What it is:** ReduxOS's Start menu, opened from the circle in the bottom-left corner.\n\n**Shutdown**\n- The proper way to quit. Early patches made Alt+F4 work, but the developers still recommend Shutdown.\n- During the finale, shutting the PC down when you are urged to is one of the ways the game can end (see Endings).\n\n**Skip**\n- Lets you pass the three-minute timed puzzle on the \"really dangerous spot\" page in Level B without solving it.\n- Sources disagree on where to press it: a Steam thread points to the in-game Start menu, while one guide says to choose Skip from the main menu before loading the game. Try the Start menu first.\n- If you start the timer and want out, quit with Alt+F4, relaunch, and enter the page's address again.\n\n**Gotcha:** the timed puzzle is solvable, but many players call it near impossible. Skipping still lets you carry on along the main path.",
+    "warning": "",
+    "confidence": "medium",
+    "sources": [
+      "https://steamcommunity.com/app/975620/discussions/0/3731826842439661192/",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://store.steampowered.com/news/app/975620",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  }
+]

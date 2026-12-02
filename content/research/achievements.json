@@ -1,0 +1,240 @@
+[
+ {
+  "name": "Spiral Staircase",
+  "requirement": "Complete Level D: enter Hedera into c.rdx.",
+  "proves": {
+   "story": "c.rdx: into Level C"
+  },
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+  ]
+ },
+ {
+  "name": "Point of No Return",
+  "requirement": "Complete Level C: enter the five-piece code into level_b.rdx.",
+  "proves": {
+   "story": "Five codes: into Level B"
+  },
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+  ]
+ },
+ {
+  "name": "To infinity and beyond!",
+  "requirement": "Complete Level B: run searcher.rdx from ftp://53.11.109.87.",
+  "proves": {
+   "story": "searcher.rdx: into Level A"
+  },
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+  ]
+ },
+ {
+  "name": "All passions die",
+  "requirement": "Hidden. Shut the PC down from the start menu before the angels ask for your choice.",
+  "proves": {},
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+  ]
+ },
+ {
+  "name": "Commitment",
+  "requirement": "Hidden. Type anything except the Emptiness word at the angels' prompt. Steam spells it Сommitment.",
+  "proves": {},
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+  ]
+ },
+ {
+  "name": "The End",
+  "requirement": "Hidden. True ending: hold the eleven checklist achievements in the same save, then answer the angels. Details disputed.",
+  "proves": {},
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/app/975620/discussions/0/570418436974358696/"
+  ]
+ },
+ {
+  "name": "Emptiness",
+  "requirement": "Hidden. Type the special word at the angels' prompt: Death per one guide, end per another.",
+  "proves": {},
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+  ]
+ },
+ {
+  "name": "Nice to meet you",
+  "requirement": "Watch the credits to the end after finishing the game.",
+  "proves": {},
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "name": "Time Killer",
+  "requirement": "Click the True Quotes Generator's red button until it gives up (address reversed in sfdjadf.txt).",
+  "proves": {},
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816",
+   "vault:Websites.md"
+  ]
+ },
+ {
+  "name": "Insider",
+  "requirement": "Reach the NightCat FTP via the corner link in the SMNMBL chat and nightcatstudios/ftp.txt.",
+  "proves": {},
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "vault:Websites.md"
+  ]
+ },
+ {
+  "name": "Quack Quack",
+  "requirement": "Close the Schumann Resonances tab on The Guide (one source).",
+  "proves": {},
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "name": "Shhh...",
+  "requirement": "Open the Silent House link in DBC_2018_03_16.txt on Ameli's server.",
+  "proves": {},
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816",
+   "vault:Files.md"
+  ]
+ },
+ {
+  "name": "You're monster",
+  "requirement": "Hidden. Press the button on Random People Killer_2000 (VOID, left-pointing triangle).",
+  "proves": {},
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816",
+   "vault:Websites.md"
+  ]
+ },
+ {
+  "name": "Speedrunner",
+  "requirement": "Reach ftp://101.74.178.103 within about 60 seconds of a new game (/disconnect skips the tutorial).",
+  "proves": {},
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3769189707"
+  ]
+ },
+ {
+  "name": "AAAAAAAAA",
+  "requirement": "Hidden. Open the AAAA page on the up-pointing VOID triangle. Steam writes the name in Cyrillic А letters.",
+  "proves": {},
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816",
+   "vault:Websites.md"
+  ]
+ },
+ {
+  "name": "IRL > Internet",
+  "requirement": "Hidden. Erase the :) emoticon wall and answer Yes on Do we know each other?",
+  "proves": {},
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "vault:Websites.md"
+  ]
+ },
+ {
+  "name": "Killer of Gods",
+  "requirement": "Hidden. Enter the Society of Opened Eyes password (eternity or infinity; English word unconfirmed).",
+  "proves": {},
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "name": "Self-reflection",
+  "requirement": "Hidden. Download and open all 15 files on the she.txt server (145.201.34.12).",
+  "proves": {},
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816"
+  ]
+ },
+ {
+  "name": "Every dog...",
+  "requirement": "Hidden. Open the second part of f***urself's confession via /q.txt.",
+  "proves": {},
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816"
+  ]
+ },
+ {
+  "name": "Great Mystery of the Universe",
+  "requirement": "Hidden. Open the yakuza. page from /yakuza/please.txt on The Guide.",
+  "proves": {},
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "vault:Websites.md"
+  ]
+ },
+ {
+  "name": "Oh god, captcha!",
+  "requirement": "Click through every captcha on 100chan.",
+  "proves": {},
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/stats/975620/achievements",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816"
+  ]
+ }
+]

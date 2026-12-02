@@ -1,0 +1,70 @@
+# Silent Path
+
+An unofficial, fan-made Android companion for **Project DeepWeb** (NightCat Studios, 2020). The guide ships inside
+the app and works offline: the main path in play order, every site, FTP server and file worth opening, the puzzles
+with help that opens one step at a time, and a map of the game's fake internet that lights up as you go. AI is an
+optional extra on top, never a requirement. The app contains no game artwork.
+
+It covers the first game only. *Eternal Nightmare* plays differently and will get its own guide.
+
+> Not affiliated with, endorsed by or sponsored by NightCat Studios. Project DeepWeb is the property of its owners.
+
+## What it does
+
+| Network | Now | Walkthrough | Puzzle |
+| --- | --- | --- | --- |
+| ![The network map](docs/network.png) | ![The Now tab](docs/now.png) | ![The walkthrough](docs/walkthrough.png) | ![A puzzle page with the hint shown](docs/puzzle.png) |
+
+- **Network (home).** The game's sites, servers, files and programs drawn as a graph, one level at a time (Tutorial,
+  Level D, C, B, A, Endings) or all at once. Lines show what leads where: a link, an address in a file, a password.
+  The main path runs down the middle; side places hang off to either side. Places you have found are lit, and with
+  "hide the path ahead" on, places you haven't reached stay unnamed. Tap a node for its address (tap to copy), what
+  leads to it, and its page.
+- **Now.** The next step on the main path, where you get it from, and side places worth opening in the level you
+  are in.
+- **Walkthrough.** 39 steps from the tutorial to the four endings, one objective at a time if you want, with later
+  steps covered until you tap them.
+- **Puzzles.** Each puzzle opens as a nudge, then a hint, then the answer, a tap at a time. A playthrough's setup
+  decides how much shows at first.
+- **Content warnings.** The game uses disturbing sites as props. Pages for them are written neutrally, say only what
+  you need to move on, and sit behind a warning you tap through.
+- **Playthroughs.** A short setup asks how you want to play, which ending you are going for and how much puzzle help
+  you want. Progress, found places and a journal are kept per playthrough.
+- **Steam sync (optional).** Catch a playthrough up from a public Steam profile's achievements, with no sign-in.
+- **AI button (optional).** Hands your question, with your playthrough, to the assistant you already use.
+
+## What's in the guide
+
+221 pages: 39 walkthrough steps, 69 sites, 16 FTP servers, 13 files, 29 puzzles, 14 programs and 41 reference pages
+(users, lore, endings, tips, updates). The network map has 125 places and 158 links. 31 pages carry a content warning.
+21 achievements are listed, three of which tick a walkthrough step when synced. The guide follows the 2025 Final
+Update.
+
+## How accurate it is
+
+The guide was written from a first-hand playthrough's notes and from public guides. Pages backed by both are marked
+high confidence; pages with one source say so, and sources are listed at the foot of each page. A few things are
+still open (which word the Emptiness ending takes, the exact condition for the true ending, some logins seen in one
+source only). Addresses are copied exactly, but some may differ between game versions. Every page can be edited in
+the app.
+
+## The built-in guide
+
+`app/src/main/assets/content/pack.json` is loaded into the database on first run and again whenever an update carries
+a newer version. An update refreshes built-in pages only: ticks, found places, notes and entries the player added are
+kept.
+
+Research lives in `content/research/` and the network in `content/graph/`, in the formats described in
+`content/RESEARCH.md`. Build the pack with `tools/build_pack.py VERSION <files...>`, walkthrough files first in play
+order; it also writes `achievements.json` beside the pack. `tools/overlap_check.py` checks that text is in the
+project's own words.
+
+## Building
+
+JDK 21 and the Android SDK. `./gradlew :app:assembleDebug`, tests with `./gradlew :app:testDebugUnitTest`. Release
+signing reads `silentpath.storeFile`, `silentpath.storePassword`, `silentpath.keyAlias` and `silentpath.keyPassword`
+from `~/.gradle/gradle.properties`.
+
+## Licence
+
+Apache License 2.0. © 2026 Sovereign Edge Inc. See LICENSE and NOTICE.

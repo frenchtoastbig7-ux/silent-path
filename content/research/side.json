@@ -1,0 +1,692 @@
+[
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Dead end",
+  "title": "Lower's hidden picture",
+  "address": "https://98eoch1sjnt185ilrj7b.ettdi",
+  "summary": "Clicking the symbol on Lower opens an unsettling picture and nothing more.",
+  "body": "**How you get here:** Click the odd symbol on Lower instead of the captcha box.\n\n**What's here**\n1. A single eerie image of a woman.\n2. No links, no hidden files.\n\n**Leads to:** Nothing. Go back and use the captcha box.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Dead end",
+  "title": "unkn0wn",
+  "address": "https://8axe4vgx7mjky2pp1i67.ettdi",
+  "summary": "An anonymous chat roulette on the Hidden Wiki.",
+  "body": "**How you get here:** Social Media list on the Hidden Wiki.\n\n**What's here**\n1. You get an ID; one stranger connects, insults your ID and leaves.\n2. Nobody else turns up.\n\n**Leads to:** Nothing.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Dead end",
+  "title": "RichWeb",
+  "address": "https://R1CHweB5rik635YZz6b3.ettdi",
+  "summary": "A social network for the rich with a paid sign-up.",
+  "body": "**How you get here:** Social Media list on the Hidden Wiki.\n\n**What's here**\n1. Sign-up costs $5000 through Yiqun payment.\n2. Sign-in wants a RichID and password; no source has one.\n\n**Leads to:** Nothing known. Players still ask how to get in.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/975620/discussions/0/591780152569268441/"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Dead end",
+  "title": "Gold Sky",
+  "address": "https://GOLDSKY4kV5uK25TdSssE.ettdi",
+  "summary": "A drug shop listed on the Hidden Wiki and mentioned in requests_57.txt.",
+  "body": "**How you get here:** Stores list on the Hidden Wiki.\n\n**What's here**\n1. Product listings and payment in yiqun, bytecoin or webcoin.\n2. The odd product names are not codes.\n\n**Leads to:** Nothing.",
+  "warning": "A drug market used as a prop.",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Dead end",
+  "title": "Hidden Market",
+  "address": "https://b3v1SvZcYkF24Aa3X00n.ettdi",
+  "summary": "A gun shop that is permanently under maintenance.",
+  "body": "**How you get here:** Stores list on the Hidden Wiki.\n\n**What's here**\n1. A maintenance notice.\n\n**Leads to:** Nothing.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Dead end",
+  "title": "Adult site",
+  "address": "https://U98bRr4u42IoukEY0L3c.ettdi",
+  "summary": "A porn listing that shuts its own tab.",
+  "body": "**How you get here:** Porn list on the Hidden Wiki.\n\n**What's here**\n1. The tab closes as soon as it opens.\n\n**Leads to:** Nothing.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Dead end",
+  "title": "Abuse-material listing (prop)",
+  "address": "https://9kVcmcOZs5UeH650jP28.ettdi",
+  "summary": "A page the game presents as child-abuse material; there is nothing to do here.",
+  "body": "**How you get here:** Porn list on the Hidden Wiki; CP_BRUH.txt on Flowerkow's FTP links it again.\n\n**What's here**\n1. Three video files that all return an error.\n2. Their file names are not Decryptor codes.\n\n**Leads to:** Nothing. Move on.",
+  "warning": "The game presents this page as child-abuse material. Nothing is shown and nothing is needed here.",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Ideas.md",
+   "vault:Files.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Dead end",
+  "title": "Spinning Circles",
+  "address": "https://DsKnFz8YjF3bctvzrycw.ettdi",
+  "summary": "An art page where circles chase the mouse.",
+  "body": "**How you get here:** Art list on the Hidden Wiki.\n\n**What's here**\n1. Circles that follow the cursor.\n\n**Leads to:** Nothing.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "",
+  "category": "Dead end",
+  "title": "Blank page (106A3...)",
+  "address": "https://106A3aGF2e8n7pVujdVE.ettdi",
+  "summary": "An empty page that keeps showing up in three different levels.",
+  "body": "**How you get here:** Art list on the Hidden Wiki; a half-censored link on Temp Forum 17; the big triangle on the VOID page.\n\n**What's here**\n1. A blank page with no hidden files.\n\n**Leads to:** Nothing. On the Temp Forum, Lxvs himself calls it a miss.\n\n**Where players get stuck**: The forum shows it as https://106A3aGF2***7pVujdVE.ettdi; it is the same blank page.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "",
+  "category": "Dead end",
+  "title": "Unreachable links",
+  "address": "",
+  "summary": "Addresses that only answer with Site cannot be reached.",
+  "body": "**How you get here:** Hidden Wiki lists, brief.txt, weblinks.txt, and the once valid links note on the Hub of useful information.\n\n**What's here**\n1. https://ab1mqPtkxAfDe0ds4wWu.ettdi\n2. https://R0StkuCpZrDj2rV8E3Zb.ettdi\n3. https://iiFbKaWOVRImQK7N9pPs.ettdi\n4. https://fVE2FJ7QvaR9VUmi4WK1.ettdi (the Hub's mail logins are for this one)\n5. https://QrfMr2jqH7kjqlJErjLT.ettdi\n6. https://UeedgXXxLBTEvYYifedm.ettdi\n7. https://PoJpwZttOQ3tDsVTISzH.ettdi (from forum.txt)\n8. https://EaZsftiYLZHLV5NVzYUE.ettdi (from weblinks.txt)\n9. https://qRkJcuUgoIZ55PSvKE2F.ettdi (from requests_57.txt)\n10. aaaaaaaaaaaaaaaaaaaaa.ettdi (on the Hidden Wiki)\n\n**Leads to:** Nothing.\n\n**Where players get stuck**: brief.txt's third link, https://UWByk3Di5MKfBcRilgvM.ettdi, is also dead in Level D, and many players stall on it. It only comes alive in Level B, as the red dot page linked from the SMNMBL chat. Do not wait for it in Level D.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/975620/discussions/0/3827536762639373872/"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Secret",
+  "title": "Society of Opened Eyes",
+  "address": "https://smzssE16xJrbu9Lj1Qfj.ettdi",
+  "summary": "A cult site with a password box; the password is worth an achievement.",
+  "body": "**How you get here:** DBC_2018_07_02.txt in the important folder on the BaqooGun FTP.\n\n**What's here**\n1. A slogan about closing eyes in order to open them.\n2. A password box (see the Society of Opened Eyes password puzzle).\n\n**Leads to:** Killer of Gods.\n\n**Where players get stuck**: Hedera is not the answer here.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/app/975620/discussions/0/591780152569268441/"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Optional",
+  "title": "Society of Closed Eyes",
+  "address": "https://1T69oXYsABPbgHD472Ok.ettdi",
+  "summary": "The rival cult's archive, which holds the clue to the Opened Eyes password.",
+  "body": "**How you get here:** DBC_2018_01_01.txt in the Buffoons folder on the BaqooGun FTP.\n\n**What's here**\n1. Click the title to open the group's archive and code.\n2. They see people as creators and observers and value the single instant (a blink).\n\n**Leads to:** The idea you need for the Society of Opened Eyes password.\n\n**Where players get stuck**: The operator's notes spell the address two ways, ending 472Ok and 4720k; the 472Ok spelling is the one recorded as visited.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "vault:FTP Servers.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Dead end",
+  "title": "darkface",
+  "address": "https://dd4rkLK0r7ne44nmo13X.ettdi",
+  "summary": "A site that wants a phone number entered one click at a time.",
+  "body": "**How you get here:** requests_57.txt on the BaqooGun FTP.\n\n**What's here**\n1. A phone field you can only raise by one per click.\n\n**Leads to:** Nothing known.\n\n**Where players get stuck**: Do not try to click a full number in.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Secret",
+  "title": "ettdi.ettdi",
+  "address": "https://ettdi.ettdi",
+  "summary": "The browser's own home site hides the start of the Self-reflection hunt.",
+  "body": "**How you get here:** Second link in links.txt; also named in requests_57.txt.\n\n**What's here**\n1. fsearcher finds /she.txt.\n2. she.txt is encrypted; Decryptor gives an FTP address.\n\n**Leads to:** The she.txt server, 145.201.34.12.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816"
+  ]
+ },
+ {
+  "kind": "FTP",
+  "layer": "Level D",
+  "category": "Secret",
+  "title": "she.txt server",
+  "address": "ftp://145.201.34.12",
+  "summary": "Fifteen files that make up the Self-reflection achievement.",
+  "body": "**How you get here:** Decrypting she.txt from ettdi.ettdi.\n\n**What's here**\n1. Fifteen files. Download every one, then open each from Downloads.\n\n**Leads to:** Self-reflection.\n\n**Where players get stuck**: Downloading alone is not enough; open them all.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level C",
+  "category": "Optional",
+  "title": "EETDI Developer",
+  "address": "https://dev.ettdi.ettdi",
+  "summary": "A how-to page on setting up your own ETTDI site.",
+  "body": "**How you get here:** REALLY_HOOPLA.txt in the Info folder on Flowerkow's FTP.\n\n**What's here**\n1. Instructions for building an .ettdi site. Background only.\n\n**Leads to:** Nothing.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level C",
+  "category": "Dead end",
+  "title": "Butterfly site",
+  "address": "https://Ikt1ezI9bZ16EN40eEl4.ettdi",
+  "summary": "A Japanese-language page with one line about burning butterflies.",
+  "body": "**How you get here:** weblinks.txt on the Untitled FTP.\n\n**What's here**\n1. One line of text in Japanese.\n\n**Leads to:** Nothing.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level C",
+  "category": "Dead end",
+  "title": "SCREW YOU",
+  "address": "https://hd5VpXM2y926mh4GoM5L.ettdi",
+  "summary": "A defaced site that used to be called deeply.",
+  "body": "**How you get here:** weblinks.txt on the Untitled FTP.\n\n**What's here**\n1. A note that the site was hacked and its servers flooded.\n2. Mentions the users Kkk71r and f***urself.\n\n**Leads to:** Nothing.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Usr Names.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level C",
+  "category": "Dead end",
+  "title": "Gloom",
+  "address": "https://GfXPMUjZ4k8DzsV5cAtK.ettdi",
+  "summary": "A short dark poem.",
+  "body": "**How you get here:** Gloom.txt on the Untitled FTP.\n\n**What's here**\n1. One stanza. No hidden files.\n\n**Leads to:** Nothing.",
+  "warning": "The poem and the file that links it talk about wanting to die.",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md"
+  ]
+ },
+ {
+  "kind": "FTP",
+  "layer": "Level C",
+  "category": "Dead end",
+  "title": "Test FTP",
+  "address": "ftp://39.1.156.100",
+  "summary": "An empty test server.",
+  "body": "**How you get here:** Empty_servr.txt on the Untitled FTP.\n\n**What's here**\n1. fkjg.txt, an empty file.\n\n**Leads to:** Nothing.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:FTP Servers.md",
+   "vault:Files.md"
+  ]
+ },
+ {
+  "kind": "FILE",
+  "layer": "Level C",
+  "category": "Dead end",
+  "title": "Untitled FTP side files",
+  "address": "ftp://39.191.88.255",
+  "summary": "Most of the Untitled server is mood pieces, some of them disturbing.",
+  "body": "**How you get here:** The Untitled FTP (39.191.88.255).\n\n**What's here**\n1. Bills_joy_room.txt and why_im_still_saving_this.txt: disturbing writing, nothing to use.\n2. DEADLY_FILE(WARNING!!!).png and the photos: no codes found in them.\n3. DBC_2016_07_14.txt (Ameli and Lxvs) and DBC_2018_04_18.txt: background chats.\n\n**Leads to:** Only weblinks.txt, netscr.txt, 11111111.txt and Empty_servr.txt lead anywhere.",
+  "warning": "Bills_joy_room.txt is written as a killer's poem about children. Skip it.",
+  "confidence": "medium",
+  "sources": [
+   "vault:FTP Servers.md",
+   "vault:Files.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level C",
+  "category": "Dead end",
+  "title": "Or, better, yet?",
+  "address": "https://XubKbcrG6Iyphe0yfCPx.ettdi",
+  "summary": "A site the game presents as encouraging suicide.",
+  "body": "**How you get here:** I_want_to_kill_myself.txt on Flowerkow's FTP.\n\n**What's here**\n1. Nothing needed for the story.\n\n**Leads to:** Nothing. Move on.",
+  "warning": "Suicide is the subject of this page. If that is on your mind for real, please talk to someone you trust or a local helpline.",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md"
+  ]
+ },
+ {
+  "kind": "FILE",
+  "layer": "Level C",
+  "category": "Optional",
+  "title": "Flowerkow FTP side files",
+  "address": "ftp://199.14.11.102",
+  "summary": "Flowerkow's server has one file you must keep for Level A and a lot of background.",
+  "body": "**How you get here:** s_talk connect 194.32.183.5.\n\n**What's here**\n1. money.txt: two webcoin wallet logins. **Keep it**, Level A needs it.\n2. servers.txt: nine FTP addresses; only 40.182.81.92 (~tulpae~) answers.\n3. information.txt: what the game's deadly files are meant to be.\n4. ausiahiudg.txt: a string that does not decrypt.\n5. DBC folder: only DBC_2016_09_02 and DBC_2016_12_04 open; the rest error.\n\n**Leads to:** ~tulpae~ FTP, EETDI Developer, Or, better, yet?, the abuse-material listing.\n\n**Where players get stuck**: Leaving without money.txt. You can come back for it later.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:FTP Servers.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "FTP",
+  "layer": "Level C",
+  "category": "Dead end",
+  "title": "~tulpae~",
+  "address": "ftp://40.182.81.92",
+  "summary": "A small server about an imaginary girlfriend.",
+  "body": "**How you get here:** servers.txt on Flowerkow's FTP.\n\n**What's here**\n1. tulips_in_love.txt: shows as blank but reports 3 bytes. Unexplained.\n2. Lily.txt and tulpa.png: background.\n\n**Leads to:** Nothing found.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:FTP Servers.md",
+   "vault:Files.md"
+  ]
+ },
+ {
+  "kind": "FTP",
+  "layer": "Level B",
+  "category": "Optional",
+  "title": "backups718",
+  "address": "ftp://32.125.61.23",
+  "summary": "Two chat logs that point to a site Oblivion444 tried to hide.",
+  "body": "**How you get here:** The first thread on Temp Forum 17.\n\n**What's here**\n1. DBC_2018_12_03.txt: Lxvs and Ameli; contains the :) address.\n2. DBC_2018_12_04.txt: the rest of that chat.\n\n**Leads to:** The :) page.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:FTP Servers.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Secret",
+  "title": ":)",
+  "address": "https://SoZLBdubDpHsljP6sdXC.ettdi",
+  "summary": "A wall of text smileys that is really an editable box.",
+  "body": "**How you get here:** DBC_2018_12_03.txt on backups718.\n\n**What's here**\n1. See the Emoticon wall puzzle.\n\n**Leads to:** Do we know each other?",
+  "warning": "Erasing the smileys shows short stories about deaths.",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Secret",
+  "title": "Do we know each other?",
+  "address": "https://3bbwbMSIcwfNDwc6Xz0h.ettdi",
+  "summary": "One question, one chance.",
+  "body": "**How you get here:** The link left when the :) page is empty.\n\n**What's here**\n1. Yes: a message from Oblivion444 and IRL > Internet.\n2. No: a blank page, and you cannot get the question back.\n\n**Leads to:** IRL > Internet.\n\n**Where players get stuck**: Answering No. The operator did, and it locked the page.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Secret",
+  "title": "NightCat Studios",
+  "address": "https://nightcatstudios/",
+  "summary": "The developers' own page, tucked into a corner of the SMNMBL chat.",
+  "body": "**How you get here:** A small link in the bottom-left of the SMNMBL chat (https://SBMN38szcVbH87pl5r15.ettdi).\n\n**What's here**\n1. fsearcher finds /ftp.txt, which gives the NightCat FTP.\n\n**Leads to:** NightCat FTP.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "FTP",
+  "layer": "Level B",
+  "category": "Secret",
+  "title": "NightCat FTP",
+  "address": "ftp://108.36.90.17",
+  "summary": "The developers' chat logs; reaching it unlocks Insider.",
+  "body": "**How you get here:** ftp.txt from the NightCat Studios page.\n\n**What's here**\n1. Eight DBC_0000_00_0x logs.\n2. Insider unlocks on arrival.\n\n**Leads to:** Nothing else.\n\n**Where players get stuck**: Downloading any file throws an error and hides every file. Read them in the preview first, and only download the one about Somnambula, which is too long to preview.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:FTP Servers.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Secret",
+  "title": "Silent House",
+  "address": "https://s1lentH0use9y52nzIFn.ettdi",
+  "summary": "The fabled Silent House turns out to be a joke.",
+  "body": "**How you get here:** DBC_2018_03_16.txt in the memeli folder on Ameli's server.\n\n**What's here**\n1. A drawing of a house. Opening it unlocks Shhh...\n\n**Leads to:** Nothing.\n\n**Where players get stuck**: It is an optional side site, not the goal of the game.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816"
+  ]
+ },
+ {
+  "kind": "FILE",
+  "layer": "Level B",
+  "category": "Optional",
+  "title": "AmeliFTP side files",
+  "address": "ftp://13.41.79.11",
+  "summary": "Ameli's server is on the story path, but most of its files are optional extras.",
+  "body": "**How you get here:** The comment under the second video on GOMORRAH (https://OurP0rn32AB0Y57Pvl8r.ettdi); login Ameli / jot4r0uu777.\n\n**What's here**\n1. internet/Hub_of_Useless_Info.txt: the story link.\n2. internet/sfdjadf.txt: the reversed True Quotes address.\n3. memeli/DBC_2018_03_16.txt: the Silent House link.\n4. old/DBC_2018_04_11.txt: three locked FTPs, one of them f***urself's.\n5. old/dipveb.txt: They're watching you.\n6. linkz.txt: 100chan, Dialogues Generator, Survey.\n7. SUICIDE_SHIT folder and death_note.txt: nothing useful; skip.\n\n**Leads to:** Hub of Useless Info, Silent House, True Quotes Generator, f***urself's FTP, 100chan.",
+  "warning": "One folder and one file deal with suicide and a list of names; nothing in them is needed.",
+  "confidence": "high",
+  "sources": [
+   "vault:FTP Servers.md",
+   "vault:Files.md",
+   "vault:Usr Names.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Optional",
+  "title": "True Quotes Generator",
+  "address": "https://upwwajbawnnujehj13dt.ettdi",
+  "summary": "A one-button quote site you can wear out.",
+  "body": "**How you get here:** sfdjadf.txt on Ameli's server, read backwards.\n\n**What's here**\n1. A red button that shows quotes.\n\n**Leads to:** Time Killer.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Dead end",
+  "title": "They're watching you",
+  "address": "https://mrWikYyD5vBeT0aYWfT6.ettdi",
+  "summary": "An eye that shows once and then whites out.",
+  "body": "**How you get here:** dipveb.txt on Ameli's server.\n\n**What's here**\n1. A picture of an eye with text under it, then a white screen.\n2. The operator could not reload it.\n\n**Leads to:** Nothing known.\n\n**Where players get stuck**: Whether the text matters is an open question.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Optional",
+  "title": "100chan",
+  "address": "https://olcpJFVBL4Y6YBiwZft1.ettdi",
+  "summary": "An imageboard that never lets you in.",
+  "body": "**How you get here:** linkz.txt on Ameli's server.\n\n**What's here**\n1. A captcha gate that accepts nothing.\n\n**Leads to:** Oh god, captcha! (see the 100chan captchas puzzle).",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Dead end",
+  "title": "Dialogues Generator",
+  "address": "https://3mTo1TU9WNBjHO28UNg4.ettdi",
+  "summary": "Nonsense chats from a generator.",
+  "body": "**How you get here:** linkz.txt on Ameli's server.\n\n**What's here**\n1. Random dialogues.\n\n**Leads to:** Nothing.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Dead end",
+  "title": "Survey",
+  "address": "https://pc9G0eV2wz08BJ2zNSpz.ettdi",
+  "summary": "A joke survey.",
+  "body": "**How you get here:** linkz.txt on Ameli's server.\n\n**What's here**\n1. Questions, one about epilepsy.\n\n**Leads to:** Nothing.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md"
+  ]
+ },
+ {
+  "kind": "FTP",
+  "layer": "Level B",
+  "category": "Secret",
+  "title": "f***urself's FTP",
+  "address": "ftp://125.78.11.8",
+  "summary": "A locked server that starts the Every dog... hunt.",
+  "body": "**How you get here:** old/DBC_2018_04_11.txt on Ameli's server.\n\n**What's here**\n1. Crack it with Rafflesia from the Terminal (the icon is dead in Level B).\n2. DBC_2018_11_22.txt: a one-sided chat with a link.\n\n**Leads to:** f***urself's confession page.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:FTP Servers.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Secret",
+  "title": "f***urself's confession",
+  "address": "",
+  "summary": "A confession page with a combination box; the part you need is hidden behind it.",
+  "body": "**How you get here:** The link in DBC_2018_11_22.txt on f***urself's FTP.\n\n**What's here**\n1. Part one of a confession, a further FTP address and a combination box.\n2. fsearcher: /q.txt links to part two.\n\n**Leads to:** Every dog...\n\n**Where players get stuck**: Hunting for the combination. See f***urself's combination.",
+  "warning": "The confession describes violent crimes against children. Read nothing you don't need.",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816"
+  ]
+ },
+ {
+  "kind": "FTP",
+  "layer": "Level B",
+  "category": "Dead end",
+  "title": "Other locked FTPs",
+  "address": "",
+  "summary": "Two more locked servers from Ameli's notes with no known way in.",
+  "body": "**How you get here:** old/DBC_2018_04_11.txt on Ameli's server.\n\n**What's here**\n1. HFS_98 S3Rv3R, ftp://123.91.60.10\n2. free_anime, ftp://78.26.115.7\n\n**Leads to:** Nothing known.\n\n**Where players get stuck**: No source reports getting inside either one.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:FTP Servers.md",
+   "vault:Files.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Secret",
+  "title": "Random People Killer_2000",
+  "address": "https://1zvh4csbe8p246iv1eoy.ettdi",
+  "summary": "A one-button page tied to the You're monster achievement.",
+  "body": "**How you get here:** The left-pointing triangle on the VOID page.\n\n**What's here**\n1. A single button. Pressing it unlocks You're monster.\n\n**Leads to:** Nothing else.",
+  "warning": "The page presents a random killing, of a child, as its joke.",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Secret",
+  "title": "AAAA",
+  "address": "https://scr6jytule1xt5im324r.ettdi",
+  "summary": "A page of nothing but the letter A.",
+  "body": "**How you get here:** The triangle pointing up on the VOID page.\n\n**What's here**\n1. Opening it unlocks AAAAAAAAA.\n\n**Leads to:** Nothing else.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Dead end",
+  "title": "Countdown to armageddon",
+  "address": "https://4s531lkA1AilAeR8cC7P.ettdi",
+  "summary": "A doomsday countdown.",
+  "body": "**How you get here:** The left-pointing triangle on VOID; four horsemen on the Hub of useful information.\n\n**What's here**\n1. A countdown timer.\n\n**Leads to:** Nothing.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Dead end",
+  "title": "Other VOID links",
+  "address": "",
+  "summary": "The rest of the triangle links are jokes and dead ends.",
+  "body": "**How you get here:** The up-pointing and big triangles on the VOID page.\n\n**What's here**\n1. ftp://999.999.909.999: memes.\n2. https://314mj93f0llhlye23ia6.ettdi: closes its own tab.\n3. https://nonexisting.ettdi: says it does not exist.\n4. ftp://101.101.188.203: one absurdly large file.\n5. https://106A3aGF2e8n7pVujdVE.ettdi: the blank page again.\n\n**Leads to:** Nothing.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level A",
+  "category": "Secret",
+  "title": "Schumann Resonances",
+  "address": "https://0v3cfdrddpn5go667o9n.ettdi",
+  "summary": "An appeal about Schumann resonances, and probably the duck.",
+  "body": "**How you get here:** The first section on The Guide.\n\n**What's here**\n1. A text urging you to look into Schumann resonances.\n2. Closing this tab is reported to unlock Quack Quack.\n\n**Leads to:** Nothing else.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level A",
+  "category": "Secret",
+  "title": "yakuza.",
+  "address": "https://q60cVQnxnmVI1xXTPnNq.ettdi",
+  "summary": "A last message from yakuza.",
+  "body": "**How you get here:** please.txt, hidden at /yakuza/please.txt on The Guide.\n\n**What's here**\n1. Opening it unlocks Great Mystery of the Universe.\n\n**Leads to:** Nothing else.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ }
+]

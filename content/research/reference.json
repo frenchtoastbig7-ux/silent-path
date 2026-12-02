@@ -1,0 +1,599 @@
+[
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Users",
+    "title": "Somnambula",
+    "address": "",
+    "summary": "The netstalker at the centre of the story; his name keeps turning up from Level C onward.",
+    "body": "**Who:** a veteran netstalker and the person the hero ends up trying to reach. Friends in the chats call him Andrey.\n\n**Where he appears**\n- Level C: `11111111.txt` on NeScore's server notes a link sent to him.\n- Level B: `dont_forget.txt` reminds someone to tell him about Temp Forum 17. On that forum he posts the link to the Brothers Tribe chat (SMNMBL_CHAT), where he is the most active voice, and answers the roll call.\n- Level A (spoiler): the chat logs on The Guide are between him and Lxvs. They hand you his server at `255.255.255.255`; the username is his nickname.\n\n**Spoiler:** whether he survives depends on the ending you reach. A Russian guide notes the Level A contract may point at him, though the target's name there differs; it is unclear whether that is a slip or a fake identity.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Usr Names.md",
+      "vault:Websites.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Users",
+    "title": "Lxvs",
+    "address": "",
+    "summary": "A key figure among the netstalkers who seems to know more about the deeper levels than anyone.",
+    "body": "**Who:** one of the central characters (the operator's notes read it as \"lexvex\"). Talks with almost every other named user.\n\n**Where he appears**\n- Level C: chats with Ameli (`DBC_2016_07_14.txt`) and with Flowerkow (`DBC_2016_12_04.txt`, which carries a code fragment). A file named after Oblivion444 on Flowerkow's server reads as Lxvs threatening Flowerkow.\n- Level C: on the //C server he and netscr discuss what the Silent House really is.\n- Level B: greets you on the landing page when you arrive. On Temp Forum 17 he dismisses one lead as a miss. In the backups718 logs he tells Ameli that yakuza supplied a site.\n- Level A (spoiler): his conversation with Somnambula on The Guide holds the clue to the final password.\n\n**Trivia:** one of the 100chan captchas pokes fun at him.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Usr Names.md",
+      "vault:Files.md",
+      "vault:Websites.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Users",
+    "title": "Ameli",
+    "address": "",
+    "summary": "A loud regular of the chat logs whose FTP server is the gateway to the end of Level B.",
+    "body": "**Who:** a regular in many dialogue backups; often mocked by the others, and often the one boasting.\n\n**Where Ameli appears**\n- Level C: chat with Lxvs on NeScore's server; mentioned in `DBC_2018_04_18.txt` and `New_folder.txt`.\n- Level B: posts the login for their own server `ftp://13.41.79.11` in a comment on the Gomorrah video site. That server holds the route to Level A plus several optional files.\n- One of Ameli's logs claims to have found the Silent House and links it; the others laugh, and the page is only a drawing of a house (it still counts for an achievement).\n- backups718 logs: Ameli and Lxvs argue about a site Oblivion444 kept hidden.\n\n**Content note:** one folder on Ameli's server is made of files the game presents as suicide-related. Nothing in it is needed.",
+    "warning": "Linked to files and sites the game presents as suicide-related.",
+    "confidence": "high",
+    "sources": [
+      "vault:Usr Names.md",
+      "vault:Files.md",
+      "vault:FTP Servers.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Users",
+    "title": "Oblivion444",
+    "address": "",
+    "summary": "A shadowy user tied to the Silent House rumours, who addresses the player directly late in the game.",
+    "body": "**Who:** a quiet but important figure. Others talk about him more than he talks.\n\n**Where he appears**\n- Level D: `DBC_2016_07_18.txt` on the test server is a talk about the Silent House and the \"Mind Net\". Our notes have NeScore as the other speaker; the Russian guide names NotScr. Treat the second speaker as unconfirmed.\n- Level C: the Number Station message decoded with Scavenger is addressed to him.\n- Level C: a file on Flowerkow's server is named after him (its contents concern Lxvs and Flowerkow).\n- Level B: the backups718 logs say he built the `:)` site and hid it from Ameli and Lxvs. Following that chain ends in a page where he speaks to you (an achievement; answer the question there carefully).",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Usr Names.md",
+      "vault:Files.md",
+      "vault:Websites.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Users",
+    "title": "NeScore",
+    "address": "",
+    "summary": "The owner of the first protected server of Level C; also part of the earliest Silent House chat.",
+    "body": "**Who:** a netstalker whose server you crack at the start of Level C.\n\n**Where he appears**\n- Level C: the server in `read_me.txt` (`ftp://39.191.88.255`) belongs to him; Rafflesia returns the username `NeScore45674`. It holds the files that lead to fragments B and D, the Number Station and Flowerkow.\n- Level D: named in `DBC_2016_07_18.txt` alongside Oblivion444 (see that page for the disagreement).\n\n**Open question:** NeScore and netscr/notscr look alike. Our notes sometimes file their logs together; nothing confirms they are the same person.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Usr Names.md",
+      "vault:FTP Servers.md",
+      "vault:Files.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Users",
+    "title": "Flowerkow",
+    "address": "",
+    "summary": "A deadly-files enthusiast you chat with in Level C, who gives you his server and its tools.",
+    "body": "**Who:** a netstalker fascinated by deadly files. He appears in a small thread linked from `11111111.txt`, which lists his s_talk address.\n\n**Where he appears**\n- Level C: connect with `s_talk` to `194.32.183.5`; he hands over his server `ftp://199.14.11.102` (user `flower92`). It holds `radio.rdx` (Scavenger), `money.txt` for Level A, and fragment C in the DBC folder.\n- His DBC logs show him leaking a deadly file and notscr covering for him, and Lxvs pressuring him.\n\n**Content note:** his server has a \"Deadly_files\" folder and links to sites the game presents as suicide-related and child-abuse material. None of those are needed; the vault records them only as dead ends. Personal details shown about him in the game are invented and are not repeated here.",
+    "warning": "His server links to suicide-related and child-abuse props; not needed.",
+    "confidence": "high",
+    "sources": [
+      "vault:Usr Names.md",
+      "vault:FTP Servers.md",
+      "vault:Files.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Users",
+    "title": "notscr / netscr",
+    "address": "",
+    "summary": "Two near-identical usernames tied to server admin chatter and the numbers station.",
+    "body": "**Who:** spelled **notscr** in some logs and **netscr** in others; whether they are one person is not confirmed.\n\n**Where they appear**\n- **notscr:** on Flowerkow's server (`DBC_2016_09_02.txt`) warns him to delete a leaked deadly file and worries a \"superior\" will notice; Flowerkow thanks him for the DBC backup app. Also in a crowd log on Ameli's server.\n- **netscr:** the NUMBERS_STATION folder on NeScore's server is labelled \"for netscr\", and `netscr.txt` holds the Number Station address. On the //C server he and Lxvs discuss the Silent House. `hey_netscr.txt` on BaqooGun's server asks him to make servers private.",
+    "warning": "",
+    "confidence": "medium",
+    "sources": [
+      "vault:Usr Names.md",
+      "vault:Files.md",
+      "vault:FTP Servers.md"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Users",
+    "title": "VincentDog",
+    "address": "",
+    "summary": "The recipient of the Level D task file that starts your first real trail.",
+    "body": "**Who:** a user given errands by someone else.\n\n**Where he appears**\n- Level D: `brief.txt` on the test server is a task addressed to him (dated 03.22.2017) listing the cactus site, BaqooGun's server and a dead site.\n- Level C: named in `servers.txt` (an old server list, almost all dead) and `New_folder.txt` on Flowerkow's server.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Usr Names.md",
+      "vault:Files.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Users",
+    "title": "BaqooGun",
+    "address": "",
+    "summary": "Owner of the first server you crack with Rafflesia in Level D.",
+    "body": "**Where:** `ftp://120.24.1.175`, listed in `brief.txt`. Rafflesia gives the username `BaqooGun`.\n\n**What his server holds:** `requests_57.txt` (the main path continues through its \"where to start\" request), plus the Society of Closed Eyes and Eye Openers logs, a numbers-station explainer and some junk files.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:FTP Servers.md",
+      "vault:Files.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Users",
+    "title": "decoy",
+    "address": "",
+    "summary": "A recurring minor voice in the chat logs, linked to several optional sites.",
+    "body": "**Where he appears**\n- Level D: a \"your mama\" exchange with r4ndom on BaqooGun's server.\n- Level C: `weblinks.txt` credits him with the Japanese butterfly site.\n- Level B: present in Ameli's Silent House log, and in a strange log with HFS_98 about grammar, a router and a blacklist.",
+    "warning": "",
+    "confidence": "medium",
+    "sources": [
+      "vault:Usr Names.md",
+      "vault:Files.md"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Users",
+    "title": "HFS_98",
+    "address": "",
+    "summary": "The user everyone walks away from, and the owner of a locked server.",
+    "body": "**Where he appears**\n- Level B: in a log on Ameli's server he joins a group chat and everyone else leaves at once.\n- A log with decoy (written \"HFS98\").\n- His server `ftp://123.91.60.10` (\"HFS_98 S3Rv3R\") is one of three locked servers listed in `DBC_2018_04_11.txt`. Our notes did not get in; Rafflesia only runs from Terminal by then.",
+    "warning": "",
+    "confidence": "medium",
+    "sources": [
+      "vault:Files.md",
+      "vault:FTP Servers.md"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Users",
+    "title": "yakuza",
+    "address": "",
+    "summary": "A behind-the-scenes figure who supplied a hidden site and leaves the player a final message.",
+    "body": "**Where he appears**\n- Level B: in the backups718 logs Lxvs says yakuza provided the site Oblivion444 hid.\n- Level A (spoiler): fsearcher on The Guide finds `/yakuza/please.txt`; its link opens a page from \"yakuza.\" addressed to you, which unlocks an achievement. fsearcher only works there after the contract step.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Usr Names.md",
+      "vault:Files.md",
+      "vault:Websites.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Users",
+    "title": "LifeCracker",
+    "address": "",
+    "summary": "A regular of Ameli's group chats and Temp Forum 17.",
+    "body": "**Where:** Ameli's logs (praising Ameli in one, part of the crowd in others) and the Temp Forum 17 thread in Level B. No puzzle depends on him.",
+    "warning": "",
+    "confidence": "medium",
+    "sources": [
+      "vault:Usr Names.md",
+      "vault:Files.md"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Users",
+    "title": "f---urself",
+    "address": "",
+    "summary": "An abusive user whose locked server hides a dark optional confession chain.",
+    "body": "**Name:** written in full in the game as `fuckurself`; Steam censors it as f---urself.\n\n**Where he appears**\n- Level C: argues in `DBC_2018_04_18.txt`; tied to the \"SCREW YOU\" site (formerly \"Deeply\") and `screwyou.txt`.\n- Level B: his server `ftp://125.78.11.8` is one of the three locked servers in `DBC_2018_04_11.txt` on Ameli's server. Crack it with Rafflesia **from the Terminal**. A chain from there (fsearcher on his page) leads to an achievement.\n\n**Content note:** the chain is a confession to hiring a killer. The page also has a code box that, per one guide, has no working answer.",
+    "warning": "Linked to murder-for-hire material in the story.",
+    "confidence": "medium",
+    "sources": [
+      "vault:Usr Names.md",
+      "vault:Files.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816",
+      "https://steamcommunity.com/app/975620/discussions/"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Users",
+    "title": "Minor usernames",
+    "address": "",
+    "summary": "The many one-off names in chat logs and forums, and where each one turns up.",
+    "body": "None of these is needed for the main path; they are listed so a name in a log does not send you hunting.\n\n- **@Yardia:** appears in the header of chat backups; possibly the backup tool rather than a person.\n- **bu77erfly, DialogBackUp:** a log on BaqooGun's server about changing your username. bu77erfly is also in Ameli's Silent House log.\n- **r4ndom:** decoy's sparring partner.\n- **anonim117, SpaceRace:** a log where one mistakes the other for a quest bot.\n- **lennnnnnnnnn:** `weblinks.txt` notes a site sent to them; also in the log that lists the three locked servers.\n- **Kkk71r:** on the \"SCREW YOU\" site.\n- **Toretsky:** named in `New_folder.txt`; the ReduxOS 2.0 patch notes jokingly credit an Alexandr \"trck\" Toretsky with the FTP viewer.\n- **JustAnotherAnon, Gum28, Ananymous91:** in the Flowerkow thread.\n- **Temp Forum 17 crowd:** decor, optical, CheepSheep, Doom220, kdkD, odin, fedor, Dw33b, 1emernd1, memuaro, lolozavr2000, SaShaMa.\n- **Brothers Tribe chat (SMNMBL_CHAT):** LostInTheDarkness, Dorker, delete, Shez, 96Mechanisms, DjuuShiiZaSeneD1, FixMyName.\n- **JeffLaugh33, WoodyWoodyWoody, sevenfive, st4lk3r, watcher:** one-off names in Ameli's logs.\n- **Andromadora:** in the developers' hidden logs; the patch 1.2.1 note uses the same name for a team member.",
+    "warning": "",
+    "confidence": "medium",
+    "sources": [
+      "vault:Usr Names.md",
+      "vault:Files.md",
+      "vault:FTP Servers.md",
+      "https://store.steampowered.com/news/app/975620"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Lore",
+    "title": "Levels of the internet",
+    "address": "",
+    "summary": "How the game's internet is layered, from the ordinary web down to Level A.",
+    "body": "The game borrows the netstalking idea of a web with deeper and deeper layers. You start on the ETTDI network (the browser's own deep web) and pass through **Level D**, **Level C**, **Level B** and **Level A**.\n\n- **The Passes** site in Level D explains the idea: \"passes\" are gateway points between layers, and you need special software to cross one.\n- Each crossing is an `.rdx` program from a server, guarded by a password built from clues found on that level.\n- Each level looks stranger and more hostile. Level B begins with your PC being infected, and Level A boots into safe mode.\n- What lies past Level A is the subject of the endings.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Websites.md",
+      "vault:Files.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Lore",
+    "title": "The Silent House",
+    "address": "",
+    "summary": "The legend the netstalkers keep circling, and what the game lets you find of it.",
+    "body": "**What people say:** the earliest log you find (Level D) is two users discussing the Silent House and something called the \"Mind Net\". On the //C server in Level C, netscr and Lxvs suggest it may be a reflection of whoever looks for it.\n\n**What you can find:** in Level B, one of Ameli's logs links a site Ameli calls the Silent House. The others laugh; it is only a drawn picture of a house. Visiting it unlocks an achievement. It is a side trip, not the goal of the main path.\n\n**Spoiler:** the developers' announcement of the follow-up game, *Eternal Nightmare*, presents the sequel as picking up after the hero went to the Silent House, so the legend matters more than Ameli's joke page suggests.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Files.md",
+      "vault:FTP Servers.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816",
+      "https://store.steampowered.com/news/app/975620"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Lore",
+    "title": "Society of Closed Eyes and the Eye Openers",
+    "address": "",
+    "summary": "Two rival cult sites linked from BaqooGun's server in Level D.",
+    "body": "**Where:** two logs on BaqooGun's server (`ftp://120.24.1.175`) link two sites.\n\n- **Society of Closed Eyes** (`https://1T69oXYsABPbgHD4720k.ettdi`; our notes also show the spelling ending `472Ok`): an archive presenting a self-declared cult. They teach that people are watched by \"observers\" who must be escaped, and treat the blink as life's basic unit.\n- **Eye Openers** (`https://smzssE16xJrbu9Lj1Qfj.ettdi`): a motto about closing eyes in order to open them, and a password box. The answer is the opposite of the Closed Eyes' core idea and unlocks an achievement (see that puzzle's page).\n\nNeither site is needed for the main path.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Websites.md",
+      "vault:FTP Servers.md",
+      "vault:Files.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/app/975620/discussions/0/591780152569268441/"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Lore",
+    "title": "Deadly files",
+    "address": "",
+    "summary": "The in-game rumour of images that harm whoever looks at them.",
+    "body": "A recurring urban legend in the game: files said to drive viewers to hurt themselves.\n\n- Level C: NeScore's server has an image whose name warns that it is a deadly file.\n- Level C: Flowerkow's server has a \"Deadly_files\" folder with an `information.txt` explaining the idea, and a log where Flowerkow leaks one and notscr tells him to delete it.\n- The thread that leads you to Flowerkow is about deadly files.\n\nNone of them actually does anything to you; they are atmosphere.",
+    "warning": "Discusses self-harm as a story element.",
+    "confidence": "high",
+    "sources": [
+      "vault:Files.md",
+      "vault:FTP Servers.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Lore",
+    "title": "Numbers stations",
+    "address": "",
+    "summary": "Mysterious coded radio broadcasts, and the one you decode in Level C.",
+    "body": "Real numbers stations are shortwave broadcasts of read-out numbers or words, usually thought to be coded messages. The game uses the idea twice:\n\n- Level D: `Numbers_stations.txt` on BaqooGun's server explains what they are.\n- Level C: the **Number Station** site (linked from `netscr.txt`) plays audio that sounds like nonsense. Feed the address to **Scavenger** and it becomes a message addressed to Oblivion444, with a code fragment and the next server.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Websites.md",
+      "vault:FTP Servers.md",
+      "vault:Files.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Lore",
+    "title": "DBC files (dialogue backups)",
+    "address": "",
+    "summary": "Why so many files are named DBC_ followed by a date.",
+    "body": "Files named `DBC_YYYY_MM_DD.txt` are saved chat logs. One of Flowerkow's logs thanks notscr for the backup app and mentions it sometimes saves only an error, which explains the DBC files that just say \"error\". Some headers mention @Yardia.\n\nRead them for codes, addresses and story; most of the game's plot is told this way. You make one yourself in Level C if you keep chatting to Flowerkow after he gives you his login.",
+    "warning": "",
+    "confidence": "medium",
+    "sources": [
+      "vault:Files.md",
+      "vault:Usr Names.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "Level A",
+    "category": "Lore",
+    "title": "Level A: the price of entry",
+    "address": "",
+    "summary": "What Level A asks of you, described without its details.",
+    "body": "**Spoiler.** Level A's landing page sets a rule: to get in, you must have the last person who reached it killed, and your data then takes the place of theirs. You pay for this through the hitman site and wallet saved earlier.\n\nThe page shows that person's details. They are invented, and this guide does not repeat them.\n\nAfter the contract, **The Guide** site opens with three sections: Schumann resonance, chat logs about how the rule came to be, and the way to the final server.",
+    "warning": "Murder-for-hire is the mechanism of this step.",
+    "confidence": "high",
+    "sources": [
+      "vault:Websites.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Lore",
+    "title": "Schumann resonance",
+    "address": "",
+    "summary": "A section of the last site that urges you to look into a real-world physics idea.",
+    "body": "**Spoiler (Level A).** One section of The Guide is a message about Schumann resonances, the low-frequency resonances of the space between Earth and the ionosphere. The writer claims that a drop in this resonance would end life on Earth. Treat it as the game's conspiracy flavour.\n\nOne guide believes an achievement is tied to closing this tab; that is unconfirmed.",
+    "warning": "",
+    "confidence": "medium",
+    "sources": [
+      "vault:Websites.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Lore",
+    "title": "The angels",
+    "address": "",
+    "summary": "Who speaks to you at the very end of the game.",
+    "body": "**Spoiler.** Running the last program, `eee.rdx`, starts a conversation with beings the game presents as angels. They first urge you to turn the PC off to save yourself, then ask you to choose. What you do next decides the ending.\n\nSome files on the final server discuss a Greek-looking phrase they use; our notes read one line as asking whether the traveller is ready. See the Endings pages for the outcomes.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:FTP Servers.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Lore",
+    "title": "Developer dialogues",
+    "address": "",
+    "summary": "A hidden set of logs from the game's makers, reachable from a tiny logo in Level B.",
+    "body": "**Where:** in the Brothers Tribe chat (SMNMBL_CHAT) in Level B, a small link in the bottom-left corner leads to a NightCat Studios page. fsearcher finds `/ftp.txt`, which points to `ftp://108.36.90.17`.\n\n**What's there:** eight `DBC_0000_00_0X.txt` logs between the developers. Finding the server earns an achievement.\n\n**Warning:** downloading any one file throws an error and hides all of them. Preview them all in the browser first; one guide suggests downloading only the one about Somnambula, which is too long to read in the preview. It makes more sense after you finish the game.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Websites.md",
+      "vault:FTP Servers.md",
+      "vault:Files.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Lore",
+    "title": "Netstalking",
+    "address": "",
+    "summary": "The real-world internet subculture the game is built on.",
+    "body": "Netstalking grew up in Russian-speaking internet communities: hunting for odd, hidden or disturbing corners of the network, sharing finds in closed chats and passing on legends. The game's chats, \"deadly files\", numbers stations and layered internet all come from that culture. The developers greeted English players as \"netstalkers\" when the translation was announced.",
+    "warning": "",
+    "confidence": "medium",
+    "sources": [
+      "https://store.steampowered.com/news/app/975620",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Tips",
+    "title": "Keep a notes file",
+    "address": "",
+    "summary": "Write down every code, address and login as you find it; several are needed much later.",
+    "body": "1. Save every code fragment the moment you see it: two halves in Level D, five letters A to E in Level C.\n2. Save the **hitman site** address from the Brothers Tribe chat (Level B) and keep `money.txt` from Flowerkow's server (Level C). Level A needs both.\n3. Save the Number Station address in Level C; you only get Scavenger afterwards.\n4. Notepad has eaten players' notes (see Known bugs). Keep a copy outside the game too.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Ideas.md",
+      "vault:Websites.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/app/975620/discussions/"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Tips",
+    "title": "Copy addresses exactly",
+    "address": "",
+    "summary": "Addresses are long random strings; copy-paste them rather than typing.",
+    "body": "- Use copy and paste from files and pages. One wrong character means \"cannot be reached\".\n- Do not add or drop a trailing `/` unless a page says so; Scavenger in particular fails with one.\n- For Rafflesia, paste only the IP.\n- Mixed-case and lowercase forms of the same address both worked in our playthrough, but give the address as written when unsure.\n- A Steam thread about the third link in `brief.txt` is from players who expected it to work: it is meant to be dead at that point.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Websites.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/app/975620/discussions/0/3827536762639373872/"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Tips",
+    "title": "Run fsearcher on every dead end",
+    "address": "",
+    "summary": "If a page has no links and no way on, it almost always hides a file.",
+    "body": "Each new level opens on a page with nothing to click. That is your cue: open Terminal, run `fsearcher` on the address, add the path it finds to the address and press Enter. Do the same on any page that seems to be waiting for something (a \"key\" prompt, a lone question mark). Running it on `ettdi.ettdi` turns up an optional achievement chain.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:Websites.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Tips",
+    "title": "Try Rafflesia on every FTP",
+    "address": "",
+    "summary": "Any FTP server that asks for a login is worth a Rafflesia run.",
+    "body": "Paste the IP of every protected server into Rafflesia. Some return a login, some return nothing. From Level B onward, start Rafflesia from the Terminal, since its window is broken. The three locked servers listed on Ameli's server are the classic case players miss.",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "vault:FTP Servers.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Tips",
+    "title": "Saving and save location",
+    "address": "",
+    "summary": "How progress is kept, and how to wipe it for a fresh run.",
+    "body": "- The game keeps your progress between sessions; players who quit with Alt+F4 in the middle of Level B come back to the same place.\n- On Windows the save data lives under `C:\\Users\\<your name>\\AppData\\LocalLow\\NightCat Studios\\Project DeepWeb`.\n- To start completely fresh, a commenter on the Russian achievement guide turned **off Steam Cloud** for the game first, then deleted everything in that folder except the Unity folder.\n- Use Start → Shutdown to quit when you can.\n\n**Open question:** the macOS and Linux paths are not in our sources.",
+    "warning": "",
+    "confidence": "medium",
+    "sources": [
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://store.steampowered.com/news/app/975620"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Tips",
+    "title": "The Skip button",
+    "address": "",
+    "summary": "You can skip the one timed puzzle that stops most players.",
+    "body": "The three-minute puzzle on the \"really dangerous spot\" page in Level B can be skipped. A Steam thread points to a Skip entry in the ReduxOS Start menu; one guide says to choose Skip from the main menu before loading. If you are stuck inside the timer, Alt+F4, restart and open the page again.",
+    "warning": "",
+    "confidence": "medium",
+    "sources": [
+      "https://steamcommunity.com/app/975620/discussions/0/3731826842439661192/",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Tips",
+    "title": "Known bugs",
+    "address": "",
+    "summary": "Problems players still hit in the current build, and the workarounds.",
+    "body": "- **Notepad losing text:** reported in Steam threads about notes being deleted and autosave failing. Keep codes somewhere outside the game as well.\n- **Lost `money.txt`:** if you skipped it or cannot find it in Level A, Flowerkow's server `ftp://199.14.11.102` still works; log in again and re-download it.\n- **Developers' FTP files vanish:** downloading any file there hides them all. Read in the preview first.\n- **Rafflesia with a trailing slash:** failed before the 2025 Final Update; fixed now.\n- **\"Error\" chat logs:** some DBC files contain only \"error\". That is the story's backup app failing, not your game.",
+    "warning": "",
+    "confidence": "medium",
+    "sources": [
+      "https://steamcommunity.com/app/975620/discussions/",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://store.steampowered.com/news/app/975620"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Tips",
+    "title": "Content warnings",
+    "address": "",
+    "summary": "What kind of disturbing material the game uses, so you can decide how to play.",
+    "body": "Project DeepWeb is a horror game built from fake deep-web pages. Expect:\n\n- sites and files presented as suicide forums, self-harm \"deadly files\", murder-for-hire services, and references to child-abuse material (shown as names and dead links, not imagery);\n- a main-path step in Level A where you pay for a killing;\n- invented personal data of fictional people;\n- sudden loud audio (the balloon page in Level B is notably loud), jump-scare images, a page that suddenly turns the screen white, and a 256-colour effect in Level A;\n- crude language and insults in chat logs.\n\nThis guide names such places neutrally, marks them, and tells you only what you need to move on.",
+    "warning": "Suicide, self-harm, murder-for-hire, child-abuse references, loud audio.",
+    "confidence": "high",
+    "sources": [
+      "vault:Websites.md",
+      "vault:Files.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+      "https://store.steampowered.com/news/app/975620"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Tips",
+    "title": "Language and translation",
+    "address": "",
+    "summary": "The game was written in Russian; English arrived in 2021 and some text stays foreign.",
+    "body": "- Released on 15 April 2020 in Russian only. The English version came out on 5 October 2021 after a volunteer test programme; the developers called the translation non-professional and occasionally quirky.\n- A Ukrainian version followed in October 2022. The 2025 Final Update fixed the ending monologue in English and Ukrainian.\n- Some in-game pages stay in Korean, Japanese or Greek on purpose, and some images carry Russian signs. Translating them is part of the puzzle (the Korean site in Level D, the Greek files at the end).\n- Usernames and file names can differ between language versions (the Russian guide uses translated file names).",
+    "warning": "",
+    "confidence": "high",
+    "sources": [
+      "https://store.steampowered.com/news/app/975620",
+      "vault:Websites.md",
+      "vault:FTP Servers.md",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+    ]
+  },
+  {
+    "kind": "REFERENCE",
+    "layer": "",
+    "category": "Updates",
+    "title": "Patch history",
+    "address": "",
+    "summary": "The updates that changed how the game plays, from launch to the 2025 Final Update.",
+    "body": "- **April 2020 (launch, 1.0.2 to 1.0.4):** Notepad undo and stability, copying text from Terminal and the browser, Alt+F4 allowed, tabs close on middle click, Terminal fixed in Level A, fixes to Scavenger, Decryptor and fsearcher.\n- **June 2020, ReduxOS 2.0:** keyboard shortcuts, multi-note dark Notepad, Downloads search and favourites with audio and video, s_talk, global chat and a file view in the Terminal, a remade FTP viewer that previews text and images.\n- **2021:** English translation tested by volunteers (February) and released (5 October). Patch 1.2.1 fixed a silent opening.\n- **April 2022, \"Nothing New Update\":** new engine version, native macOS on Intel and Apple Silicon, skippable cinematics.\n- **October 2022:** Ukrainian localisation; a Halloween theme and a seasonal website for a limited time. 1.4.1 in December fixed that event's bugs.\n- **15 April 2025, Final Update:** Unity 6; Rafflesia accepts a trailing slash; the browser cannot be closed during the Executor of Desires scan; highlighted desktop icons; full-screen images in Downloads; 256-colour effect in Level A; re-edited endings; Linux build; the artbook built into the game; an Extras menu after your first finish.\n- **Follow-up:** *Project DeepWeb: Eternal Nightmare* became a separate standalone game (release announced for 14 July 2026). This guide covers only the first game.",
+    "warning": "",
+    "confidence": "medium",
+    "sources": [
+      "https://store.steampowered.com/news/app/975620"
+    ]
+  }
+]

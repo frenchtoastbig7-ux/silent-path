@@ -1,0 +1,475 @@
+[
+ {
+  "kind": "PUZZLE",
+  "layer": "Level D",
+  "category": "Story path",
+  "title": "I'm not a robot code",
+  "address": "",
+  "summary": "The captcha page under Strange Links on the Hidden Wiki hands you a code instead of an address.",
+  "body": "**Where:** Lower, https://wBZUPeS7C2k8qta5HEny.ettdi, the second-to-last entry under Strange Links on the Hidden Wiki.\n\n**Nudge:** Ticking the box does give you something, just not in a form the browser can open.\n\n**Hint:** Copy the long hex string it prints and run it through Decryptor.\n\n**Answer:** The string decrypts to https://RXpe8742xYWCwKjm9suG.ettdi, the Korean-language site. Clicking the odd symbol on Lower instead opens an unsettling picture page (https://98eoch1sjnt185ilrj7b.ettdi) that leads nowhere.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level D",
+  "category": "Story path",
+  "title": "Two-part key (Hedera)",
+  "address": "",
+  "summary": "Two long numbers found on two different pages unlock the Level C installer together.",
+  "body": "**Where:** The c.rdx installer from ftp://101.74.178.103 asks for a password.\n\n**Nudge:** Neither number decrypts on its own; they are halves. One is labelled First, the other Second.\n\n**Hint:** First: on the Korean site, open the middle link and click the moving symbol. Second: under the cactus picture at https://Gu93m6SD2Db1zxc1X6Dc.ettdi (first link in brief.txt). Put First in front of Second with nothing between, then use Decryptor.\n\n**Answer:** First is 954395687439859783, Second is 3069235748678875245832174053708672868300450503326131111055423111393614156956. Joined: 9543956874398597833069235748678875245832174053708672868300450503326131111055423111393614156956. Decryptor answers that the password is Hedera; type **Hedera** into c.rdx. Tip: double-click the long string to select all of it before copying.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Ideas.md",
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "",
+  "category": "Story path",
+  "title": "Rafflesia: cracking FTP logins",
+  "address": "",
+  "summary": "Some FTP servers want a username and password that you never find written down.",
+  "body": "**Where:** Any FTP server that shows a login box.\n\n**Nudge:** You are not meant to guess these. One of your desktop programs does it for you.\n\n**Hint:** Open Rafflesia and give it the server's IP only (no ftp://). Older builds choked on a trailing slash; the 2025 Final Update fixed that.\n\n**Answer:** 120.24.1.175 gives BaqooGun / loqloqloq1i8. 39.191.88.255 gives NeScore45674 / A@M^b84Iar№96 (copy it, the № sign is part of it). In Level B a worm kills the Rafflesia icon, but the program still runs from the Terminal; that is how you open 125.78.11.8 (one guide reports the password 123456). Servers Rafflesia cannot crack get their logins elsewhere: Flowerkow's through s_talk, Ameli's from a video comment, Somnambula's from clues.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:FTP Servers.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1796631172402592"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "",
+  "category": "Story path",
+  "title": "fsearcher: hidden paths",
+  "address": "",
+  "summary": "Pages with nothing to click often hide a file you can only find with the Terminal.",
+  "body": "**Where:** Any site that seems to be a dead end, starting with A Deep Dive in Level D.\n\n**Nudge:** If the page gives you nothing, look at what sits behind it rather than on it.\n\n**Hint:** In the Terminal type fsearcher, paste the site's address, then add the path it reports to the end of the address and press Enter. The file lands in Downloads.\n\n**Answer:** Known hidden paths: TZzgBtMH9G4XDPCKhfes.ettdi → /links.txt; m3met1cs3yqvp4tekujn.ettdi → /Going_Deeper/read_me.txt; Chrh2Hjl88EV60p1jU4K.ettdi → /b.txt; levelb6z8c83ubx9m3ox.ettdi → /dont_forget.txt; d8g73qoqyal03iwklhdg.ettdi → /key.txt; nightcatstudios → /ftp.txt; ettdi.ettdi → /she.txt; the Executor of Desires → /haha.txt (spent game keys, a joke); f***urself's confession page → /q.txt; AX2iX9Va62rZdrzLo109.ettdi → /yakuza/please.txt (fsearcher only works there after the contract is paid).",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "s_talk: getting Flowerkow's server",
+  "address": "",
+  "summary": "A forum thread posts a chat address that is neither a website nor an FTP server.",
+  "body": "**Where:** The flowerkow thread at https://0LNl81dr581XvyAUmVy1.ettdi, second link in 11111111.txt on the Untitled FTP.\n\n**Nudge:** The number in the thread is an address for a different kind of program.\n\n**Hint:** In the Terminal, run s_talk and type connect followed by the address. The conversation is scripted, so whatever you write, he hands over his server.\n\n**Answer:** connect 194.32.183.5. Flowerkow gives ftp://199.14.11.102 with login flower92 / 98flowflow. Leave once you have it: if you keep typing he swears at you and drops the chat (a DBC log of it still lands in Downloads).",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:FTP Servers.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "Numbers station (Scavenger)",
+  "address": "",
+  "summary": "The Number Station page plays a broken-sounding broadcast that hides piece A and a server.",
+  "body": "**Where:** Number Station, https://n9uU9B6D5bBZx948kIau.ettdi (from netscr.txt on the Untitled FTP).\n\n**Nudge:** The page is not broken; you are missing the right receiver. Keep the address handy.\n\n**Hint:** radio.rdx on Flowerkow's server (199.14.11.102) installs Scavenger. Paste the Number Station address into it.\n\n**Answer:** Paste the address with no slash at the end. Scavenger spells out a message to Oblivion word by word; put back together it names the server ftp://156.201.74.231 and code piece **A-6565**. The digits you can hear or read on the page itself do not decrypt to anything.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "Five-piece code (A to E)",
+  "address": "",
+  "summary": "level_b.rdx wants a 20-digit password assembled from five labelled pieces.",
+  "body": "**Where:** The level_b.rdx installer from https://ajD2Lv40d9VBac771EyH.ettdi.\n\n**Nudge:** Each piece is a letter and four digits, scattered over Level C's sites and servers. Order matters.\n\n**Hint:** A comes from Scavenger; B from b.txt on scan_me; C from a DBC log on Flowerkow's server; D on the ddddddddd page; E in level_b.txt on the //C server. Do not use Decryptor this time.\n\n**Answer:** A-6565, B-3822, C-1423 (DBC_2016_12_04.txt), D-8992 (https://bLMrd5fIcVsK84c6G781.ettdi), E-7743. In letter order the password is **65653822142389927743**.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Ideas.md",
+   "vault:Files.md",
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Level B chain 1: the page of 40 links",
+  "address": "",
+  "summary": "A blank page lists forty addresses and almost all of them are dead.",
+  "body": "**Where:** https://xwcaipif3n2tmrpbt5qj.ettdi, linked at the very bottom of the white page behind the red dot.\n\n**Nudge:** Only one of the forty answers. Counting helps more than reading.\n\n**Hint:** Try them in order from the top.\n\n**Answer:** The 8th link, https://q3nc06aq5crncs3hfnzj.ettdi, is the only one that works. Taking letters from the addresses or joining them gives nothing (the operator tried).",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Ideas.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Level B chain 2: press me",
+  "address": "",
+  "summary": "A voice keeps asking you to press it.",
+  "body": "**Where:** https://q3nc06aq5crncs3hfnzj.ettdi.\n\n**Nudge:** Do what it says.\n\n**Hint:** There is no button; the whole page counts.\n\n**Answer:** Click anywhere on the page. It moves you to https://9ueefwk9nd0m0zgi9rnd.ettdi, which shows a scrambled string.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Level B chain 3: give up and go away",
+  "address": "",
+  "summary": "A scrambled string turns into advice you have to take literally.",
+  "body": "**Where:** https://9ueefwk9nd0m0zgi9rnd.ettdi.\n\n**Nudge:** Decrypt the string first.\n\n**Hint:** The decrypted line tells you to quit and leave. Do that to the tab itself.\n\n**Answer:** Decryptor turns c8d0S28PI!djjQfIsrv4kQELXWim6G0!z59k6V8DW3Q1OZK2j44xPB! into advice about giving up and going away. Close this tab with its X; the X only shows when at least two tabs are open (a middle-click also closes tabs). The page returns as a screen of black dots.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4654976078214151063"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Level B chain 4: black dots",
+  "address": "",
+  "summary": "A screen full of black dots.",
+  "body": "**Where:** The page that appears after you close the give-up tab.\n\n**Nudge:** They respond to the mouse.\n\n**Hint:** Get rid of all of them.\n\n**Answer:** Click every dot until none are left (the sound can be loud). The page moves on by itself.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Level B chain 5: yin-yang",
+  "address": "",
+  "summary": "A spinning yin-yang and nothing else.",
+  "body": "**Where:** The page after the black dots.\n\n**Nudge:** Sometimes the move is not to move.\n\n**Hint:** Hands off the mouse and keyboard.\n\n**Answer:** Just watch it. After a short wait the page reloads on its own into the locks.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Level B chain 6: the locks",
+  "address": "",
+  "summary": "Five padlocks, some open, some shut; clicking one flips its neighbours too.",
+  "body": "**Where:** The page after the yin-yang.\n\n**Nudge:** Work out what one click changes before clicking again.\n\n**Hint:** From the starting position two clicks are enough. If you lose track, reload the page to reset it.\n\n**Answer:** From the start state, click the 5th lock, then the 3rd. All five open and the page moves on.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Level B chain 7: tab rules",
+  "address": "",
+  "summary": "Two pages in a row give you a rule each instead of a puzzle.",
+  "body": "**Where:** https://u1zfe2yi5cimsj5tzqkk.ettdi, then https://gub2o1ubfbrxc0zdtzfg.ettdi.\n\n**Nudge:** Read each sentence as an instruction about the browser.\n\n**Hint:** The first says you may do anything except close it. The second talks about repeating the same action, then adds or not.\n\n**Answer:** On the first page open a new tab. On the second page refresh it. You arrive at the key page.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Level B chain 8: the key",
+  "address": "",
+  "summary": "The last page of the chain asks for a key and says it is close by.",
+  "body": "**Where:** https://d8g73qoqyal03iwklhdg.ettdi.\n\n**Nudge:** Close by means on this very site.\n\n**Hint:** fsearcher the address.\n\n**Answer:** fsearcher finds /key.txt; open https://d8g73qoqyal03iwklhdg.ettdi/key.txt, and the downloaded file holds **5gglg16y9s**. Enter it and you reach the page of IP addresses, https://ipl1strhho90fsot9m50.ettdi.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "VOID: the choice and the triangles",
+  "address": "",
+  "summary": "After the IP list, a two-option question and a page of rotating triangles hide the way down plus two achievements.",
+  "body": "**Where:** Nonexistent IPs page (https://ipl1strhho90fsot9m50.ettdi), then VOID and the triangle page.\n\n**Nudge:** Only one IP is a different colour. After VOID, the links sit on the points of the triangles.\n\n**Hint:** Click the red IP (236.184.186.102), take the right-hand option on VOID, then move the mouse until the triangle you want is selected and click the link on its point.\n\n**Answer:** The right-hand option (EIOU óva) opens https://a9zuwybrkshnrhabjvnz.ettdi. The left-pointing triangle carries the story link, Dead Lands (https://g01ng3deep3ri21itvxxa.ettdi), plus Random People Killer_2000 and a doomsday countdown. The triangle pointing up (the smallest one in the operator's notes) has the AAAA page (https://scr6jytule1xt5im324r.ettdi), a junk FTP and a page that closes its own tab. The big triangle only has dead ends. What the left-hand VOID option is for is still unknown.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/app/975620/discussions/0/591780152569268441/"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Really Dangerous Spot (3-minute timer)",
+  "address": "",
+  "summary": "A puzzle with a three-minute clock stands between the Executor of Desires and the video site.",
+  "body": "**Where:** https://5e0dag7r5usvk22zmb8c.ettdi, opened by the Executor of Desires.\n\n**Nudge:** It can be solved, but you are allowed to skip it and nothing later depends on solving it.\n\n**Hint:** Players on Steam point at right-clicking. If you would rather skip, look for the skip option (the start menu in the bottom-left corner, or the main menu before you load the game).\n\n**Answer:** We have no written solution we can confirm; one Steam guide links a video run instead. Skipping still gives you the next address, the B-rolls video site https://l3velBtub3o9N3Ssh04o.ettdi. To retry or reset, quit the game (Alt+F4), restart and enter the address again.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/app/975620/discussions/0/3731826842439661192/",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/app/975620/discussions/0/4327475551416799102/",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "vault:Websites.md"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level A",
+  "category": "Story path",
+  "title": "Level A confirmation code",
+  "address": "",
+  "summary": "Level A opens on a page asking for a code that was supposedly sent to you.",
+  "body": "**Where:** The first page of Level A, https://n3kyggjv4z40a01jfl1g.ettdi.\n\n**Nudge:** The code is already on your screen.\n\n**Hint:** Look at the Terminal window that opened with the browser.\n\n**Answer:** Copy the code from the Terminal into the page; it refreshes by itself. One guide's run showed 596M6L6; whether it is the same every game is not confirmed.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level A",
+  "category": "Story path",
+  "title": "The hitman contract",
+  "address": "",
+  "summary": "Level A only lets you through if you pay for a contract on the user ahead of you.",
+  "body": "**Where:** The data page on Level A plus the hire-a-killer site saved from the SMNMBL chat in Level B.\n\n**Nudge:** You collected both things you need long before Level A. Check your notes and Downloads.\n\n**Hint:** The form is https://j5Izat82V1AKra6B4z1N.ettdi. The payment details are in money.txt from Flowerkow's server (ftp://199.14.11.102); go back for it if you did not take it.\n\n**Answer:** Copy the name and address from the data page into the form rather than typing them. Pay with the webcoin wallet **dooodik2 / 48324785**; the other wallet in money.txt is refused. The Guide opens afterwards.",
+  "warning": "Murder-for-hire is used as a story prop here; the data page shows an invented person's details.",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level A",
+  "category": "Story path",
+  "title": "Final FTP login (Somnambula)",
+  "address": "",
+  "summary": "The last server wants a username and a password you have to piece together from chat logs.",
+  "body": "**Where:** ftp://255.255.255.255, named in the logs under information on The Guide (https://ppjyfxwxhugualp0hn89.ettdi).\n\n**Nudge:** The username is spelled out in the chat. For the password, the chat says it was in plain sight all along.\n\n**Hint:** Go back to the very first site you opened in Level D and look at its top-left corner.\n\n**Answer:** Username **Somnambula**, password **hardpass123** (red text on https://D5dI8Wntstlkginfo48D.ettdi). Download eee.rdx from the Program folder and run it.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level D",
+  "category": "Optional",
+  "title": "Society of Opened Eyes password",
+  "address": "",
+  "summary": "The Opened Eyes site asks for a password that no file gives you.",
+  "body": "**Where:** https://smzssE16xJrbu9Lj1Qfj.ettdi, linked from DBC_2018_07_02.txt on the BaqooGun FTP.\n\n**Nudge:** Read what the rival group, the Society of Closed Eyes, believes.\n\n**Hint:** The Closed Eyes code (https://1T69oXYsABPbgHD472Ok.ettdi, from DBC_2018_01_01.txt) treats the blink, a single instant, as the unit of life. The Opened Eyes want the opposite.\n\n**Answer:** The only guide that covers it played in Russian and accepted the words for eternity or infinity; try **Eternity** first, then **Infinity**. Not confirmed on the English build. Hedera does not work. Unlocks Killer of Gods.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/app/975620/discussions/0/591780152569268441/"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level C",
+  "category": "Optional",
+  "title": "Self-reflection files (she.txt)",
+  "address": "",
+  "summary": "The browser's own home site hides a file that points to a server of fifteen files.",
+  "body": "**Where:** https://ettdi.ettdi (second link in links.txt, also named in requests_57.txt).\n\n**Nudge:** The home page looks plain; check what sits behind it.\n\n**Hint:** fsearcher the address to get /she.txt. Its contents are encrypted, so Decryptor next.\n\n**Answer:** she.txt decodes to the FTP 145.201.34.12. Download all fifteen files there, then open each one in Downloads; the Self-reflection achievement comes once you have viewed them all.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816",
+   "vault:Files.md"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level B",
+  "category": "Optional",
+  "title": "Emoticon wall",
+  "address": "",
+  "summary": "A page of text smileys is really a text box with something under it.",
+  "body": "**Where:** The :) page, https://SoZLBdubDpHsljP6sdXC.ettdi, linked in DBC_2018_12_03.txt on the backups718 FTP.\n\n**Nudge:** You can put a cursor in it.\n\n**Hint:** Delete, don't type. Each deleted character shows a short grim story.\n\n**Answer:** Click at the very end and erase every character. A link to https://3bbwbMSIcwfNDwc6Xz0h.ettdi appears, which asks if you know each other. Answer **Yes**: Oblivion444 addresses you and IRL > Internet unlocks. Answering No leaves a blank page you cannot undo; the achievement then needs a new game.",
+  "warning": "Erasing the smileys shows short stories about deaths.",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level B",
+  "category": "Optional",
+  "title": "f***urself's combination",
+  "address": "",
+  "summary": "A confession page has a combination box that seems to accept nothing.",
+  "body": "**Where:** The page linked in DBC_2018_11_22.txt on f***urself's FTP (125.78.11.8), which you reach from Ameli's server.\n\n**Nudge:** You may not need the combination at all.\n\n**Hint:** Ask fsearcher what else the page holds.\n\n**Answer:** No working combination is known; the guide that covers this found none. fsearcher shows /q.txt, which links to the second part of the confession. Opening it unlocks Every dog...",
+  "warning": "The confession describes violent crimes against children. Nothing on it is needed for the story.",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level B",
+  "category": "Optional",
+  "title": "100chan captchas",
+  "address": "",
+  "summary": "The 100chan imageboard won't let you past its captchas.",
+  "body": "**Where:** https://olcpJFVBL4Y6YBiwZft1.ettdi, first link in linkz.txt on Ameli's server.\n\n**Nudge:** You never get in, and that is fine.\n\n**Hint:** You don't have to solve them.\n\n**Answer:** Keep pressing Next until you have seen every captcha. The board stays shut, but Oh god, captcha! unlocks.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level B",
+  "category": "Optional",
+  "title": "Wear out the True Quotes Generator",
+  "address": "",
+  "summary": "A quote generator with a red button is how you earn Time Killer.",
+  "body": "**Where:** sfdjadf.txt in the internet folder on Ameli's server.\n\n**Nudge:** The address in the file is not wrong; it is written the wrong way round.\n\n**Hint:** Reverse it, open the site, then keep using the one button it has.\n\n**Answer:** The site is https://upwwajbawnnujehj13dt.ettdi. Click the red button over and over until it disappears and the site says it is done working; Time Killer unlocks.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level A",
+  "category": "Optional",
+  "title": "Find the duck",
+  "address": "",
+  "summary": "Quack Quack has no obvious duck to find.",
+  "body": "**Where:** The Guide on Level A, Schumann Resonances section (https://0v3cfdrddpn5go667o9n.ettdi).\n\n**Nudge:** It is about a tab, not a picture.\n\n**Hint:** Leave the Schumann Resonances page open, then close it.\n\n**Answer:** One guide says closing the Schumann Resonances tab triggers it; its author got it when the ending closed all tabs with that page still open. Not confirmed by a second source.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Level A",
+  "category": "Optional",
+  "title": "Great Mystery of the Universe",
+  "address": "",
+  "summary": "The last achievement hunt asks you to look behind The Guide once it is unlocked.",
+  "body": "**Where:** The Guide, https://AX2iX9Va62rZdrzLo109.ettdi.\n\n**Nudge:** fsearcher refuses to work at first on Level A.\n\n**Hint:** Try fsearcher on The Guide again after the contract is paid.\n\n**Answer:** It finds /yakuza/please.txt; the file links to https://q60cVQnxnmVI1xXTPnNq.ettdi, a message from yakuza. Opening it unlocks the achievement.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "PUZZLE",
+  "layer": "Tutorial",
+  "category": "Optional",
+  "title": "Speedrun: Level C server in a minute",
+  "address": "",
+  "summary": "Speedrunner wants the Level C installer server reached within about sixty seconds of starting.",
+  "body": "**Where:** From the very start of a new game.\n\n**Nudge:** Skip everything you already know.\n\n**Hint:** The Terminal can end the tutorial at once, and the browser takes a typed address.\n\n**Answer:** Type /disconnect in the Terminal to skip the tutorial, then open ETTDI and go straight to ftp://101.74.178.103 inside sixty seconds.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3769189707",
+   "https://steamcommunity.com/stats/975620/achievements"
+  ]
+ }
+]

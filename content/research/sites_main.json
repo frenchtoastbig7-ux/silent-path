@@ -1,0 +1,877 @@
+[
+ {
+  "kind": "FILE",
+  "layer": "Tutorial",
+  "category": "Story path",
+  "title": "Your first site.txt",
+  "address": "",
+  "summary": "The text file the tutorial leaves in Downloads.",
+  "body": "**How you get here:** The end of the tutorial (or /disconnect).\n\n**What's here**\n1. Holds the address of the first site: https://D5dI8Wntstlkginfo48D.ettdi.\n2. Right-click the address to open it in ETTDI.\n\n**Leads to:** Welcome to the DeepWeb.\n\n**Where players get stuck**: Look in Downloads, not on the desktop.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Story path",
+  "title": "Welcome to the DeepWeb",
+  "address": "https://D5dI8Wntstlkginfo48D.ettdi",
+  "summary": "The first site; you come back to it at the very end.",
+  "body": "**How you get here:** Your first site.txt.\n\n**What's here**\n1. Blue link at the bottom: the Hidden Wiki.\n2. Red text top-left: hardpass123, Somnambula's password in Level A.\n3. fsearcher: no hidden files.\n\n**Leads to:** The Hidden Wiki; later Somnambula's server.\n\n**Where players get stuck**: Nobody notices the red password until Level A sends them back.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Story path",
+  "title": "The Hidden Wiki",
+  "address": "https://nwfq4ncc5kv6jexyzer2.ettdi/",
+  "summary": "A directory of deep-web sites, mostly optional.",
+  "body": "**How you get here:** The link at the bottom of the first site.\n\n**What's here**\n1. Sections for social sites, stores, adult sites, art and strange links.\n2. Main path: the second-to-last strange link, Lower.\n3. fsearcher: no hidden files.\n\n**Leads to:** Lower.\n\n**Where players get stuck**: Some entries are disturbing props or dead links; none are needed.",
+  "warning": "Lists sites the game presents as drug, gun and child-abuse markets. Only Lower is needed.",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Story path",
+  "title": "Lower",
+  "address": "https://wBZUPeS7C2k8qta5HEny.ettdi",
+  "summary": "A captcha page that hands back a coded string.",
+  "body": "**How you get here:** The Hidden Wiki's strange links.\n\n**What's here**\n1. Tick I'm not a robot: a hex string appears.\n2. Decryptor turns it into https://RXpe8742xYWCwKjm9suG.ettdi.\n3. The odd symbol opens a creepy picture page; optional.\n\n**Leads to:** The Korean page.\n\n**Where players get stuck**: Use the Decryptor, not Rafflesia or fsearcher.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Story path",
+  "title": "The Korean page",
+  "address": "https://RXpe8742xYWCwKjm9suG.ettdi",
+  "summary": "Three Korean paragraphs; two of them lead on.",
+  "body": "**How you get here:** Decrypting the captcha string from Lower.\n\n**What's here**\n1. Second paragraph, then the moving symbol: First = 954395687439859783.\n2. Third paragraph: a crane picture; at the bottom, ftp://151.77.239.53/.\n3. First paragraph: flavour only.\n\n**Leads to:** Test server.\n\n**Where players get stuck**: Scroll all the way down on the crane page for the FTP link.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "FTP",
+  "layer": "Level D",
+  "category": "Story path",
+  "title": "Test server",
+  "address": "ftp://151.77.239.53/",
+  "summary": "An open server with two files.",
+  "body": "**How you get here:** The crane page.\n\n**What's here**\n1. brief.txt: the task list (needed).\n2. DBC_2016_07_18.txt: a chat about the Silent House (lore).\n\n**Leads to:** brief.txt.\n\n**Where players get stuck**: No login is needed here.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:FTP Servers.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "FILE",
+  "layer": "Level D",
+  "category": "Story path",
+  "title": "brief.txt",
+  "address": "",
+  "summary": "A task list for VincentDog naming three targets.",
+  "body": "**How you get here:** Test server.\n\n**What's here**\n1. https://Gu93m6SD2Db1zxc1X6Dc.ettdi (the cactus).\n2. ftp://120.24.1.175 (BaqooGun's server).\n3. https://UWByk3Di5MKfBcRilgvM.ettdi (the red dot; won't load until Level B).\n\n**Leads to:** The cactus, BaqooGunFTP and, later, Red Dot.\n\n**Where players get stuck**: The third link failing is normal at this point.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/app/975620/discussions/0/3827536762639373872/"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Story path",
+  "title": "The cactus",
+  "address": "https://Gu93m6SD2Db1zxc1X6Dc.ettdi",
+  "summary": "A cactus picture with the second key half.",
+  "body": "**How you get here:** brief.txt.\n\n**What's here**\n1. Second = 3069235748678875245832174053708672868300450503326131111055423111393614156956.\n2. fsearcher: no hidden files.\n\n**Leads to:** Hedera, once joined with First.\n\n**Where players get stuck**: Select the whole number (double-click).",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "FTP",
+  "layer": "Level D",
+  "category": "Story path",
+  "title": "BaqooGunFTP",
+  "address": "ftp://120.24.1.175",
+  "summary": "A locked server; Rafflesia gives the login.",
+  "body": "**How you get here:** brief.txt.\n\n**What's here**\n1. Login: BaqooGun / loqloqloq1i8.\n2. requests_57.txt in the top folder (needed).\n3. Folders important, Buffoons, Valuable, Crap: lore and side links.\n\n**Leads to:** requests_57.txt.\n\n**Where players get stuck**: Give Rafflesia the IP only.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:FTP Servers.md",
+   "vault:Usr Names.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "FILE",
+  "layer": "Level D",
+  "category": "Story path",
+  "title": "requests_57.txt",
+  "address": "",
+  "summary": "A thread of people asking for links.",
+  "body": "**How you get here:** BaqooGunFTP.\n\n**What's here**\n1. Where to start: https://TZzgBtMH9G4XDPCKhfes.ettdi (needed).\n2. Meaning of life: https://qRkJcuUgoIZ55PSvKE2F.ettdi (does not load).\n3. Also mentions Gold Sky, ettdi.ettdi and a darkface site.\n\n**Leads to:** A Deep Dive.\n\n**Where players get stuck**: Take the where-to-start link, not the meaning-of-life one.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Files.md",
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Story path",
+  "title": "A Deep Dive",
+  "address": "https://TZzgBtMH9G4XDPCKhfes.ettdi",
+  "summary": "A spiral staircase with a hidden file.",
+  "body": "**How you get here:** requests_57.txt.\n\n**What's here**\n1. fsearcher finds /links.txt.\n2. https://TZzgBtMH9G4XDPCKhfes.ettdi/links.txt downloads it.\n\n**Leads to:** links.txt.\n\n**Where players get stuck**: Close s_talk in the Terminal (exit) before typing fsearcher.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+  ]
+ },
+ {
+  "kind": "FILE",
+  "layer": "Level D",
+  "category": "Story path",
+  "title": "links.txt",
+  "address": "",
+  "summary": "Two addresses from A Deep Dive.",
+  "body": "**How you get here:** The hidden file on A Deep Dive.\n\n**What's here**\n1. https://jrpGzngD284whdXsLNb5.ettdi (The Passes, needed).\n2. ettdi.ettdi (the browser's site, optional).\n\n**Leads to:** The Passes.\n\n**Where players get stuck**: None.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level D",
+  "category": "Story path",
+  "title": "The Passes",
+  "address": "https://jrpGzngD284whdXsLNb5.ettdi",
+  "summary": "A diagram of the internet's levels with the gateway server under it.",
+  "body": "**How you get here:** links.txt.\n\n**What's here**\n1. Explains passes as the gateways between levels.\n2. At the bottom: ftp://101.74.178.103.\n3. fsearcher: no hidden files.\n\n**Leads to:** level_c server.\n\n**Where players get stuck**: Scroll to the bottom for the FTP link.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+  ]
+ },
+ {
+  "kind": "FTP",
+  "layer": "Level D",
+  "category": "Story path",
+  "title": "level_c server",
+  "address": "ftp://101.74.178.103",
+  "summary": "One file: the program that opens Level C.",
+  "body": "**How you get here:** The Passes.\n\n**What's here**\n1. level_c.rdx (installs c.rdx). No login needed.\n2. Its password is Hedera.\n\n**Leads to:** Level C start page, once installed and unlocked.\n\n**Where players get stuck**: No preview: just download and run it.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:FTP Servers.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3769189707"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "Level C start page",
+  "address": "https://m3met1cs3yqvp4tekujn.ettdi/",
+  "summary": "A warning page with a hidden file.",
+  "body": "**How you get here:** Running c.rdx with Hedera.\n\n**What's here**\n1. fsearcher finds /Going_Deeper/read_me.txt.\n2. Visible page: no links.\n\n**Leads to:** read_me.txt.\n\n**Where players get stuck**: The way on is only visible to fsearcher.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "FILE",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "read_me.txt",
+  "address": "",
+  "summary": "A short warning note with a server address.",
+  "body": "**How you get here:** Level C start page.\n\n**What's here**\n1. ftp://39.191.88.255.\n\n**Leads to:** Untitled FTP.\n\n**Where players get stuck**: None.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "FTP",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "Untitled FTP",
+  "address": "ftp://39.191.88.255",
+  "summary": "NeScore's locked server, the hub of Level C.",
+  "body": "**How you get here:** read_me.txt.\n\n**What's here**\n1. Login from Rafflesia: NeScore45674 / A@M^b84Iar№96.\n2. working/11111111.txt, NUMBERS_STATION_(for_netscr)/netscr.txt, Collection/weblinks.txt (all needed).\n3. Many other images and texts: lore; Empty_servr.txt leads to an empty test server.\n\n**Leads to:** ddddddddd, flowerkow, Number Station, scan_me.\n\n**Where players get stuck**: Paste the password; it has a № sign.",
+  "warning": "One file is a disturbing poem and one image is labelled a deadly file; not needed.",
+  "confidence": "high",
+  "sources": [
+   "vault:FTP Servers.md",
+   "vault:Usr Names.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "FILE",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "11111111.txt",
+  "address": "",
+  "summary": "Two links, both needed.",
+  "body": "**How you get here:** Untitled FTP, folder working.\n\n**What's here**\n1. https://bLMrd5fIcVsK84c6G781.ettdi (code D).\n2. https://0LNl81dr581XvyAUmVy1.ettdi (flowerkow).\n\n**Leads to:** ddddddddd and flowerkow.\n\n**Where players get stuck**: None.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "ddddddddd",
+  "address": "https://bLMrd5fIcVsK84c6G781.ettdi",
+  "summary": "A page showing code part D.",
+  "body": "**How you get here:** 11111111.txt.\n\n**What's here**\n1. Top-left: D - 8992.\n\n**Leads to:** Nothing further.\n\n**Where players get stuck**: Note the letter with the number.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "FILE",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "netscr.txt",
+  "address": "",
+  "summary": "One link to the number station.",
+  "body": "**How you get here:** Untitled FTP, folder NUMBERS_STATION_(for_netscr).\n\n**What's here**\n1. https://n9uU9B6D5bBZx948kIau.ettdi.\n\n**Leads to:** Number Station.\n\n**Where players get stuck**: None.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "Number Station",
+  "address": "https://n9uU9B6D5bBZx948kIau.ettdi",
+  "summary": "A broken-looking page that plays a coded transmission.",
+  "body": "**How you get here:** netscr.txt.\n\n**What's here**\n1. Paste the address (no trailing slash) into Scavenger.\n2. Result: ftp 156.201.74.231 and code A-6565.\n\n**Leads to:** //C.\n\n**Where players get stuck**: Needs Scavenger from radio.rdx; nothing else decodes it.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "FILE",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "weblinks.txt",
+  "address": "",
+  "summary": "Four links; the first one is needed.",
+  "body": "**How you get here:** Untitled FTP, folder Collection.\n\n**What's here**\n1. https://Chrh2Hjl88EV60p1jU4K.ettdi (scan_me, needed).\n2. Three more sites (a butterfly poem, a dead site, a hacked forum): optional.\n\n**Leads to:** scan_me.\n\n**Where players get stuck**: None.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "scan_me",
+  "address": "https://Chrh2Hjl88EV60p1jU4K.ettdi",
+  "summary": "A question mark and a hidden file.",
+  "body": "**How you get here:** weblinks.txt.\n\n**What's here**\n1. fsearcher finds /b.txt.\n2. b.txt reads B-3822.\n\n**Leads to:** Nothing further.\n\n**Where players get stuck**: The page's name is the hint: scan it.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "flowerkow",
+  "address": "https://0LNl81dr581XvyAUmVy1.ettdi",
+  "summary": "A closed thread with a chat address.",
+  "body": "**How you get here:** 11111111.txt.\n\n**What's here**\n1. s_talk: connect 194.32.183.5.\n2. flowerkow gives ftp://199.14.11.102, flower92 / 98flowflow.\n\n**Leads to:** Flowerkow FTP.\n\n**Where players get stuck**: Start s_talk in the Terminal; the browser can't open a chat IP.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+  ]
+ },
+ {
+  "kind": "FTP",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "Flowerkow FTP",
+  "address": "ftp://199.14.11.102",
+  "summary": "The deadly-files server: code C, the radio decoder and a wallet.",
+  "body": "**How you get here:** flowerkow's chat.\n\n**What's here**\n1. Login: flower92 / 98flowflow.\n2. DBC/DBC_2016_12_04.txt: C-1423.\n3. radio.rdx (installs Scavenger) and money.txt (wallets for Level A), both in the top folder.\n4. servers.txt and other folders: side paths.\n\n**Leads to:** Number Station decoding; Level A payment.\n\n**Where players get stuck**: The operator's notes left the password blank; both public guides give 98flowflow.",
+  "warning": "Several files point to sites the game presents as suicide and child-abuse material. Not needed.",
+  "confidence": "high",
+  "sources": [
+   "vault:FTP Servers.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "FILE",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "money.txt",
+  "address": "",
+  "summary": "Webcoin wallet logins for the end of the game.",
+  "body": "**How you get here:** Flowerkow FTP.\n\n**What's here**\n1. dooodik2 / 48324785 (the one that works).\n2. AlsoooRight / Wooaso21378 (refused, per the Russian guide).\n\n**Leads to:** Paying the contract in Level A.\n\n**Where players get stuck**: Download it now; you need it two levels later.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3769189707",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+  ]
+ },
+ {
+  "kind": "FTP",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "//C",
+  "address": "ftp://156.201.74.231",
+  "summary": "The server from the number station.",
+  "body": "**How you get here:** Scavenger's decoded message.\n\n**What's here**\n1. level_b.txt (needed).\n2. A DBC chat on the Silent House and some images and texts: lore.\n\n**Leads to:** level_b.\n\n**Where players get stuck**: None.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:FTP Servers.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "FILE",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "level_b.txt",
+  "address": "",
+  "summary": "The last code part and the Level B program's site.",
+  "body": "**How you get here:** //C.\n\n**What's here**\n1. https://ajD2Lv40d9VBac771EyH.ettdi.\n2. E-7743.\n\n**Leads to:** level_b.\n\n**Where players get stuck**: None.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level C",
+  "category": "Story path",
+  "title": "level_b",
+  "address": "https://ajD2Lv40d9VBac771EyH.ettdi",
+  "summary": "Download page for level_b.rdx.",
+  "body": "**How you get here:** level_b.txt.\n\n**What's here**\n1. Click level_b.rdx to download.\n2. Password: 65653822142389927743 (A to E).\n\n**Leads to:** Level B start page.\n\n**Where players get stuck**: No Decryptor; type the digits straight in.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3769189707"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Level B start page",
+  "address": "https://levelb6z8c83ubx9m3ox.ettdi/",
+  "summary": "Arrival at the Pass; Rafflesia is disabled here.",
+  "body": "**How you get here:** Running level_b.rdx.\n\n**What's here**\n1. fsearcher finds /dont_forget.txt.\n2. dont_forget.txt points to https://CZkE9Yk7bT8u67ag5iT8.ettdi.\n\n**Leads to:** Temp Forum 17.\n\n**Where players get stuck**: Rafflesia is gone for good; that is scripted.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Temp Forum 17",
+  "address": "https://CZkE9Yk7bT8u67ag5iT8.ettdi",
+  "summary": "An archived forum.",
+  "body": "**How you get here:** dont_forget.txt.\n\n**What's here**\n1. First thread: Somnambula links https://SBMN38szcVbH87pl5r15.ettdi (needed).\n2. Also ftp://32.125.61.23 (backups718) and a blanked-out link: side paths.\n\n**Leads to:** SMNMBL_CHAT.\n\n**Where players get stuck**: None.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "SMNMBL_CHAT",
+  "address": "https://SBMN38szcVbH87pl5r15.ettdi",
+  "summary": "A group chat that went quiet a month ago.",
+  "body": "**How you get here:** Temp Forum 17.\n\n**What's here**\n1. https://j5Izat82V1AKra6B4z1N.ettdi: save for Level A.\n2. https://UWByk3Di5MKfBcRilgvM.ettdi: the red dot (needed now).\n3. https://nightcatstudios/: side path.\n\n**Leads to:** Hire a killer, Red Dot.\n\n**Where players get stuck**: Save the first link before moving on.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Hire a killer",
+  "address": "https://j5Izat82V1AKra6B4z1N.ettdi",
+  "summary": "A murder-for-hire form, used once in Level A.",
+  "body": "**How you get here:** SMNMBL_CHAT.\n\n**What's here**\n1. Form fields: name, address, payment.\n2. Fill it only in Level A, with the data page's details and dooodik2 / 48324785.\n\n**Leads to:** The Guide, after paying in Level A.\n\n**Where players get stuck**: Visiting it early does nothing.",
+  "warning": "A site the game presents as a murder-for-hire service.",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3769189707"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Red Dot",
+  "address": "https://UWByk3Di5MKfBcRilgvM.ettdi",
+  "summary": "A red dot on an empty page.",
+  "body": "**How you get here:** SMNMBL_CHAT (also listed in brief.txt).\n\n**What's here**\n1. Click the dot: https://nywcqhq5ujzjhk6vnbxy.ettdi, a long blank page.\n2. At its very bottom: https://xwcaipif3n2tmrpbt5qj.ettdi.\n\n**Leads to:** Forty links.\n\n**Where players get stuck**: In Level D it won't load; it only works from Level B.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/app/975620/discussions/0/3827536762639373872/"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Forty links",
+  "address": "https://xwcaipif3n2tmrpbt5qj.ettdi/",
+  "summary": "Forty addresses, one alive.",
+  "body": "**How you get here:** The bottom of the blank page behind Red Dot.\n\n**What's here**\n1. The 8th link, https://q3nc06aq5crncs3hfnzj.ettdi, works.\n2. The others are dead.\n\n**Leads to:** Castle of Anger.\n\n**Where players get stuck**: Players test letters of the addresses as codes; it's simply the 8th link.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Ideas.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Castle of Anger",
+  "address": "https://q3nc06aq5crncs3hfnzj.ettdi/",
+  "summary": "A chain of action puzzles across several addresses.",
+  "body": "**How you get here:** Forty links.\n\n**What's here**\n1. Pages in the operator's order: 9ueefwk9nd0m0zgi9rnd (coded string), jzybkn7qs5wsszgnnihy, 5wmxj2g2jqvo6fy8kwnr, u1zfe2yi5cimsj5tzqkk (don't close me), gub2o1ubfbrxc0zdtzfg (reload), all .ettdi.\n2. Actions: click, close the tab, pop the dots, wait out the yin-yang, locks 5 then 3, open a new tab, reload.\n\n**Leads to:** The key page.\n\n**Where players get stuck**: You need two tabs open for the close button to appear.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "The key page",
+  "address": "https://d8g73qoqyal03iwklhdg.ettdi/",
+  "summary": "Asks for a key hidden on itself.",
+  "body": "**How you get here:** The end of the Castle of Anger chain.\n\n**What's here**\n1. fsearcher finds /key.txt: 5gglg16y9s.\n2. Enter it in the prompt.\n\n**Leads to:** Nonexistent IPs.\n\n**Where players get stuck**: Scan this page, not the earlier ones.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Nonexistent IPs",
+  "address": "https://ipl1strhho90fsot9m50.ettdi/",
+  "summary": "A wall of IP addresses, one in red.",
+  "body": "**How you get here:** The key 5gglg16y9s.\n\n**What's here**\n1. Click the red IP, 236.184.186.102: https://voidisow9ikdq6cwsvtl.ettdi/.\n\n**Leads to:** VOID.\n\n**Where players get stuck**: Only the red one works.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "VOID",
+  "address": "https://voidisow9ikdq6cwsvtl.ettdi/",
+  "summary": "A page with two options in an invented script.",
+  "body": "**How you get here:** The red IP.\n\n**What's here**\n1. Right-hand option: https://a9zuwybrkshnrhabjvnz.ettdi/ (needed).\n2. Left-hand option: not on the main path.\n\n**Leads to:** Three triangles.\n\n**Where players get stuck**: Pick the right-hand option.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3023881816"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Three triangles",
+  "address": "https://a9zuwybrkshnrhabjvnz.ettdi/",
+  "summary": "Three triangles with links at their corners.",
+  "body": "**How you get here:** VOID.\n\n**What's here**\n1. The left-pointing (middle-sized) triangle: https://g01ng3deep3ri21itvxxa.ettdi/ (needed).\n2. Other corners: a meme server, a page of A's, a countdown and more side sites.\n\n**Leads to:** Dead Lands.\n\n**Where players get stuck**: Guides describe the right triangle differently (center, bottom-most, medium). All agree it points left and lands on the Dead Lands address, which you can type directly.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Dead Lands",
+  "address": "https://g01ng3deep3ri21itvxxa.ettdi/",
+  "summary": "A welcome to the Dead Lands with a link going down.",
+  "body": "**How you get here:** The left-pointing triangle.\n\n**What's here**\n1. The go-down link assigns a new IP and gives perfp://tuyYRADn82Bk0t8v5G37.ettdi.\n\n**Leads to:** Executor of Desires.\n\n**Where players get stuck**: Speedrunners note you can go from here straight to ftp://53.11.109.87.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3769189707"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Executor of Desires",
+  "address": "perfp://tuyYRADn82Bk0t8v5G37.ettdi",
+  "summary": "A site that scans you and points to a dangerous place.",
+  "body": "**How you get here:** Dead Lands.\n\n**What's here**\n1. Press Start; after the scan it shows https://5e0dag7r5usvk22zmb8c.ettdi.\n\n**Leads to:** Really Dangerous Spot.\n\n**Where players get stuck**: Keep the perfp:// prefix when pasting.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Really Dangerous Spot",
+  "address": "https://5e0dag7r5usvk22zmb8c.ettdi",
+  "summary": "A three-minute puzzle you can solve or skip.",
+  "body": "**How you get here:** Executor of Desires.\n\n**What's here**\n1. Skip: Start menu (bottom-left), Skip, before starting.\n2. On failure: Alt+F4, restart, re-enter the address.\n3. Reward: https://l3velBtub3o9N3Ssh04o.ettdi.\n\n**Leads to:** B-rolls.\n\n**Where players get stuck**: It is solvable, but skipping is fine.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/app/975620/discussions/0/3731826842439661192/",
+   "https://steamcommunity.com/app/975620/discussions/0/4327475551416799102/"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "B-rolls",
+  "address": "https://l3velBtub3o9N3Ssh04o.ettdi",
+  "summary": "A shock video site.",
+  "body": "**How you get here:** Really Dangerous Spot.\n\n**What's here**\n1. The video whose title describes violence against a girl has GOMORRAH's address in its description: https://OurP0rn32AB0Y57Pvl8r.ettdi.\n\n**Leads to:** GOMORRAH.\n\n**Where players get stuck**: You only need the description, not the video.",
+  "warning": "Video titles describe violence; nothing to watch.",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "GOMORRAH",
+  "address": "https://OurP0rn32AB0Y57Pvl8r.ettdi",
+  "summary": "An adult forum where an FTP login was posted.",
+  "body": "**How you get here:** B-rolls.\n\n**What's here**\n1. /thread9/: ftp://13.41.79.11, Ameli / jot4r0uu777.\n\n**Leads to:** AmeliFTP.\n\n**Where players get stuck**: Take the login and leave.",
+  "warning": "A porn forum whose thread names reference children. Only the login matters.",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Usr Names.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "FTP",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "AmeliFTP",
+  "address": "ftp://13.41.79.11",
+  "summary": "Ameli's server.",
+  "body": "**How you get here:** GOMORRAH.\n\n**What's here**\n1. Login: Ameli / jot4r0uu777.\n2. internet/Hub_of_Useless_Info.txt (needed).\n3. Other folders: lore, side sites and suicide-themed files.\n\n**Leads to:** Hub of Useless Info.\n\n**Where players get stuck**: None.",
+  "warning": "Some files are suicide-themed props. Not needed.",
+  "confidence": "high",
+  "sources": [
+   "vault:FTP Servers.md",
+   "vault:Usr Names.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Hub of Useless Info",
+  "address": "https://z5k4igiZGElZ78Y26Nz0.ettdi",
+  "summary": "A board of notes.",
+  "body": "**How you get here:** Hub_of_Useless_Info.txt on AmeliFTP.\n\n**What's here**\n1. The note for the hub of useful info: https://41S9My83yb4ZdCkagI4O.ettdi.\n2. A list of dead links: optional.\n\n**Leads to:** Hub of useful info.\n\n**Where players get stuck**: None.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "Hub of useful info",
+  "address": "https://41S9My83yb4ZdCkagI4O.ettdi",
+  "summary": "More notes, including how to reach Level A.",
+  "body": "**How you get here:** Hub of Useless Info.\n\n**What's here**\n1. How to get to level A: scroll to the end; ftp://53.11.109.87.\n2. Also mail accounts, a countdown site and broken links: optional.\n\n**Leads to:** A.\n\n**Where players get stuck**: The first address in the note (238.191.449.200) is empty.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "FTP",
+  "layer": "Level B",
+  "category": "Story path",
+  "title": "A",
+  "address": "ftp://53.11.109.87",
+  "summary": "One file: the program that opens Level A.",
+  "body": "**How you get here:** Hub of useful info.\n\n**What's here**\n1. searcher.rdx. Run it; a cutscene plays.\n\n**Leads to:** Level A start page.\n\n**Where players get stuck**: None.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:FTP Servers.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3769189707"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level A",
+  "category": "Story path",
+  "title": "Level A start page",
+  "address": "https://n3kyggjv4z40a01jfl1g.ettdi/",
+  "summary": "Asks for a code, then sets out the price of passing.",
+  "body": "**How you get here:** searcher.rdx.\n\n**What's here**\n1. Enter the code shown in the Terminal (one guide's run: 596M6L6; may vary).\n2. The data link (/data.rdp) shows the fictional person you must have removed.\n3. fsearcher is unavailable in this mode.\n\n**Leads to:** Hire a killer, then The Guide.\n\n**Where players get stuck**: Copy the name and address into the killer form; that's all they're for.",
+  "warning": "Murder-for-hire story step with invented personal data.",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level A",
+  "category": "Story path",
+  "title": "The Guide",
+  "address": "https://AX2iX9Va62rZdrzLo109.ettdi",
+  "summary": "Three sections: Schumann, Information and Other.",
+  "body": "**How you get here:** Paying the contract.\n\n**What's here**\n1. Information: https://ppjyfxwxhugualp0hn89.ettdi/ (needed).\n2. Other: the 255.255.255.255 server.\n3. Schumann Resonances: lore. A hidden yakuza file: side path.\n\n**Leads to:** Information, Somnambula's server.\n\n**Where players get stuck**: None.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "SITE",
+  "layer": "Level A",
+  "category": "Story path",
+  "title": "Information",
+  "address": "https://ppjyfxwxhugualp0hn89.ettdi/",
+  "summary": "Chat logs between Lxvs and Somnambula.",
+  "body": "**How you get here:** The Guide.\n\n**What's here**\n1. Server: 255.255.255.255.\n2. Username: Somnambula (the nickname).\n3. Password hint: it was on the first site.\n\n**Leads to:** Somnambula's server; back to the first site.\n\n**Where players get stuck**: The password is not in the logs; go back to Welcome to the DeepWeb.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772"
+  ]
+ },
+ {
+  "kind": "FTP",
+  "layer": "Level A",
+  "category": "Story path",
+  "title": "Somnambula's server",
+  "address": "ftp://255.255.255.255/",
+  "summary": "The last server, holding the final program.",
+  "body": "**How you get here:** Information or The Guide's Other section.\n\n**What's here**\n1. Login: Somnambula / hardpass123.\n2. Program/eee.rdx (needed).\n3. Numbered text files about a Greek-like phrase: lore and side clues.\n\n**Leads to:** The endings.\n\n**Where players get stuck**: The password is the red text on the first site.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:FTP Servers.md",
+   "vault:Files.md",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3770826403",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3000452772",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3769189707"
+  ]
+ }
+]

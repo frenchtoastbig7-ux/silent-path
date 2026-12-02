@@ -1,0 +1,900 @@
+{
+ "nodes": [
+  {
+   "id": "first_site_txt",
+   "title": "Your first site.txt",
+   "type": "FILE",
+   "layer": "Tutorial",
+   "address": "",
+   "summary": "The text file the tutorial leaves in Downloads.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "first_site",
+   "title": "Welcome to the DeepWeb",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://D5dI8Wntstlkginfo48D.ettdi",
+   "summary": "The first site; you come back to it at the very end.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "hidden_wiki",
+   "title": "The Hidden Wiki",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://nwfq4ncc5kv6jexyzer2.ettdi/",
+   "summary": "A directory of deep-web sites, mostly optional.",
+   "main": true,
+   "warning": "Lists sites the game presents as drug, gun and child-abuse markets. Only Lower is needed.",
+   "dead": false
+  },
+  {
+   "id": "lower",
+   "title": "Lower",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://wBZUPeS7C2k8qta5HEny.ettdi",
+   "summary": "A captcha page that hands back a coded string.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "korean_page",
+   "title": "The Korean page",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://RXpe8742xYWCwKjm9suG.ettdi",
+   "summary": "Three Korean paragraphs; two of them lead on.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "test_server",
+   "title": "Test server",
+   "type": "FTP",
+   "layer": "Level D",
+   "address": "ftp://151.77.239.53/",
+   "summary": "An open server with two files.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "brief_txt",
+   "title": "brief.txt",
+   "type": "FILE",
+   "layer": "Level D",
+   "address": "",
+   "summary": "A task list for VincentDog naming three targets.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "cactus",
+   "title": "The cactus",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://Gu93m6SD2Db1zxc1X6Dc.ettdi",
+   "summary": "A cactus picture with the second key half.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "baqoogun_ftp",
+   "title": "BaqooGunFTP",
+   "type": "FTP",
+   "layer": "Level D",
+   "address": "ftp://120.24.1.175",
+   "summary": "A locked server; Rafflesia gives the login.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "requests_57",
+   "title": "requests_57.txt",
+   "type": "FILE",
+   "layer": "Level D",
+   "address": "",
+   "summary": "A thread of people asking for links.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "deep_dive",
+   "title": "A Deep Dive",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://TZzgBtMH9G4XDPCKhfes.ettdi",
+   "summary": "A spiral staircase with a hidden file.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "links_txt",
+   "title": "links.txt",
+   "type": "FILE",
+   "layer": "Level D",
+   "address": "",
+   "summary": "Two addresses from A Deep Dive.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "passes",
+   "title": "The Passes",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://jrpGzngD284whdXsLNb5.ettdi",
+   "summary": "A diagram of the internet's levels with the gateway server under it.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "level_c_ftp",
+   "title": "level_c server",
+   "type": "FTP",
+   "layer": "Level D",
+   "address": "ftp://101.74.178.103",
+   "summary": "One file: the program that opens Level C.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "level_c_start",
+   "title": "Level C start page",
+   "type": "SITE",
+   "layer": "Level C",
+   "address": "https://m3met1cs3yqvp4tekujn.ettdi/",
+   "summary": "A warning page with a hidden file.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "read_me",
+   "title": "read_me.txt",
+   "type": "FILE",
+   "layer": "Level C",
+   "address": "",
+   "summary": "A short warning note with a server address.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "nescore_ftp",
+   "title": "Untitled FTP",
+   "type": "FTP",
+   "layer": "Level C",
+   "address": "ftp://39.191.88.255",
+   "summary": "NeScore's locked server, the hub of Level C.",
+   "main": true,
+   "warning": "One file is a disturbing poem and one image is labelled a deadly file; not needed.",
+   "dead": false
+  },
+  {
+   "id": "f11111111",
+   "title": "11111111.txt",
+   "type": "FILE",
+   "layer": "Level C",
+   "address": "",
+   "summary": "Two links, both needed.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "ddddddddd",
+   "title": "ddddddddd",
+   "type": "SITE",
+   "layer": "Level C",
+   "address": "https://bLMrd5fIcVsK84c6G781.ettdi",
+   "summary": "A page showing code part D.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "netscr_txt",
+   "title": "netscr.txt",
+   "type": "FILE",
+   "layer": "Level C",
+   "address": "",
+   "summary": "One link to the number station.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "number_station",
+   "title": "Number Station",
+   "type": "SITE",
+   "layer": "Level C",
+   "address": "https://n9uU9B6D5bBZx948kIau.ettdi",
+   "summary": "A broken-looking page that plays a coded transmission.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "weblinks",
+   "title": "weblinks.txt",
+   "type": "FILE",
+   "layer": "Level C",
+   "address": "",
+   "summary": "Four links; the first one is needed.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "scan_me",
+   "title": "scan_me",
+   "type": "SITE",
+   "layer": "Level C",
+   "address": "https://Chrh2Hjl88EV60p1jU4K.ettdi",
+   "summary": "A question mark and a hidden file.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "flowerkow_site",
+   "title": "flowerkow",
+   "type": "SITE",
+   "layer": "Level C",
+   "address": "https://0LNl81dr581XvyAUmVy1.ettdi",
+   "summary": "A closed thread with a chat address.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "flowerkow_ftp",
+   "title": "Flowerkow FTP",
+   "type": "FTP",
+   "layer": "Level C",
+   "address": "ftp://199.14.11.102",
+   "summary": "The deadly-files server: code C, the radio decoder and a wallet.",
+   "main": true,
+   "warning": "Several files point to sites the game presents as suicide and child-abuse material. Not needed.",
+   "dead": false
+  },
+  {
+   "id": "money_txt",
+   "title": "money.txt",
+   "type": "FILE",
+   "layer": "Level C",
+   "address": "",
+   "summary": "Webcoin wallet logins for the end of the game.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "c_ftp",
+   "title": "//C",
+   "type": "FTP",
+   "layer": "Level C",
+   "address": "ftp://156.201.74.231",
+   "summary": "The server from the number station.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "level_b_txt",
+   "title": "level_b.txt",
+   "type": "FILE",
+   "layer": "Level C",
+   "address": "",
+   "summary": "The last code part and the Level B program's site.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "level_b_site",
+   "title": "level_b",
+   "type": "SITE",
+   "layer": "Level C",
+   "address": "https://ajD2Lv40d9VBac771EyH.ettdi",
+   "summary": "Download page for level_b.rdx.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "level_b_start",
+   "title": "Level B start page",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://levelb6z8c83ubx9m3ox.ettdi/",
+   "summary": "Arrival at the Pass; Rafflesia is disabled here.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "temp_forum",
+   "title": "Temp Forum 17",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://CZkE9Yk7bT8u67ag5iT8.ettdi",
+   "summary": "An archived forum.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "smnmbl_chat",
+   "title": "SMNMBL_CHAT",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://SBMN38szcVbH87pl5r15.ettdi",
+   "summary": "A group chat that went quiet a month ago.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "hire_killer",
+   "title": "Hire a killer",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://j5Izat82V1AKra6B4z1N.ettdi",
+   "summary": "A murder-for-hire form, used once in Level A.",
+   "main": true,
+   "warning": "A site the game presents as a murder-for-hire service.",
+   "dead": false
+  },
+  {
+   "id": "red_dot",
+   "title": "Red Dot",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://UWByk3Di5MKfBcRilgvM.ettdi",
+   "summary": "A red dot on an empty page.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "forty_links",
+   "title": "Forty links",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://xwcaipif3n2tmrpbt5qj.ettdi/",
+   "summary": "Forty addresses, one alive.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "castle_of_anger",
+   "title": "Castle of Anger",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://q3nc06aq5crncs3hfnzj.ettdi/",
+   "summary": "A chain of action puzzles across several addresses.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "key_page",
+   "title": "The key page",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://d8g73qoqyal03iwklhdg.ettdi/",
+   "summary": "Asks for a key hidden on itself.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "ip_wall",
+   "title": "Nonexistent IPs",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://ipl1strhho90fsot9m50.ettdi/",
+   "summary": "A wall of IP addresses, one in red.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "void",
+   "title": "VOID",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://voidisow9ikdq6cwsvtl.ettdi/",
+   "summary": "A page with two options in an invented script.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "triangles",
+   "title": "Three triangles",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://a9zuwybrkshnrhabjvnz.ettdi/",
+   "summary": "Three triangles with links at their corners.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "dead_lands",
+   "title": "Dead Lands",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://g01ng3deep3ri21itvxxa.ettdi/",
+   "summary": "A welcome to the Dead Lands with a link going down.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "wish_granter",
+   "title": "Executor of Desires",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "perfp://tuyYRADn82Bk0t8v5G37.ettdi",
+   "summary": "A site that scans you and points to a dangerous place.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "dangerous_spot",
+   "title": "Really Dangerous Spot",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://5e0dag7r5usvk22zmb8c.ettdi",
+   "summary": "A three-minute puzzle you can solve or skip.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "brolls",
+   "title": "B-rolls",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://l3velBtub3o9N3Ssh04o.ettdi",
+   "summary": "A shock video site.",
+   "main": true,
+   "warning": "Video titles describe violence; nothing to watch.",
+   "dead": false
+  },
+  {
+   "id": "gomorrah",
+   "title": "GOMORRAH",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://OurP0rn32AB0Y57Pvl8r.ettdi",
+   "summary": "An adult forum where an FTP login was posted.",
+   "main": true,
+   "warning": "A porn forum whose thread names reference children. Only the login matters.",
+   "dead": false
+  },
+  {
+   "id": "ameli_ftp",
+   "title": "AmeliFTP",
+   "type": "FTP",
+   "layer": "Level B",
+   "address": "ftp://13.41.79.11",
+   "summary": "Ameli's server.",
+   "main": true,
+   "warning": "Some files are suicide-themed props. Not needed.",
+   "dead": false
+  },
+  {
+   "id": "hub_useless",
+   "title": "Hub of Useless Info",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://z5k4igiZGElZ78Y26Nz0.ettdi",
+   "summary": "A board of notes.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "hub_useful",
+   "title": "Hub of useful info",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://41S9My83yb4ZdCkagI4O.ettdi",
+   "summary": "More notes, including how to reach Level A.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "a_ftp",
+   "title": "A",
+   "type": "FTP",
+   "layer": "Level B",
+   "address": "ftp://53.11.109.87",
+   "summary": "One file: the program that opens Level A.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "level_a_start",
+   "title": "Level A start page",
+   "type": "SITE",
+   "layer": "Level A",
+   "address": "https://n3kyggjv4z40a01jfl1g.ettdi/",
+   "summary": "Asks for a code, then sets out the price of passing.",
+   "main": true,
+   "warning": "Murder-for-hire story step with invented personal data.",
+   "dead": false
+  },
+  {
+   "id": "the_guide",
+   "title": "The Guide",
+   "type": "SITE",
+   "layer": "Level A",
+   "address": "https://AX2iX9Va62rZdrzLo109.ettdi",
+   "summary": "Three sections: Schumann, Information and Other.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "information",
+   "title": "Information",
+   "type": "SITE",
+   "layer": "Level A",
+   "address": "https://ppjyfxwxhugualp0hn89.ettdi/",
+   "summary": "Chat logs between Lxvs and Somnambula.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "somn_ftp",
+   "title": "Somnambula's server",
+   "type": "FTP",
+   "layer": "Level A",
+   "address": "ftp://255.255.255.255/",
+   "summary": "The last server, holding the final program.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "eee_rdx",
+   "title": "Level installers (.rdx)",
+   "type": "PROGRAM",
+   "layer": "Endings",
+   "address": "",
+   "summary": "The final program; your input in its terminal picks the ending.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  }
+ ],
+ "edges": [
+  {
+   "from": "first_site_txt",
+   "to": "first_site",
+   "via": "address in the file"
+  },
+  {
+   "from": "first_site",
+   "to": "hidden_wiki",
+   "via": "link at the bottom"
+  },
+  {
+   "from": "hidden_wiki",
+   "to": "lower",
+   "via": "strange links, second to last"
+  },
+  {
+   "from": "lower",
+   "to": "korean_page",
+   "via": "captcha string, Decryptor"
+  },
+  {
+   "from": "korean_page",
+   "to": "test_server",
+   "via": "third paragraph, link under the crane"
+  },
+  {
+   "from": "test_server",
+   "to": "brief_txt",
+   "via": "download"
+  },
+  {
+   "from": "brief_txt",
+   "to": "cactus",
+   "via": "first link"
+  },
+  {
+   "from": "brief_txt",
+   "to": "baqoogun_ftp",
+   "via": "second link, Rafflesia login"
+  },
+  {
+   "from": "baqoogun_ftp",
+   "to": "requests_57",
+   "via": "download"
+  },
+  {
+   "from": "requests_57",
+   "to": "deep_dive",
+   "via": "where-to-start link"
+  },
+  {
+   "from": "deep_dive",
+   "to": "links_txt",
+   "via": "fsearcher: /links.txt"
+  },
+  {
+   "from": "links_txt",
+   "to": "passes",
+   "via": "first link"
+  },
+  {
+   "from": "passes",
+   "to": "level_c_ftp",
+   "via": "link at the bottom"
+  },
+  {
+   "from": "level_c_ftp",
+   "to": "level_c_start",
+   "via": "c.rdx, password Hedera (First + Second)"
+  },
+  {
+   "from": "korean_page",
+   "to": "level_c_start",
+   "via": "First half of the Hedera key"
+  },
+  {
+   "from": "cactus",
+   "to": "level_c_start",
+   "via": "Second half of the Hedera key"
+  },
+  {
+   "from": "level_c_start",
+   "to": "read_me",
+   "via": "fsearcher: /Going_Deeper/read_me.txt"
+  },
+  {
+   "from": "read_me",
+   "to": "nescore_ftp",
+   "via": "address, Rafflesia login"
+  },
+  {
+   "from": "nescore_ftp",
+   "to": "f11111111",
+   "via": "working folder"
+  },
+  {
+   "from": "nescore_ftp",
+   "to": "netscr_txt",
+   "via": "NUMBERS_STATION_(for_netscr) folder"
+  },
+  {
+   "from": "nescore_ftp",
+   "to": "weblinks",
+   "via": "Collection folder"
+  },
+  {
+   "from": "f11111111",
+   "to": "ddddddddd",
+   "via": "first link (code D)"
+  },
+  {
+   "from": "f11111111",
+   "to": "flowerkow_site",
+   "via": "second link"
+  },
+  {
+   "from": "netscr_txt",
+   "to": "number_station",
+   "via": "link"
+  },
+  {
+   "from": "weblinks",
+   "to": "scan_me",
+   "via": "first link"
+  },
+  {
+   "from": "flowerkow_site",
+   "to": "flowerkow_ftp",
+   "via": "s_talk connect 194.32.183.5"
+  },
+  {
+   "from": "flowerkow_ftp",
+   "to": "money_txt",
+   "via": "download"
+  },
+  {
+   "from": "number_station",
+   "to": "c_ftp",
+   "via": "Scavenger from radio.rdx (code A)"
+  },
+  {
+   "from": "flowerkow_ftp",
+   "to": "c_ftp",
+   "via": "radio.rdx installs Scavenger"
+  },
+  {
+   "from": "c_ftp",
+   "to": "level_b_txt",
+   "via": "download"
+  },
+  {
+   "from": "level_b_txt",
+   "to": "level_b_site",
+   "via": "link (code E)"
+  },
+  {
+   "from": "level_b_site",
+   "to": "level_b_start",
+   "via": "level_b.rdx, password 65653822142389927743"
+  },
+  {
+   "from": "level_b_start",
+   "to": "temp_forum",
+   "via": "fsearcher: /dont_forget.txt"
+  },
+  {
+   "from": "temp_forum",
+   "to": "smnmbl_chat",
+   "via": "Somnambula's link"
+  },
+  {
+   "from": "smnmbl_chat",
+   "to": "hire_killer",
+   "via": "first link"
+  },
+  {
+   "from": "smnmbl_chat",
+   "to": "red_dot",
+   "via": "second link"
+  },
+  {
+   "from": "brief_txt",
+   "to": "red_dot",
+   "via": "third link (loads only in Level B)"
+  },
+  {
+   "from": "red_dot",
+   "to": "forty_links",
+   "via": "click the dot, link at the bottom"
+  },
+  {
+   "from": "forty_links",
+   "to": "castle_of_anger",
+   "via": "8th link"
+  },
+  {
+   "from": "castle_of_anger",
+   "to": "key_page",
+   "via": "solve the chain"
+  },
+  {
+   "from": "key_page",
+   "to": "ip_wall",
+   "via": "key 5gglg16y9s"
+  },
+  {
+   "from": "ip_wall",
+   "to": "void",
+   "via": "red IP"
+  },
+  {
+   "from": "void",
+   "to": "triangles",
+   "via": "right-hand option"
+  },
+  {
+   "from": "triangles",
+   "to": "dead_lands",
+   "via": "left-pointing triangle"
+  },
+  {
+   "from": "dead_lands",
+   "to": "wish_granter",
+   "via": "go-down link"
+  },
+  {
+   "from": "wish_granter",
+   "to": "dangerous_spot",
+   "via": "after the scan"
+  },
+  {
+   "from": "dangerous_spot",
+   "to": "brolls",
+   "via": "solve or skip"
+  },
+  {
+   "from": "brolls",
+   "to": "gomorrah",
+   "via": "video description"
+  },
+  {
+   "from": "gomorrah",
+   "to": "ameli_ftp",
+   "via": "login in /thread9/"
+  },
+  {
+   "from": "ameli_ftp",
+   "to": "hub_useless",
+   "via": "Hub_of_Useless_Info.txt"
+  },
+  {
+   "from": "hub_useless",
+   "to": "hub_useful",
+   "via": "note"
+  },
+  {
+   "from": "hub_useful",
+   "to": "a_ftp",
+   "via": "note on reaching Level A"
+  },
+  {
+   "from": "a_ftp",
+   "to": "level_a_start",
+   "via": "searcher.rdx"
+  },
+  {
+   "from": "level_a_start",
+   "to": "hire_killer",
+   "via": "data to copy into the form"
+  },
+  {
+   "from": "money_txt",
+   "to": "hire_killer",
+   "via": "wallet dooodik2 / 48324785"
+  },
+  {
+   "from": "hire_killer",
+   "to": "the_guide",
+   "via": "paying the contract"
+  },
+  {
+   "from": "the_guide",
+   "to": "information",
+   "via": "middle section"
+  },
+  {
+   "from": "information",
+   "to": "somn_ftp",
+   "via": "server and username"
+  },
+  {
+   "from": "first_site",
+   "to": "somn_ftp",
+   "via": "password hardpass123 (red, top-left)"
+  },
+  {
+   "from": "somn_ftp",
+   "to": "eee_rdx",
+   "via": "Program folder"
+  }
+ ]
+}

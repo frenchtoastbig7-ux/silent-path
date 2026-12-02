@@ -1,0 +1,1735 @@
+{
+ "nodes": [
+  {
+   "id": "first_site",
+   "title": "Welcome to the DeepWeb",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://D5dI8Wntstlkginfo48D.ettdi",
+   "summary": "The first site; you come back to it at the very end.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "hidden_wiki",
+   "title": "The Hidden Wiki",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://nwfq4ncc5kv6jexyzer2.ettdi/",
+   "summary": "A directory of deep-web sites, mostly optional.",
+   "main": true,
+   "warning": "Lists sites the game presents as drug, gun and child-abuse markets. Only Lower is needed.",
+   "dead": false
+  },
+  {
+   "id": "lower",
+   "title": "Lower",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://wBZUPeS7C2k8qta5HEny.ettdi",
+   "summary": "A captcha page that hands back a coded string.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "korean_page",
+   "title": "The Korean page",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://RXpe8742xYWCwKjm9suG.ettdi",
+   "summary": "Three Korean paragraphs; two of them lead on.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "cactus",
+   "title": "The cactus",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://Gu93m6SD2Db1zxc1X6Dc.ettdi",
+   "summary": "A cactus picture with the second key half.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "baqoogun_ftp",
+   "title": "BaqooGunFTP",
+   "type": "FTP",
+   "layer": "Level D",
+   "address": "ftp://120.24.1.175",
+   "summary": "A locked server; Rafflesia gives the login.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "deep_dive",
+   "title": "A Deep Dive",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://TZzgBtMH9G4XDPCKhfes.ettdi",
+   "summary": "A spiral staircase with a hidden file.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "level_c_ftp",
+   "title": "level_c server",
+   "type": "FTP",
+   "layer": "Level D",
+   "address": "ftp://101.74.178.103",
+   "summary": "One file: the program that opens Level C.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "nescore_ftp",
+   "title": "Untitled FTP",
+   "type": "FTP",
+   "layer": "Level C",
+   "address": "ftp://39.191.88.255",
+   "summary": "NeScore's locked server, the hub of Level C.",
+   "main": true,
+   "warning": "One file is a disturbing poem and one image is labelled a deadly file; not needed.",
+   "dead": false
+  },
+  {
+   "id": "number_station",
+   "title": "Number Station",
+   "type": "SITE",
+   "layer": "Level C",
+   "address": "https://n9uU9B6D5bBZx948kIau.ettdi",
+   "summary": "A broken-looking page that plays a coded transmission.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "flowerkow_site",
+   "title": "flowerkow",
+   "type": "SITE",
+   "layer": "Level C",
+   "address": "https://0LNl81dr581XvyAUmVy1.ettdi",
+   "summary": "A closed thread with a chat address.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "flowerkow_ftp",
+   "title": "Flowerkow FTP",
+   "type": "FTP",
+   "layer": "Level C",
+   "address": "ftp://199.14.11.102",
+   "summary": "The deadly-files server: code C, the radio decoder and a wallet.",
+   "main": true,
+   "warning": "Several files point to sites the game presents as suicide and child-abuse material. Not needed.",
+   "dead": false
+  },
+  {
+   "id": "money_txt",
+   "title": "money.txt",
+   "type": "FILE",
+   "layer": "Level C",
+   "address": "",
+   "summary": "Webcoin wallet logins for the end of the game.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "c_ftp",
+   "title": "//C",
+   "type": "FTP",
+   "layer": "Level C",
+   "address": "ftp://156.201.74.231",
+   "summary": "The server from the number station.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "level_b_site",
+   "title": "level_b",
+   "type": "SITE",
+   "layer": "Level C",
+   "address": "https://ajD2Lv40d9VBac771EyH.ettdi",
+   "summary": "Download page for level_b.rdx.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "temp_forum",
+   "title": "Temp Forum 17",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://CZkE9Yk7bT8u67ag5iT8.ettdi",
+   "summary": "An archived forum.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "smnmbl_chat",
+   "title": "SMNMBL_CHAT",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://SBMN38szcVbH87pl5r15.ettdi",
+   "summary": "A group chat that went quiet a month ago.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "hire_killer",
+   "title": "Hire a killer",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://j5Izat82V1AKra6B4z1N.ettdi",
+   "summary": "A murder-for-hire form, used once in Level A.",
+   "main": true,
+   "warning": "A site the game presents as a murder-for-hire service.",
+   "dead": false
+  },
+  {
+   "id": "red_dot",
+   "title": "Red Dot",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://UWByk3Di5MKfBcRilgvM.ettdi",
+   "summary": "A red dot on an empty page.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "forty_links",
+   "title": "Forty links",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://xwcaipif3n2tmrpbt5qj.ettdi/",
+   "summary": "Forty addresses, one alive.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "castle_of_anger",
+   "title": "Castle of Anger",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://q3nc06aq5crncs3hfnzj.ettdi/",
+   "summary": "A chain of action puzzles across several addresses.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "key_page",
+   "title": "The key page",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://d8g73qoqyal03iwklhdg.ettdi/",
+   "summary": "Asks for a key hidden on itself.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "ip_wall",
+   "title": "Nonexistent IPs",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://ipl1strhho90fsot9m50.ettdi/",
+   "summary": "A wall of IP addresses, one in red.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "void",
+   "title": "VOID",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://voidisow9ikdq6cwsvtl.ettdi/",
+   "summary": "A page with two options in an invented script.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "triangles",
+   "title": "Three triangles",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://a9zuwybrkshnrhabjvnz.ettdi/",
+   "summary": "Three triangles with links at their corners.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "dead_lands",
+   "title": "Dead Lands",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://g01ng3deep3ri21itvxxa.ettdi/",
+   "summary": "A welcome to the Dead Lands with a link going down.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "wish_granter",
+   "title": "Executor of Desires",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "perfp://tuyYRADn82Bk0t8v5G37.ettdi",
+   "summary": "A site that scans you and points to a dangerous place.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "dangerous_spot",
+   "title": "Really Dangerous Spot",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://5e0dag7r5usvk22zmb8c.ettdi",
+   "summary": "A three-minute puzzle you can solve or skip.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "brolls",
+   "title": "B-rolls",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://l3velBtub3o9N3Ssh04o.ettdi",
+   "summary": "A shock video site.",
+   "main": true,
+   "warning": "Video titles describe violence; nothing to watch.",
+   "dead": false
+  },
+  {
+   "id": "gomorrah",
+   "title": "GOMORRAH",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://OurP0rn32AB0Y57Pvl8r.ettdi",
+   "summary": "An adult forum where an FTP login was posted.",
+   "main": true,
+   "warning": "A porn forum whose thread names reference children. Only the login matters.",
+   "dead": false
+  },
+  {
+   "id": "ameli_ftp",
+   "title": "AmeliFTP",
+   "type": "FTP",
+   "layer": "Level B",
+   "address": "ftp://13.41.79.11",
+   "summary": "Ameli's server.",
+   "main": true,
+   "warning": "Some files are suicide-themed props. Not needed.",
+   "dead": false
+  },
+  {
+   "id": "hub_useless",
+   "title": "Hub of Useless Info",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://z5k4igiZGElZ78Y26Nz0.ettdi",
+   "summary": "A board of notes.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "hub_useful",
+   "title": "Hub of useful info",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://41S9My83yb4ZdCkagI4O.ettdi",
+   "summary": "More notes, including how to reach Level A.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "a_ftp",
+   "title": "A",
+   "type": "FTP",
+   "layer": "Level B",
+   "address": "ftp://53.11.109.87",
+   "summary": "One file: the program that opens Level A.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "level_a_start",
+   "title": "Level A start page",
+   "type": "SITE",
+   "layer": "Level A",
+   "address": "https://n3kyggjv4z40a01jfl1g.ettdi/",
+   "summary": "Asks for a code, then sets out the price of passing.",
+   "main": true,
+   "warning": "Murder-for-hire story step with invented personal data.",
+   "dead": false
+  },
+  {
+   "id": "the_guide",
+   "title": "The Guide",
+   "type": "SITE",
+   "layer": "Level A",
+   "address": "https://AX2iX9Va62rZdrzLo109.ettdi",
+   "summary": "Three sections: Schumann, Information and Other.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "information",
+   "title": "Information",
+   "type": "SITE",
+   "layer": "Level A",
+   "address": "https://ppjyfxwxhugualp0hn89.ettdi/",
+   "summary": "Chat logs between Lxvs and Somnambula.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "somn_ftp",
+   "title": "Somnambula's server",
+   "type": "FTP",
+   "layer": "Level A",
+   "address": "ftp://255.255.255.255/",
+   "summary": "The last server, holding the final program.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "lower_picture",
+   "title": "Lower's hidden picture",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://98eoch1sjnt185ilrj7b.ettdi",
+   "summary": "Clicking the symbol on Lower opens an unsettling picture and nothing more.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "unkn0wn",
+   "title": "unkn0wn",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://8axe4vgx7mjky2pp1i67.ettdi",
+   "summary": "An anonymous chat roulette on the Hidden Wiki.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "richweb",
+   "title": "RichWeb",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://R1CHweB5rik635YZz6b3.ettdi",
+   "summary": "A social network for the rich with a paid sign-up.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "gold_sky",
+   "title": "Gold Sky",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://GOLDSKY4kV5uK25TdSssE.ettdi",
+   "summary": "A drug shop listed on the Hidden Wiki and mentioned in requests_57.txt.",
+   "main": false,
+   "warning": "A drug market used as a prop.",
+   "dead": false
+  },
+  {
+   "id": "hidden_market",
+   "title": "Hidden Market",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://b3v1SvZcYkF24Aa3X00n.ettdi",
+   "summary": "A gun shop that is permanently under maintenance.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "adult_site",
+   "title": "Adult site",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://U98bRr4u42IoukEY0L3c.ettdi",
+   "summary": "A porn listing that shuts its own tab.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "abuse_listing",
+   "title": "Abuse-material listing (prop)",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://9kVcmcOZs5UeH650jP28.ettdi",
+   "summary": "A page the game presents as child-abuse material; there is nothing to do here.",
+   "main": false,
+   "warning": "The game presents this page as child-abuse material. Nothing is shown and nothing is needed here.",
+   "dead": false
+  },
+  {
+   "id": "spinning_circles",
+   "title": "Spinning Circles",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://DsKnFz8YjF3bctvzrycw.ettdi",
+   "summary": "An art page where circles chase the mouse.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "blank_106",
+   "title": "Blank page (106A3...)",
+   "type": "SITE",
+   "layer": "",
+   "address": "https://106A3aGF2e8n7pVujdVE.ettdi",
+   "summary": "An empty page that keeps showing up in three different levels.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "unreachable",
+   "title": "Unreachable links",
+   "type": "SITE",
+   "layer": "",
+   "address": "",
+   "summary": "Addresses that only answer with Site cannot be reached.",
+   "main": false,
+   "warning": "",
+   "dead": true
+  },
+  {
+   "id": "opened_eyes",
+   "title": "Society of Opened Eyes",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://smzssE16xJrbu9Lj1Qfj.ettdi",
+   "summary": "A cult site with a password box; the password is worth an achievement.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "closed_eyes",
+   "title": "Society of Closed Eyes",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://1T69oXYsABPbgHD472Ok.ettdi",
+   "summary": "The rival cult's archive, which holds the clue to the Opened Eyes password.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "darkface",
+   "title": "darkface",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://dd4rkLK0r7ne44nmo13X.ettdi",
+   "summary": "A site that wants a phone number entered one click at a time.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "ettdi_home",
+   "title": "ettdi.ettdi",
+   "type": "SITE",
+   "layer": "Level D",
+   "address": "https://ettdi.ettdi",
+   "summary": "The browser's own home site hides the start of the Self-reflection hunt.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "she_ftp",
+   "title": "she.txt server",
+   "type": "FTP",
+   "layer": "Level D",
+   "address": "ftp://145.201.34.12",
+   "summary": "Fifteen files that make up the Self-reflection achievement.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "dev_ettdi",
+   "title": "EETDI Developer",
+   "type": "SITE",
+   "layer": "Level C",
+   "address": "https://dev.ettdi.ettdi",
+   "summary": "A how-to page on setting up your own ETTDI site.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "butterfly",
+   "title": "Butterfly site",
+   "type": "SITE",
+   "layer": "Level C",
+   "address": "https://Ikt1ezI9bZ16EN40eEl4.ettdi",
+   "summary": "A Japanese-language page with one line about burning butterflies.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "screw_you",
+   "title": "SCREW YOU",
+   "type": "SITE",
+   "layer": "Level C",
+   "address": "https://hd5VpXM2y926mh4GoM5L.ettdi",
+   "summary": "A defaced site that used to be called deeply.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "gloom",
+   "title": "Gloom",
+   "type": "SITE",
+   "layer": "Level C",
+   "address": "https://GfXPMUjZ4k8DzsV5cAtK.ettdi",
+   "summary": "A short dark poem.",
+   "main": false,
+   "warning": "The poem and the file that links it talk about wanting to die.",
+   "dead": false
+  },
+  {
+   "id": "test_ftp",
+   "title": "Test FTP",
+   "type": "FTP",
+   "layer": "Level C",
+   "address": "ftp://39.1.156.100",
+   "summary": "An empty test server.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "ameli_side",
+   "title": "AmeliFTP side files",
+   "type": "FILE",
+   "layer": "Level B",
+   "address": "ftp://13.41.79.11",
+   "summary": "Ameli's server is on the story path, but most of its files are optional extras.",
+   "main": false,
+   "warning": "One folder and one file deal with suicide and a list of names; nothing in them is needed.",
+   "dead": false
+  },
+  {
+   "id": "untitled_side",
+   "title": "Untitled FTP side files",
+   "type": "FILE",
+   "layer": "Level C",
+   "address": "ftp://39.191.88.255",
+   "summary": "Most of the Untitled server is mood pieces, some of them disturbing.",
+   "main": false,
+   "warning": "Bills_joy_room.txt is written as a killer's poem about children. Skip it.",
+   "dead": false
+  },
+  {
+   "id": "better_yet",
+   "title": "Or, better, yet?",
+   "type": "SITE",
+   "layer": "Level C",
+   "address": "https://XubKbcrG6Iyphe0yfCPx.ettdi",
+   "summary": "A site the game presents as encouraging suicide.",
+   "main": false,
+   "warning": "Suicide is the subject of this page. If that is on your mind for real, please talk to someone you trust or a local helpline.",
+   "dead": false
+  },
+  {
+   "id": "flowerkow_side",
+   "title": "Flowerkow FTP side files",
+   "type": "FILE",
+   "layer": "Level C",
+   "address": "ftp://199.14.11.102",
+   "summary": "Flowerkow's server has one file you must keep for Level A and a lot of background.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "tulpae_ftp",
+   "title": "~tulpae~",
+   "type": "FTP",
+   "layer": "Level C",
+   "address": "ftp://40.182.81.92",
+   "summary": "A small server about an imaginary girlfriend.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "backups718",
+   "title": "backups718",
+   "type": "FTP",
+   "layer": "Level B",
+   "address": "ftp://32.125.61.23",
+   "summary": "Two chat logs that point to a site Oblivion444 tried to hide.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "smiley_site",
+   "title": ":)",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://SoZLBdubDpHsljP6sdXC.ettdi",
+   "summary": "A wall of text smileys that is really an editable box.",
+   "main": false,
+   "warning": "Erasing the smileys shows short stories about deaths.",
+   "dead": false
+  },
+  {
+   "id": "know_each_other",
+   "title": "Do we know each other?",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://3bbwbMSIcwfNDwc6Xz0h.ettdi",
+   "summary": "One question, one chance.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "nightcat_site",
+   "title": "NightCat Studios",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://nightcatstudios/",
+   "summary": "The developers' own page, tucked into a corner of the SMNMBL chat.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "nightcat_ftp",
+   "title": "NightCat FTP",
+   "type": "FTP",
+   "layer": "Level B",
+   "address": "ftp://108.36.90.17",
+   "summary": "The developers' chat logs; reaching it unlocks Insider.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "silent_house",
+   "title": "Silent House",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://s1lentH0use9y52nzIFn.ettdi",
+   "summary": "The fabled Silent House turns out to be a joke.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "true_quotes",
+   "title": "True Quotes Generator",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://upwwajbawnnujehj13dt.ettdi",
+   "summary": "A one-button quote site you can wear out.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "watching_you",
+   "title": "They're watching you",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://mrWikYyD5vBeT0aYWfT6.ettdi",
+   "summary": "An eye that shows once and then whites out.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "chan100",
+   "title": "100chan",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://olcpJFVBL4Y6YBiwZft1.ettdi",
+   "summary": "An imageboard that never lets you in.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "dialogues_gen",
+   "title": "Dialogues Generator",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://3mTo1TU9WNBjHO28UNg4.ettdi",
+   "summary": "Nonsense chats from a generator.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "survey",
+   "title": "Survey",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://pc9G0eV2wz08BJ2zNSpz.ettdi",
+   "summary": "A joke survey.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "fuckurself_ftp",
+   "title": "f***urself's FTP",
+   "type": "FTP",
+   "layer": "Level B",
+   "address": "ftp://125.78.11.8",
+   "summary": "A locked server that starts the Every dog... hunt.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "confession",
+   "title": "f***urself's confession",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "",
+   "summary": "A confession page with a combination box; the part you need is hidden behind it.",
+   "main": false,
+   "warning": "The confession describes violent crimes against children. Read nothing you don't need.",
+   "dead": false
+  },
+  {
+   "id": "locked_ftps",
+   "title": "Other locked FTPs",
+   "type": "FTP",
+   "layer": "Level B",
+   "address": "",
+   "summary": "Two more locked servers from Ameli's notes with no known way in.",
+   "main": false,
+   "warning": "",
+   "dead": true
+  },
+  {
+   "id": "people_killer",
+   "title": "Random People Killer_2000",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://1zvh4csbe8p246iv1eoy.ettdi",
+   "summary": "A one-button page tied to the You're monster achievement.",
+   "main": false,
+   "warning": "The page presents a random killing, of a child, as its joke.",
+   "dead": false
+  },
+  {
+   "id": "aaaa",
+   "title": "AAAA",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://scr6jytule1xt5im324r.ettdi",
+   "summary": "A page of nothing but the letter A.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "armageddon",
+   "title": "Countdown to armageddon",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "https://4s531lkA1AilAeR8cC7P.ettdi",
+   "summary": "A doomsday countdown.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "void_junk",
+   "title": "Other VOID links",
+   "type": "SITE",
+   "layer": "Level B",
+   "address": "",
+   "summary": "The rest of the triangle links are jokes and dead ends.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "schumann",
+   "title": "Schumann Resonances",
+   "type": "SITE",
+   "layer": "Level A",
+   "address": "https://0v3cfdrddpn5go667o9n.ettdi",
+   "summary": "An appeal about Schumann resonances, and probably the duck.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "yakuza_site",
+   "title": "yakuza.",
+   "type": "SITE",
+   "layer": "Level A",
+   "address": "https://q60cVQnxnmVI1xXTPnNq.ettdi",
+   "summary": "A last message from yakuza.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_robot",
+   "title": "I'm not a robot code",
+   "type": "PUZZLE",
+   "layer": "Level D",
+   "address": "",
+   "summary": "The captcha page under Strange Links on the Hidden Wiki hands you a code instead of an address.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_hedera",
+   "title": "Two-part key (Hedera)",
+   "type": "PUZZLE",
+   "layer": "Level D",
+   "address": "",
+   "summary": "Two long numbers found on two different pages unlock the Level C installer together.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_eyes",
+   "title": "Society of Opened Eyes password",
+   "type": "PUZZLE",
+   "layer": "Level D",
+   "address": "",
+   "summary": "The Opened Eyes site asks for a password that no file gives you.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_she",
+   "title": "Self-reflection files (she.txt)",
+   "type": "PUZZLE",
+   "layer": "Level C",
+   "address": "",
+   "summary": "The browser's own home site hides a file that points to a server of fifteen files.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_stalk",
+   "title": "s_talk: getting Flowerkow's server",
+   "type": "PUZZLE",
+   "layer": "Level C",
+   "address": "",
+   "summary": "A forum thread posts a chat address that is neither a website nor an FTP server.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_radio",
+   "title": "Numbers station (Scavenger)",
+   "type": "PUZZLE",
+   "layer": "Level C",
+   "address": "",
+   "summary": "The Number Station page plays a broken-sounding broadcast that hides piece A and a server.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_abcde",
+   "title": "Five-piece code (A to E)",
+   "type": "PUZZLE",
+   "layer": "Level C",
+   "address": "",
+   "summary": "level_b.rdx wants a 20-digit password assembled from five labelled pieces.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_b1",
+   "title": "Level B chain 1: the page of 40 links",
+   "type": "PUZZLE",
+   "layer": "Level B",
+   "address": "",
+   "summary": "A blank page lists forty addresses and almost all of them are dead.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_b2",
+   "title": "Level B chain 2: press me",
+   "type": "PUZZLE",
+   "layer": "Level B",
+   "address": "",
+   "summary": "A voice keeps asking you to press it.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_b3",
+   "title": "Level B chain 3: give up and go away",
+   "type": "PUZZLE",
+   "layer": "Level B",
+   "address": "",
+   "summary": "A scrambled string turns into advice you have to take literally.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_b4",
+   "title": "Level B chain 4: black dots",
+   "type": "PUZZLE",
+   "layer": "Level B",
+   "address": "",
+   "summary": "A screen full of black dots.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_b5",
+   "title": "Level B chain 5: yin-yang",
+   "type": "PUZZLE",
+   "layer": "Level B",
+   "address": "",
+   "summary": "A spinning yin-yang and nothing else.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_b6",
+   "title": "Level B chain 6: the locks",
+   "type": "PUZZLE",
+   "layer": "Level B",
+   "address": "",
+   "summary": "Five padlocks, some open, some shut; clicking one flips its neighbours too.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_b7",
+   "title": "Level B chain 7: tab rules",
+   "type": "PUZZLE",
+   "layer": "Level B",
+   "address": "",
+   "summary": "Two pages in a row give you a rule each instead of a puzzle.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_b8",
+   "title": "Level B chain 8: the key",
+   "type": "PUZZLE",
+   "layer": "Level B",
+   "address": "",
+   "summary": "The last page of the chain asks for a key and says it is close by.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_void",
+   "title": "VOID: the choice and the triangles",
+   "type": "PUZZLE",
+   "layer": "Level B",
+   "address": "",
+   "summary": "After the IP list, a two-option question and a page of rotating triangles hide the way down plus two achievements.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_danger",
+   "title": "Really Dangerous Spot (3-minute timer)",
+   "type": "PUZZLE",
+   "layer": "Level B",
+   "address": "",
+   "summary": "A puzzle with a three-minute clock stands between the Executor of Desires and the video site.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_smileys",
+   "title": "Emoticon wall",
+   "type": "PUZZLE",
+   "layer": "Level B",
+   "address": "",
+   "summary": "A page of text smileys is really a text box with something under it.",
+   "main": false,
+   "warning": "Erasing the smileys shows short stories about deaths.",
+   "dead": false
+  },
+  {
+   "id": "pz_combo",
+   "title": "f***urself's combination",
+   "type": "PUZZLE",
+   "layer": "Level B",
+   "address": "",
+   "summary": "A confession page has a combination box that seems to accept nothing.",
+   "main": false,
+   "warning": "The confession describes violent crimes against children. Nothing on it is needed for the story.",
+   "dead": false
+  },
+  {
+   "id": "pz_captcha",
+   "title": "100chan captchas",
+   "type": "PUZZLE",
+   "layer": "Level B",
+   "address": "",
+   "summary": "The 100chan imageboard won't let you past its captchas.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_quotes",
+   "title": "Wear out the True Quotes Generator",
+   "type": "PUZZLE",
+   "layer": "Level B",
+   "address": "",
+   "summary": "A quote generator with a red button is how you earn Time Killer.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_code_a",
+   "title": "Level A confirmation code",
+   "type": "PUZZLE",
+   "layer": "Level A",
+   "address": "",
+   "summary": "Level A opens on a page asking for a code that was supposedly sent to you.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_hitman",
+   "title": "The hitman contract",
+   "type": "PUZZLE",
+   "layer": "Level A",
+   "address": "",
+   "summary": "Level A only lets you through if you pay for a contract on the user ahead of you.",
+   "main": false,
+   "warning": "Murder-for-hire is used as a story prop here; the data page shows an invented person's details.",
+   "dead": false
+  },
+  {
+   "id": "pz_final",
+   "title": "Final FTP login (Somnambula)",
+   "type": "PUZZLE",
+   "layer": "Level A",
+   "address": "",
+   "summary": "The last server wants a username and a password you have to piece together from chat logs.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_duck",
+   "title": "Find the duck",
+   "type": "PUZZLE",
+   "layer": "Level A",
+   "address": "",
+   "summary": "Quack Quack has no obvious duck to find.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "pz_mystery",
+   "title": "Great Mystery of the Universe",
+   "type": "PUZZLE",
+   "layer": "Level A",
+   "address": "",
+   "summary": "The last achievement hunt asks you to look behind The Guide once it is unlocked.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  }
+ ],
+ "edges": [
+  {
+   "from": "first_site",
+   "to": "hidden_wiki",
+   "via": "link at the bottom"
+  },
+  {
+   "from": "hidden_wiki",
+   "to": "lower",
+   "via": "Strange Links"
+  },
+  {
+   "from": "lower",
+   "to": "pz_robot",
+   "via": "captcha"
+  },
+  {
+   "from": "pz_robot",
+   "to": "korean_page",
+   "via": "Decryptor"
+  },
+  {
+   "from": "lower",
+   "to": "lower_picture",
+   "via": "click the symbol"
+  },
+  {
+   "from": "hidden_wiki",
+   "to": "unkn0wn",
+   "via": "Social Media"
+  },
+  {
+   "from": "hidden_wiki",
+   "to": "richweb",
+   "via": "Social Media"
+  },
+  {
+   "from": "hidden_wiki",
+   "to": "gold_sky",
+   "via": "Stores"
+  },
+  {
+   "from": "hidden_wiki",
+   "to": "hidden_market",
+   "via": "Stores"
+  },
+  {
+   "from": "hidden_wiki",
+   "to": "adult_site",
+   "via": "Porn"
+  },
+  {
+   "from": "hidden_wiki",
+   "to": "abuse_listing",
+   "via": "Porn"
+  },
+  {
+   "from": "hidden_wiki",
+   "to": "spinning_circles",
+   "via": "Art"
+  },
+  {
+   "from": "hidden_wiki",
+   "to": "blank_106",
+   "via": "Art"
+  },
+  {
+   "from": "hidden_wiki",
+   "to": "unreachable",
+   "via": "dead links"
+  },
+  {
+   "from": "korean_page",
+   "to": "pz_hedera",
+   "via": "First half"
+  },
+  {
+   "from": "cactus",
+   "to": "pz_hedera",
+   "via": "Second half"
+  },
+  {
+   "from": "pz_hedera",
+   "to": "level_c_ftp",
+   "via": "password Hedera for c.rdx"
+  },
+  {
+   "from": "baqoogun_ftp",
+   "to": "opened_eyes",
+   "via": "DBC_2018_07_02.txt"
+  },
+  {
+   "from": "baqoogun_ftp",
+   "to": "closed_eyes",
+   "via": "DBC_2018_01_01.txt"
+  },
+  {
+   "from": "closed_eyes",
+   "to": "pz_eyes",
+   "via": "clue"
+  },
+  {
+   "from": "opened_eyes",
+   "to": "pz_eyes",
+   "via": "password box"
+  },
+  {
+   "from": "baqoogun_ftp",
+   "to": "darkface",
+   "via": "requests_57.txt"
+  },
+  {
+   "from": "baqoogun_ftp",
+   "to": "gold_sky",
+   "via": "requests_57.txt"
+  },
+  {
+   "from": "baqoogun_ftp",
+   "to": "ettdi_home",
+   "via": "requests_57.txt"
+  },
+  {
+   "from": "deep_dive",
+   "to": "ettdi_home",
+   "via": "links.txt"
+  },
+  {
+   "from": "ettdi_home",
+   "to": "pz_she",
+   "via": "fsearcher /she.txt"
+  },
+  {
+   "from": "pz_she",
+   "to": "she_ftp",
+   "via": "Decryptor"
+  },
+  {
+   "from": "nescore_ftp",
+   "to": "untitled_side",
+   "via": "files"
+  },
+  {
+   "from": "nescore_ftp",
+   "to": "butterfly",
+   "via": "weblinks.txt"
+  },
+  {
+   "from": "nescore_ftp",
+   "to": "screw_you",
+   "via": "weblinks.txt"
+  },
+  {
+   "from": "nescore_ftp",
+   "to": "gloom",
+   "via": "Gloom.txt"
+  },
+  {
+   "from": "nescore_ftp",
+   "to": "test_ftp",
+   "via": "Empty_servr.txt"
+  },
+  {
+   "from": "flowerkow_site",
+   "to": "pz_stalk",
+   "via": "chat IP"
+  },
+  {
+   "from": "pz_stalk",
+   "to": "flowerkow_ftp",
+   "via": "s_talk connect 194.32.183.5"
+  },
+  {
+   "from": "flowerkow_ftp",
+   "to": "flowerkow_side",
+   "via": "files"
+  },
+  {
+   "from": "flowerkow_ftp",
+   "to": "better_yet",
+   "via": "I_want_to_kill_myself.txt"
+  },
+  {
+   "from": "flowerkow_ftp",
+   "to": "dev_ettdi",
+   "via": "REALLY_HOOPLA.txt"
+  },
+  {
+   "from": "flowerkow_ftp",
+   "to": "tulpae_ftp",
+   "via": "servers.txt"
+  },
+  {
+   "from": "flowerkow_ftp",
+   "to": "abuse_listing",
+   "via": "CP_BRUH.txt"
+  },
+  {
+   "from": "number_station",
+   "to": "pz_radio",
+   "via": "broadcast"
+  },
+  {
+   "from": "flowerkow_ftp",
+   "to": "pz_radio",
+   "via": "radio.rdx"
+  },
+  {
+   "from": "pz_radio",
+   "to": "c_ftp",
+   "via": "Scavenger"
+  },
+  {
+   "from": "pz_radio",
+   "to": "pz_abcde",
+   "via": "piece A"
+  },
+  {
+   "from": "c_ftp",
+   "to": "pz_abcde",
+   "via": "piece E"
+  },
+  {
+   "from": "pz_abcde",
+   "to": "level_b_site",
+   "via": "password for level_b.rdx"
+  },
+  {
+   "from": "temp_forum",
+   "to": "backups718",
+   "via": "first thread"
+  },
+  {
+   "from": "temp_forum",
+   "to": "blank_106",
+   "via": "censored link"
+  },
+  {
+   "from": "backups718",
+   "to": "smiley_site",
+   "via": "DBC_2018_12_03.txt"
+  },
+  {
+   "from": "smiley_site",
+   "to": "pz_smileys",
+   "via": "text box"
+  },
+  {
+   "from": "pz_smileys",
+   "to": "know_each_other",
+   "via": "erase everything"
+  },
+  {
+   "from": "smnmbl_chat",
+   "to": "nightcat_site",
+   "via": "corner link"
+  },
+  {
+   "from": "nightcat_site",
+   "to": "nightcat_ftp",
+   "via": "fsearcher /ftp.txt"
+  },
+  {
+   "from": "red_dot",
+   "to": "forty_links",
+   "via": "bottom of the white page"
+  },
+  {
+   "from": "forty_links",
+   "to": "pz_b1",
+   "via": "which link"
+  },
+  {
+   "from": "pz_b1",
+   "to": "castle_of_anger",
+   "via": "8th link"
+  },
+  {
+   "from": "castle_of_anger",
+   "to": "pz_b2",
+   "via": "audio"
+  },
+  {
+   "from": "pz_b2",
+   "to": "pz_b3",
+   "via": "scrambled string"
+  },
+  {
+   "from": "pz_b3",
+   "to": "pz_b4",
+   "via": "close the tab"
+  },
+  {
+   "from": "pz_b4",
+   "to": "pz_b5",
+   "via": "all dots gone"
+  },
+  {
+   "from": "pz_b5",
+   "to": "pz_b6",
+   "via": "wait"
+  },
+  {
+   "from": "pz_b6",
+   "to": "pz_b7",
+   "via": "locks open"
+  },
+  {
+   "from": "pz_b7",
+   "to": "key_page",
+   "via": "new tab, then refresh"
+  },
+  {
+   "from": "key_page",
+   "to": "pz_b8",
+   "via": "key prompt"
+  },
+  {
+   "from": "pz_b8",
+   "to": "ip_wall",
+   "via": "5gglg16y9s"
+  },
+  {
+   "from": "ip_wall",
+   "to": "void",
+   "via": "red IP"
+  },
+  {
+   "from": "void",
+   "to": "pz_void",
+   "via": "right-hand option"
+  },
+  {
+   "from": "pz_void",
+   "to": "triangles",
+   "via": "EIOU óva"
+  },
+  {
+   "from": "triangles",
+   "to": "dead_lands",
+   "via": "left-pointing triangle"
+  },
+  {
+   "from": "triangles",
+   "to": "people_killer",
+   "via": "left-pointing triangle"
+  },
+  {
+   "from": "triangles",
+   "to": "armageddon",
+   "via": "left-pointing triangle"
+  },
+  {
+   "from": "triangles",
+   "to": "aaaa",
+   "via": "up-pointing triangle"
+  },
+  {
+   "from": "triangles",
+   "to": "void_junk",
+   "via": "other triangles"
+  },
+  {
+   "from": "triangles",
+   "to": "blank_106",
+   "via": "big triangle"
+  },
+  {
+   "from": "dead_lands",
+   "to": "wish_granter",
+   "via": "go down"
+  },
+  {
+   "from": "wish_granter",
+   "to": "dangerous_spot",
+   "via": "after the scan"
+  },
+  {
+   "from": "dangerous_spot",
+   "to": "pz_danger",
+   "via": "timer"
+  },
+  {
+   "from": "pz_danger",
+   "to": "brolls",
+   "via": "solve or skip"
+  },
+  {
+   "from": "ameli_ftp",
+   "to": "ameli_side",
+   "via": "optional files"
+  },
+  {
+   "from": "ameli_side",
+   "to": "silent_house",
+   "via": "DBC_2018_03_16.txt"
+  },
+  {
+   "from": "ameli_side",
+   "to": "true_quotes",
+   "via": "sfdjadf.txt, reversed"
+  },
+  {
+   "from": "true_quotes",
+   "to": "pz_quotes",
+   "via": "red button"
+  },
+  {
+   "from": "ameli_side",
+   "to": "watching_you",
+   "via": "dipveb.txt"
+  },
+  {
+   "from": "ameli_side",
+   "to": "chan100",
+   "via": "linkz.txt"
+  },
+  {
+   "from": "chan100",
+   "to": "pz_captcha",
+   "via": "captchas"
+  },
+  {
+   "from": "ameli_side",
+   "to": "dialogues_gen",
+   "via": "linkz.txt"
+  },
+  {
+   "from": "ameli_side",
+   "to": "survey",
+   "via": "linkz.txt"
+  },
+  {
+   "from": "ameli_side",
+   "to": "fuckurself_ftp",
+   "via": "DBC_2018_04_11.txt"
+  },
+  {
+   "from": "ameli_side",
+   "to": "locked_ftps",
+   "via": "DBC_2018_04_11.txt"
+  },
+  {
+   "from": "fuckurself_ftp",
+   "to": "confession",
+   "via": "DBC_2018_11_22.txt"
+  },
+  {
+   "from": "confession",
+   "to": "pz_combo",
+   "via": "combination box"
+  },
+  {
+   "from": "ameli_side",
+   "to": "unreachable",
+   "via": "forum.txt"
+  },
+  {
+   "from": "hub_useful",
+   "to": "armageddon",
+   "via": "four horsemen"
+  },
+  {
+   "from": "hub_useful",
+   "to": "unreachable",
+   "via": "once valid links"
+  },
+  {
+   "from": "level_a_start",
+   "to": "pz_code_a",
+   "via": "code prompt"
+  },
+  {
+   "from": "pz_code_a",
+   "to": "pz_hitman",
+   "via": "data page"
+  },
+  {
+   "from": "hire_killer",
+   "to": "pz_hitman",
+   "via": "contract form"
+  },
+  {
+   "from": "money_txt",
+   "to": "pz_hitman",
+   "via": "wallet logins"
+  },
+  {
+   "from": "flowerkow_ftp",
+   "to": "money_txt",
+   "via": "money.txt"
+  },
+  {
+   "from": "pz_hitman",
+   "to": "the_guide",
+   "via": "payment accepted"
+  },
+  {
+   "from": "the_guide",
+   "to": "schumann",
+   "via": "first section"
+  },
+  {
+   "from": "schumann",
+   "to": "pz_duck",
+   "via": "close the tab"
+  },
+  {
+   "from": "the_guide",
+   "to": "pz_mystery",
+   "via": "fsearcher /yakuza/please.txt"
+  },
+  {
+   "from": "pz_mystery",
+   "to": "yakuza_site",
+   "via": "please.txt"
+  },
+  {
+   "from": "information",
+   "to": "pz_final",
+   "via": "chat clues"
+  },
+  {
+   "from": "first_site",
+   "to": "pz_final",
+   "via": "red text top-left"
+  },
+  {
+   "from": "pz_final",
+   "to": "somn_ftp",
+   "via": "Somnambula / hardpass123"
+  }
+ ]
+}

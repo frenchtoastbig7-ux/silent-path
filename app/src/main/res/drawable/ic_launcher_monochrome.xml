@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A small house drawn as a terminal outline, one window lit, at the end of a chain of network nodes, inside the
+     66dp adaptive-icon safe zone. Original artwork; no game assets. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Links between nodes. -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:pathData="M30,78L44,68M44,68L58,74M58,74L54,62" />
+    <!-- Nodes, dim to bright as the path goes deeper. -->
+    <path android:fillColor="#FFFFFF" android:pathData="M30,74.5a3.5,3.5 0,1 1,0 7a3.5,3.5 0,1 1,0 -7z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M44,64.5a3.5,3.5 0,1 1,0 7a3.5,3.5 0,1 1,0 -7z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M58,70.5a3.5,3.5 0,1 1,0 7a3.5,3.5 0,1 1,0 -7z" />
+    <!-- The house outline. -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2.5" android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M40,46L54,33L68,46L68,62L40,62z" />
+    <!-- Door. -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:fillColor="#00000000" android:pathData="M51,62L51,54L57,54L57,62" />
+    <!-- The one lit window, amber. -->
+    <path android:fillColor="#FFFFFF" android:pathData="M59,47h5v5h-5z" />
+    <!-- A dark window. -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="1.5" android:fillColor="#00000000" android:pathData="M44,47h5v5h-5z" />
+</vector>

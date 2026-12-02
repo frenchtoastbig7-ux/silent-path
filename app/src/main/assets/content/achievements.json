@@ -1,0 +1,95 @@
+[
+ {
+  "name": "Spiral Staircase",
+  "requirement": "Complete Level D: enter Hedera into c.rdx.",
+  "proves": {
+   "mission": "c.rdx: into Level C"
+  }
+ },
+ {
+  "name": "Point of No Return",
+  "requirement": "Complete Level C: enter the five-piece code into level_b.rdx.",
+  "proves": {
+   "mission": "Five codes: into Level B"
+  }
+ },
+ {
+  "name": "To infinity and beyond!",
+  "requirement": "Complete Level B: run searcher.rdx from ftp://53.11.109.87.",
+  "proves": {
+   "mission": "searcher.rdx: into Level A"
+  }
+ },
+ {
+  "name": "All passions die",
+  "requirement": "Hidden. Shut the PC down from the start menu before the angels ask for your choice."
+ },
+ {
+  "name": "Commitment",
+  "requirement": "Hidden. Type anything except the Emptiness word at the angels' prompt. Steam spells it Сommitment."
+ },
+ {
+  "name": "The End",
+  "requirement": "Hidden. True ending: hold the eleven checklist achievements in the same save, then answer the angels. Details disputed."
+ },
+ {
+  "name": "Emptiness",
+  "requirement": "Hidden. Type the special word at the angels' prompt: Death per one guide, end per another."
+ },
+ {
+  "name": "Nice to meet you",
+  "requirement": "Watch the credits to the end after finishing the game."
+ },
+ {
+  "name": "Time Killer",
+  "requirement": "Click the True Quotes Generator's red button until it gives up (address reversed in sfdjadf.txt)."
+ },
+ {
+  "name": "Insider",
+  "requirement": "Reach the NightCat FTP via the corner link in the SMNMBL chat and nightcatstudios/ftp.txt."
+ },
+ {
+  "name": "Quack Quack",
+  "requirement": "Close the Schumann Resonances tab on The Guide (one source)."
+ },
+ {
+  "name": "Shhh...",
+  "requirement": "Open the Silent House link in DBC_2018_03_16.txt on Ameli's server."
+ },
+ {
+  "name": "You're monster",
+  "requirement": "Hidden. Press the button on Random People Killer_2000 (VOID, left-pointing triangle)."
+ },
+ {
+  "name": "Speedrunner",
+  "requirement": "Reach ftp://101.74.178.103 within about 60 seconds of a new game (/disconnect skips the tutorial)."
+ },
+ {
+  "name": "AAAAAAAAA",
+  "requirement": "Hidden. Open the AAAA page on the up-pointing VOID triangle. Steam writes the name in Cyrillic А letters."
+ },
+ {
+  "name": "IRL > Internet",
+  "requirement": "Hidden. Erase the :) emoticon wall and answer Yes on Do we know each other?"
+ },
+ {
+  "name": "Killer of Gods",
+  "requirement": "Hidden. Enter the Society of Opened Eyes password (eternity or infinity; English word unconfirmed)."
+ },
+ {
+  "name": "Self-reflection",
+  "requirement": "Hidden. Download and open all 15 files on the she.txt server (145.201.34.12)."
+ },
+ {
+  "name": "Every dog...",
+  "requirement": "Hidden. Open the second part of f***urself's confession via /q.txt."
+ },
+ {
+  "name": "Great Mystery of the Universe",
+  "requirement": "Hidden. Open the yakuza. page from /yakuza/please.txt on The Guide."
+ },
+ {
+  "name": "Oh god, captcha!",
+  "requirement": "Click through every captcha on 100chan."
+ }
+]

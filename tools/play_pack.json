@@ -1,0 +1,60 @@
+{
+  "drop": [
+    "Abuse-material listing (prop)",
+    "Or, better, yet?"
+  ],
+  "replace": [
+    [
+      "suicide and child-abuse (props|material)",
+      "suicide-themed and other disturbing \\1"
+    ],
+    [
+      "suicide-related and child-abuse (props|material)",
+      "suicide-related and other disturbing \\1"
+    ],
+    [
+      "drug, gun and child-abuse markets",
+      "drug and gun markets, among other disturbing sites"
+    ],
+    [
+      "\\b(a|A) porn forum whose thread names reference children",
+      "\\1n adult forum with disturbing thread names"
+    ],
+    [
+      "is written as a killer's poem about children",
+      "is a disturbing poem"
+    ],
+    [
+      "describes violent crimes against children",
+      "describes violent crimes"
+    ],
+    [
+      "a random killing, of a child, as its joke",
+      "a random killing as its joke"
+    ],
+    [
+      ", the abuse-material listing\\.",
+      "."
+    ],
+    [
+      ", child-abuse references,",
+      ","
+    ],
+    [
+      "references to child-abuse material \\(",
+      "other disturbing material ("
+    ],
+    [
+      ",? ?Or, better, yet\\?",
+      ""
+    ]
+  ],
+  "forbid": [
+    "child",
+    "abuse",
+    "underage",
+    "pedo",
+    "\\bCSAM\\b",
+    "Or, better, yet"
+  ]
+}

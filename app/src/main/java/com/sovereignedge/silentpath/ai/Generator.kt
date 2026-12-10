@@ -21,7 +21,8 @@ import kotlinx.coroutines.withContext
 /** What a running job is doing, for the progress line under a list or page. */
 data class Progress(val status: String, val partial: String = "")
 
-data class ChatMessage(val isUser: Boolean, val text: String, val notice: Boolean = false)
+/** [id] ties an answer to the request that is writing it; 0 for everything else. */
+data class ChatMessage(val isUser: Boolean, val text: String, val notice: Boolean = false, val id: Long = 0)
 
 /**
  * Runs the Claude jobs on the application scope, so a list or a walkthrough keeps being written while the player
@@ -40,6 +41,7 @@ class Generator(
     /** The outcome of the last finished job, shown once as a snackbar. */
     val message = MutableStateFlow<String?>(null)
 
+    private var nextAnswerId = 1L
     private val _chat = MutableStateFlow<List<ChatMessage>>(emptyList())
     val chat: StateFlow<List<ChatMessage>> = _chat
 
@@ -56,7 +58,7 @@ class Generator(
         run(listKey(kind, scope, category), "Asking Claude…") { report ->
             val existing = withContext(Dispatchers.IO) { repo.entriesNow(kind) }
                 .filter { (scope == null || it.region == scope) && (category == null || it.category == category) }.map { it.title }
-            val reply = ask(Prompts.list(kind, scope, category, existing), report, keepPartial = false)
+            val reply = ask(Prompts.list(kind, scope, category, existing), report, keepPartial = false).text
             val drafts = parseDrafts(reply, category ?: "General").map {
                 it.copy(category = category ?: it.category, region = scope ?: it.region)
             }
@@ -73,7 +75,13 @@ class Generator(
         run(bodyKey(entryId), "Asking Claude…") { report ->
             val entry = withContext(Dispatchers.IO) { repo.entryNow(entryId) } ?: return@run
             val reply = ask(Prompts.body(entry), report, keepPartial = true)
-            if (reply.isNotBlank()) repo.setBody(entryId, reply.trim(), Source.AI)
+            when {
+                reply.text.isBlank() -> Unit
+                // A page that stops mid-sentence must not replace a whole one. With nothing there yet, the part
+                // that did arrive is better than an empty page.
+                reply.complete || entry.body.isBlank() -> repo.setBody(entryId, reply.text.trim(), Source.AI)
+                else -> message.value = "The reply was cut short, so the page you had was kept. Try again."
+            }
         }
     }
 
@@ -83,9 +91,11 @@ class Generator(
         // A stopped answer may still be closing its stream: its empty bubble goes now, so the new one is the only one.
         _chat.update { list -> list.filterNot { it.isEmptyAnswer() } }
         val history = _chat.value.filterNot { it.notice }
-        _chat.update { it + ChatMessage(true, question) + ChatMessage(false, "") }
+        // Everything this request writes is addressed to its own bubble by id, in one atomic update, so an event
+        // that arrives after a stop can never land in the answer to a newer question.
+        val answer = nextAnswerId++
+        _chat.update { it + ChatMessage(true, question) + ChatMessage(false, "", id = answer) }
         run(ASK, "Thinking…") { report ->
-            val mine = currentCoroutineContext()[Job]
             val turns = history.map { Turn(it.isUser, it.text) } + Turn(true, question)
             val snapshot = settings.current
             // Questions are answered for the active playthrough: its play style, build and how far the player is.
@@ -99,16 +109,20 @@ class Generator(
                     // A stopped job may still deliver an event before its stream closes; it must not write into the chat.
                     currentCoroutineContext().ensureActive()
                     when (event) {
-                        is ClaudeService.Event.Text -> replaceLastAnswer { it + event.delta }
+                        is ClaudeService.Event.Text -> _chat.update { list ->
+                            val index = list.indexOfFirst { it.id == answer }
+                            if (index < 0) list else list.toMutableList().also { it[index] = it[index].copy(text = it[index].text + event.delta) }
+                        }
                         ClaudeService.Event.Searching -> report(Progress("Searching the web…"))
-                        is ClaudeService.Event.Notice -> _chat.update { it + ChatMessage(false, event.text, notice = true) }
+                        is ClaudeService.Event.Notice -> _chat.update { list ->
+                            if (list.none { it.id == answer }) list else list + ChatMessage(false, event.text, notice = true)
+                        }
                     }
                 }
             } finally {
                 // An answer that never got any text (an error or an early stop) shouldn't stay as an empty bubble.
-                // Only while this job still owns the chat: after a stop, a newer question's bubble is not ours to remove.
-                val owner = jobs[ASK]
-                if (owner == null || owner === mine) _chat.update { list -> list.filterNot { it.isEmptyAnswer() } }
+                // Only this request's own bubble: after a stop, a newer question's is not ours to remove.
+                _chat.update { list -> list.filterNot { it.id == answer && it.isEmptyAnswer() } }
             }
         }
     }
@@ -120,12 +134,7 @@ class Generator(
 
     private fun ChatMessage.isEmptyAnswer() = !isUser && !notice && text.isBlank()
 
-    private fun replaceLastAnswer(change: (String) -> String) = _chat.update { list ->
-        val index = list.indexOfLast { !it.isUser && !it.notice }
-        if (index < 0) list else list.toMutableList().also { it[index] = it[index].copy(text = change(it[index].text)) }
-    }
-
-    private suspend fun ask(prompt: String, report: (Progress) -> Unit, keepPartial: Boolean): String {
+    private suspend fun ask(prompt: String, report: (Progress) -> Unit, keepPartial: Boolean): ClaudeService.Reply {
         val snapshot = settings.current
         val partial = StringBuilder()
         var status = "Asking Claude…"

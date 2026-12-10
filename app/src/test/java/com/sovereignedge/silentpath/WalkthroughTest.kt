@@ -51,6 +51,6 @@ class WalkthroughTest {
         val file = listOf("src/main/assets/content/pack.json", "app/src/main/assets/content/pack.json").map(::File).first { it.exists() }
         val missions = ContentPack.parse(file.readText()).rows.filter { it.first == Kind.STORY }
         val withSteps = missions.count { Walkthrough.parse(it.second.body).steps.isNotEmpty() }
-        assertTrue("only $withSteps of ${missions.size} missions have steps", withSteps >= missions.size - 3)
+        assertTrue("only $withSteps of ${missions.size} missions have steps", withSteps > 0 && withSteps >= missions.size - 3)
     }
 }

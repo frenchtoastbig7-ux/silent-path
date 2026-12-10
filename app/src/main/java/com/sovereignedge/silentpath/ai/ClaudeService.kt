@@ -17,6 +17,7 @@ import com.anthropic.models.beta.messages.BetaTextBlockParam
 import com.anthropic.models.beta.messages.BetaWebSearchTool20260209
 import com.anthropic.models.beta.messages.MessageCreateParams
 import com.sovereignedge.silentpath.Settings
+import kotlinx.coroutines.CoroutineStart
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.awaitCancellation
 import kotlinx.coroutines.coroutineScope
@@ -57,7 +58,10 @@ class ClaudeService(private val settings: Settings) {
      * which case the partial turn is sent back so the model carries on. Cancelling the calling coroutine closes the
      * HTTP response, which is the only way to interrupt the blocking read.
      */
-    suspend fun stream(system: String, history: List<Turn>, onEvent: suspend (Event) -> Unit): String {
+    /** [complete] is false when the text stops short: the length limit was hit, or the searches never finished. */
+    data class Reply(val text: String, val complete: Boolean)
+
+    suspend fun stream(system: String, history: List<Turn>, onEvent: suspend (Event) -> Unit): Reply {
         val client = client()
         val snapshot = settings.current
         val messages = history.map { it.toParam() }.toMutableList()
@@ -85,7 +89,8 @@ class ClaudeService(private val settings: Settings) {
             withContext(Dispatchers.IO) {
                 val response = client.beta().messages().createStreaming(params)
                 coroutineScope {
-                    val closer = launch {
+                    // Undispatched: the hook must be in place before the first blocking read below.
+                    val closer = launch(start = CoroutineStart.UNDISPATCHED) {
                         try {
                             awaitCancellation()
                         } finally {
@@ -124,13 +129,16 @@ class ClaudeService(private val settings: Settings) {
                     val why = message.stopDetails().getOrNull()?.explanation()?.getOrNull()
                     onEvent(Event.Notice("Claude declined to answer this one." + (why?.let { " $it" } ?: "")))
                 }
-                BetaStopReason.MAX_TOKENS -> onEvent(Event.Notice("The reply hit the length limit and may be cut short."))
+                BetaStopReason.MAX_TOKENS -> {
+                    onEvent(Event.Notice("The reply hit the length limit and may be cut short."))
+                    return Reply(text.toString(), complete = false)
+                }
                 else -> Unit
             }
-            return text.toString()
+            return Reply(text.toString(), complete = true)
         }
         onEvent(Event.Notice("The search took too long to finish; this answer may be incomplete."))
-        return text.toString()
+        return Reply(text.toString(), complete = false)
     }
 
     /** A cheap round trip that proves the key works. */

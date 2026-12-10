@@ -128,6 +128,8 @@ class ClaudeService(private val settings: Settings) {
                 BetaStopReason.REFUSAL -> {
                     val why = message.stopDetails().getOrNull()?.explanation()?.getOrNull()
                     onEvent(Event.Notice("Claude declined to answer this one." + (why?.let { " $it" } ?: "")))
+                    // Whatever came before the refusal is not an answer: nothing of it is handed back to be saved.
+                    return Reply("", complete = false)
                 }
                 BetaStopReason.MAX_TOKENS -> {
                     onEvent(Event.Notice("The reply hit the length limit and may be cut short."))

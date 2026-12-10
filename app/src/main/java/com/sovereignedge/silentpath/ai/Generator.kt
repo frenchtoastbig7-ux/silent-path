@@ -96,6 +96,7 @@ class Generator(
         val answer = nextAnswerId++
         _chat.update { it + ChatMessage(true, question) + ChatMessage(false, "", id = answer) }
         run(ASK, "Thinking…") { report ->
+            val mine = currentCoroutineContext()[Job]
             val turns = history.map { Turn(it.isUser, it.text) } + Turn(true, question)
             val snapshot = settings.current
             // Questions are answered for the active playthrough: its play style, build and how far the player is.
@@ -107,15 +108,19 @@ class Generator(
             try {
                 claude.stream(Prompts.system(snapshot.webSearch, snapshot.spoilerFree, brief), turns) { event ->
                     // A stopped job may still deliver an event before its stream closes; it must not write into the chat.
-                    currentCoroutineContext().ensureActive()
-                    when (event) {
-                        is ClaudeService.Event.Text -> _chat.update { list ->
-                            val index = list.indexOfFirst { it.id == answer }
-                            if (index < 0) list else list.toMutableList().also { it[index] = it[index].copy(text = it[index].text + event.delta) }
-                        }
-                        ClaudeService.Event.Searching -> report(Progress("Searching the web…"))
-                        is ClaudeService.Event.Notice -> _chat.update { list ->
-                            if (list.none { it.id == answer }) list else list + ChatMessage(false, event.text, notice = true)
+                    // Checked on the main thread, where stopping and starting happen, so nothing can slip in between
+                    // the check and the write.
+                    withContext(Dispatchers.Main.immediate) {
+                        if (jobs[ASK] !== mine) return@withContext
+                        when (event) {
+                            is ClaudeService.Event.Text -> _chat.update { list ->
+                                val index = list.indexOfFirst { it.id == answer }
+                                if (index < 0) list else list.toMutableList().also { it[index] = it[index].copy(text = it[index].text + event.delta) }
+                            }
+                            ClaudeService.Event.Searching -> report(Progress("Searching the web…"))
+                            is ClaudeService.Event.Notice -> _chat.update { list ->
+                                if (list.none { it.id == answer }) list else list + ChatMessage(false, event.text, notice = true)
+                            }
                         }
                     }
                 }
